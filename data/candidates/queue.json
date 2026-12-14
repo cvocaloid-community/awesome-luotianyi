@@ -72,6 +72,44 @@
       }
     },
     {
+      "id": 1494853307,
+      "full_name": "Oallay2/dsh-pet-luotianyi",
+      "desc": "洛天依桌宠 · 适用于 DeepSeek Harness 的 dsh-pet 插件。106 段透明动画、27 张 Q 版表情和洛天依人设，含中文安装说明。非官方、非商业同人作品。",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-13T11:39:17Z",
+      "archived": false,
+      "fork": false,
+      "score": 131,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "desktop-pet",
+      "sources": [
+        "catalog",
+        "radar"
+      ],
+      "evidence": [
+        "commit:1025dc6:发布洛天依桌宠 106 段动画的预览、安装指南及逐文件校验清单",
+        "commit:79c9fac:提供洛天依完整安装包说明、27 张表情预览与素材校验清单",
+        "core",
+        "name:strong",
+        "github-search",
+        "description:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "issue": {
+        "number": 46,
+        "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/46",
+        "created_at": "2026-12-14"
+      }
+    },
+    {
       "id": 1492688844,
       "full_name": "SomeVincentZyuMaths/luo-tianyi-chuang-pv",
       "desc": "🪟 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV · 渲染源码与版本备份 🎼",
@@ -250,7 +288,7 @@
       "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-12T18:17:27Z",
+      "pushed_at": "2026-12-13T17:45:37Z",
       "archived": false,
       "fork": false,
       "score": 72,
@@ -270,7 +308,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "issue": {
         "number": 39,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/39",
@@ -539,7 +577,7 @@
       "desc": "",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-10T13:08:56Z",
+      "pushed_at": "2026-12-13T14:15:13Z",
       "archived": false,
       "fork": false,
       "score": 50,
@@ -557,43 +595,11 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "issue": {
         "number": 43,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/43",
         "created_at": "2026-12-10"
-      }
-    },
-    {
-      "id": 1494853307,
-      "full_name": "Oallay2/dsh-pet-luotianyi",
-      "desc": "洛天依桌宠 · 适用于 DeepSeek Harness 的 dsh-pet 插件。106 段透明动画、27 张 Q 版表情和洛天依人设，含中文安装说明。非官方、非商业同人作品。",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2026-12-13T11:39:17Z",
-      "archived": false,
-      "fork": false,
-      "score": 45,
-      "signals": [
-        "core",
-        "name:strong"
-      ],
-      "category_suggestion": "data-tools",
-      "sources": [
-        "radar"
-      ],
-      "evidence": [
-        "commit:1025dc6:发布洛天依桌宠 106 段动画的预览、安装指南及逐文件校验清单",
-        "commit:79c9fac:提供洛天依完整安装包说明、27 张表情预览与素材校验清单",
-        "core",
-        "name:strong"
-      ],
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "issue": {
-        "number": 46,
-        "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/46",
-        "created_at": "2026-12-14"
       }
     },
     {
@@ -699,7 +705,7 @@
       "desc": "LRC sharing website for Chinese VOCALOID albums",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T13:14:11Z",
+      "pushed_at": "2026-12-13T10:57:47Z",
       "archived": false,
       "fork": false,
       "score": 39,
@@ -719,7 +725,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
       "issue": null
     },
     {
@@ -804,7 +810,34 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
+      "issue": null
+    },
+    {
+      "id": 807575601,
+      "full_name": "admincmd-a/admincmd-a",
+      "desc": "",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-13T12:25:01Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "issue": null
     },
     {
@@ -1371,7 +1404,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "issue": null
     },
     {
@@ -1453,6 +1486,33 @@
       ],
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-15",
+      "issue": null
+    },
+    {
+      "id": 1495624310,
+      "full_name": "KiraxXby/tianyi-14th",
+      "desc": "洛天依十四周年应援页 | 2012-2026",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-12-14T00:11:13Z",
+      "archived": false,
+      "fork": false,
+      "score": 30,
+      "signals": [
+        "core",
+        "description:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "issue": null
     }
   ]
