@@ -419,3 +419,5 @@
 {"at":"2026-12-14T15:43:11Z","action":"exclude","repo":"dstubbler/qmxu","id":1496472083,"reason":"empty","actor":"automation"}
 {"at":"2026-12-14T15:43:12Z","action":"exclude","repo":"atompanze/pieft","id":1496472093,"reason":"empty","actor":"automation"}
 {"at":"2026-12-14T15:43:14Z","action":"radar-scan","scanned":22,"queued":0,"excluded":5,"skipped":16,"watermark":"2026-12-14"}
+{"at":"2026-12-14T23:45:54Z","action":"exclude","repo":"AL549984/awesome-gpt-6-3-astra","id":1496209766,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-14T23:45:55Z","action":"catalog-scan","scanned":32,"queued":1,"excluded":1,"updated":1,"water":"2026-12-14"}

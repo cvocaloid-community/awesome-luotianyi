@@ -13,7 +13,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**101 repositories · 9 categories · built 2026-12-14 · newest repository activity 2026-12-13**
+**101 repositories · 9 categories · built 2026-12-14 · newest repository activity 2026-12-14**
 
 | Category | Repos |
 | --- | --- |
@@ -102,7 +102,7 @@ Bonuses: a README, a LICENSE, a commit within the last 12 months, stars ≥ 3.
 
 ### 🗣️ TTS & Conversational AI (11)
 
-- [SheepLiu712/Agent-LuoTianyi](https://github.com/SheepLiu712/Agent-LuoTianyi) `★105 · Python` — 虚拟歌手洛天依（Luo Tianyi）智能对话Agent。
+- [SheepLiu712/Agent-LuoTianyi](https://github.com/SheepLiu712/Agent-LuoTianyi) `★106 · Python` — 虚拟歌手洛天依（Luo Tianyi）智能对话Agent。
 - [xdedmmc2/GPT-SoVITS-Luo-Tianyi](https://github.com/xdedmmc2/GPT-SoVITS-Luo-Tianyi) `★26` — 让天依亲口说爱你！——基于GPT-SoVITS的一款模拟洛天依声线的语音生成模型
 - [qifanmaker/LuoTianyi-Agent](https://github.com/qifanmaker/LuoTianyi-Agent) `★8 · Python` — LuoTianyi-Agent with LLM, GPT-SoVITS, Live2D
 - [MUKEKANN/Luo-Agent](https://github.com/MUKEKANN/Luo-Agent) `★4 · TypeScript` — 洛天依风格的本地桌面 AI Agent 实验项目

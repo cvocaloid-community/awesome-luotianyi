@@ -115,7 +115,7 @@
       "desc": "🪟 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV · 渲染源码与版本备份 🎼",
       "stars": 1,
       "language": "Python",
-      "pushed_at": "2026-12-11T22:18:56Z",
+      "pushed_at": "2026-12-14T03:57:51Z",
       "archived": false,
       "fork": false,
       "score": 126,
@@ -141,7 +141,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "issue": {
         "number": 45,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/45",
@@ -288,7 +288,7 @@
       "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-13T17:45:37Z",
+      "pushed_at": "2026-12-14T19:17:49Z",
       "archived": false,
       "fork": false,
       "score": 72,
@@ -321,7 +321,7 @@
       "desc": "班级积分大师 · 课堂积分管理 / Electron + MIT 开源。1.2.0：洛天依、重音テト、初音未来、罗小黑在线音色，管理员感知安装器。",
       "stars": 0,
       "language": "HTML",
-      "pushed_at": "2026-12-12T04:22:57Z",
+      "pushed_at": "2026-12-14T12:17:12Z",
       "archived": false,
       "fork": false,
       "score": 66,
@@ -343,7 +343,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "issue": {
         "number": 41,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/41",
@@ -1030,6 +1030,33 @@
       "issue": null
     },
     {
+      "id": 1496165076,
+      "full_name": "gangsterkino/hum-studio",
+      "desc": "Hum Studio — 将真人哼唱转成可编辑旋律的 Windows 桌面工具（MyGo + Go）",
+      "stars": 0,
+      "language": "Go",
+      "pushed_at": "2026-12-14T10:28:08Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "issue": null
+    },
+    {
       "id": 1210749148,
       "full_name": "Guko-Project/Gokohime",
       "desc": "",
@@ -1170,7 +1197,7 @@
       "desc": "小本子考研个人网站 · 个人备考自用（每日任务 / 学习计时 / 作息安排 / 通话边界记录）。个人使用，非公开内容，页面需口令访问。",
       "stars": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-12T20:23:24Z",
+      "pushed_at": "2026-12-14T16:53:13Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -1188,7 +1215,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "issue": null
     },
     {
