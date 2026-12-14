@@ -409,3 +409,5 @@
 {"at":"2026-12-13T07:10:12Z","action":"exclude","repo":"coolbat/awesome-gpt-6-3-astra","id":1493341630,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-13T07:10:13Z","action":"catalog-scan","scanned":35,"queued":0,"excluded":1,"updated":1,"water":"2026-12-13"}
 {"at":"2026-12-13T08:38:44Z","action":"radar-scan","scanned":42,"queued":0,"excluded":0,"skipped":41,"watermark":"2026-12-13"}
+{"at":"2026-12-14T01:00:10Z","action":"radar-scan","scanned":32,"queued":1,"excluded":0,"skipped":31,"watermark":"2026-12-14"}
+{"at":"2026-12-14T01:00:11Z","action":"issue-open","repo":"Oallay2/dsh-pet-luotianyi","number":46}

@@ -565,6 +565,38 @@
       }
     },
     {
+      "id": 1494853307,
+      "full_name": "Oallay2/dsh-pet-luotianyi",
+      "desc": "洛天依桌宠 · 适用于 DeepSeek Harness 的 dsh-pet 插件。106 段透明动画、27 张 Q 版表情和洛天依人设，含中文安装说明。非官方、非商业同人作品。",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-13T11:39:17Z",
+      "archived": false,
+      "fork": false,
+      "score": 45,
+      "signals": [
+        "core",
+        "name:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "radar"
+      ],
+      "evidence": [
+        "commit:1025dc6:发布洛天依桌宠 106 段动画的预览、安装指南及逐文件校验清单",
+        "commit:79c9fac:提供洛天依完整安装包说明、27 张表情预览与素材校验清单",
+        "core",
+        "name:strong"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "issue": {
+        "number": 46,
+        "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/46",
+        "created_at": "2026-12-14"
+      }
+    },
+    {
       "id": 838626846,
       "full_name": "include-xb/LuoPulse_Adornment",
       "desc": "中文虚拟歌手同人音乐游戏 A fan-made rhythm game about Chinese virtual singers",
