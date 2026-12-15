@@ -115,7 +115,7 @@
       "desc": "🪟 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV · 渲染源码与版本备份 🎼",
       "stars": 1,
       "language": "Python",
-      "pushed_at": "2026-12-14T03:57:51Z",
+      "pushed_at": "2026-12-15T08:54:53Z",
       "archived": false,
       "fork": false,
       "score": 126,
@@ -141,7 +141,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": {
         "number": 45,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/45",
@@ -308,7 +308,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": {
         "number": 39,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/39",
@@ -316,12 +316,43 @@
       }
     },
     {
+      "id": 1497672912,
+      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
+      "desc": "ACE Studio 中文歌声调教 Skill · 乐正绫主唱、洛天依和声，含连唱技巧、双声部案例与离线检查工具。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-15T11:17:17Z",
+      "archived": false,
+      "fork": false,
+      "score": 69,
+      "signals": [
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "issue": null
+    },
+    {
       "id": 1489911504,
       "full_name": "114514gph/class-score-master",
       "desc": "班级积分大师 · 课堂积分管理 / Electron + MIT 开源。1.2.0：洛天依、重音テト、初音未来、罗小黑在线音色，管理员感知安装器。",
       "stars": 0,
       "language": "HTML",
-      "pushed_at": "2026-12-14T12:17:12Z",
+      "pushed_at": "2026-12-15T10:08:49Z",
       "archived": false,
       "fork": false,
       "score": 66,
@@ -343,7 +374,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": {
         "number": 41,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/41",
@@ -387,7 +418,7 @@
       "desc": "dabaizuihei's Personal Repository",
       "stars": 0,
       "language": null,
-      "pushed_at": "2026-12-03T22:22:14Z",
+      "pushed_at": "2026-12-15T14:49:47Z",
       "archived": false,
       "fork": false,
       "score": 56,
@@ -405,7 +436,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-15",
       "issue": {
         "number": 38,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/38",
@@ -954,7 +985,7 @@
       "desc": "适合在班级大屏使用的 多平台快捷方式桌面小部件",
       "stars": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-09T13:08:17Z",
+      "pushed_at": "2026-12-15T09:16:01Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -972,7 +1003,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-15",
       "issue": null
     },
     {
@@ -1053,7 +1084,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": null
     },
     {
@@ -1215,7 +1246,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": null
     },
     {
@@ -1324,6 +1355,33 @@
       ],
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26",
+      "issue": null
+    },
+    {
+      "id": 1497132076,
+      "full_name": "shengxuanfelix/xingluo-gu-wuyu",
+      "desc": "星洛谷物语（星洛谷狂想曲 · 山谷物语）— Electron + 纯静态网页的治愈系农场养成游戏，FX8.0 源码",
+      "stars": 1,
+      "language": "HTML",
+      "pushed_at": "2026-12-15T02:32:21Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
       "issue": null
     },
     {
@@ -1539,7 +1597,7 @@
         "description:strong"
       ],
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "issue": null
     }
   ]
