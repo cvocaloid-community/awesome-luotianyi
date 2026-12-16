@@ -13,21 +13,21 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**102 个仓库 · 9 个分类 · 构建于 2026-12-16 · 最新仓库活动 2026-12-16**
+**115 个仓库 · 9 个分类 · 构建于 2026-12-16 · 最新仓库活动 2026-12-16**
 
 | 分类 | 仓库数 |
 | --- | --- |
-| 🐱 桌面宠物与看板娘 | 9 |
-| 🎭 Live2D 模型与网页插件 | 8 |
-| 🗣️ 语音合成与对话 AI | 11 |
+| 🐱 桌面宠物与看板娘 | 11 |
+| 🎭 Live2D 模型与网页插件 | 9 |
+| 🗣️ 语音合成与对话 AI | 14 |
 | 🎨 主题·美化·壁纸 | 13 |
 | 🧰 数据·知识库·工具链 | 16 |
-| 🎮 游戏·模组·硬件二创 | 18 |
-| 🎵 音频·乐谱·创作素材 | 5 |
-| 🌐 社区站点与周边服务 | 18 |
+| 🎮 游戏·模组·硬件二创 | 19 |
+| 🎵 音频·乐谱·创作素材 | 10 |
+| 🌐 社区站点与周边服务 | 19 |
 | 📚 教程与文档 | 4 |
 
-**主要语言**：other (30) · JavaScript (19) · Python (19) · HTML (12) · TypeScript (6) · Java (5)
+**主要语言**：other (33) · Python (24) · JavaScript (22) · HTML (13) · TypeScript (6) · Java (5)
 <!-- END:STATS -->
 
 ## 目录
@@ -78,9 +78,10 @@
 > 本节由 `node scripts/render-readme.mjs` 从 [`data/entries/listed.json`](data/entries/listed.json) 自动生成，**请勿手工编辑**。要新增条目请提交 Issue 或运行 `node scripts/add-entry.mjs add <owner/repo>`。
 
 <!-- BEGIN:ENTRIES -->
-### 🐱 桌面宠物与看板娘 (9)
+### 🐱 桌面宠物与看板娘 (11)
 
 - [ChinaYosh007/LuoTianYi-pet](https://github.com/ChinaYosh007/LuoTianYi-pet) `★5` — New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\pets" / Out-Null
+- [Rhonsua/deskpet](https://github.com/Rhonsua/deskpet) `★5 · Python` — 洛天依桌宠：Windows 音乐桌宠，默认 V3 公式服 Live2D，支持歌单播放与模型聊天
 - [llly712/tianyi-desktop-pet](https://github.com/llly712/tianyi-desktop-pet) `★4 · Python` — 洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入
 - [YYRMMAYO/xuxin-desktop-pet](https://github.com/YYRMMAYO/xuxin-desktop-pet) `★4 · Kotlin` — 安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）
 - [bai111111/dsh-pet-luotianyi](https://github.com/bai111111/dsh-pet-luotianyi) `★3 · JavaScript · 已迁移` — 洛天依桌宠：住在 DSH 里的虚拟歌姬。可拖动可互动，台词支持预设/AI 两种模式，内置 token 用量与费用统计栏，支持换图 + AI 自动抠图与预览微调。 → 原仓库已失效，由 [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) 接续
@@ -89,19 +90,21 @@
 - [2024080911015/luotianyi_model](https://github.com/2024080911015/luotianyi_model) `★1 · HTML` — 一个可爱的洛天依桌面宠物应用，可以在Windows桌面上显示一个交互式的Q版洛天依。
 - [Maitokine/luotianyipet](https://github.com/Maitokine/luotianyipet) `★1 · JavaScript` — 洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）
 - [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+- [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
 
-### 🎭 Live2D 模型与网页插件 (8)
+### 🎭 Live2D 模型与网页插件 (9)
 
 - [unsignedzhang/luotianyi-live2d](https://github.com/unsignedzhang/luotianyi-live2d) `★26 · JavaScript` — 为你的博客或网站添加一个洛天依live2D看板娘
 - [x66ccff/lty-lv2d-v3](https://github.com/x66ccff/lty-lv2d-v3) `★18 · JavaScript` — 💙🩵LuoTianyi洛天依 v3 interactive mascot / Live2d widget for blog / 看板娘🩵💙
 - [luotianyi-dev/luotianyi-wordpress-librelive2d](https://github.com/luotianyi-dev/luotianyi-wordpress-librelive2d) `★4 · PHP` — 开源的 Wordpress Live2D 插件
 - [fyf-buaa/luotianyi-feicuishi](https://github.com/fyf-buaa/luotianyi-feicuishi) `★3` — 洛天依「翡翠石」Live2D 模型
 - [Aoi-Karlin/Luo_Tianyi_v6Accel](https://github.com/Aoi-Karlin/Luo_Tianyi_v6Accel) `★2` — 本仓库存储来自Azured的第六版洛天依人设。请自行取用。
+- [jinyiwei2012/ar-tianyi](https://github.com/jinyiwei2012/ar-tianyi) `★2 · C#` — 洛天依 AR：把 Live2D 角色实时放入真实环境的 Android AR 应用（Unity 6 + ARCore）
 - [luo-tian-yi/lty_ver](https://github.com/luo-tian-yi/lty_ver) `★1 · JavaScript` — 洛天依殿下包子铺 ver2.0 · Live2D 模型文件
 - [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
 - [luo-tian-yi/lty](https://github.com/luo-tian-yi/lty) — 洛天依 Live2D 模型文件（洛天依殿下的包子铺）
 
-### 🗣️ 语音合成与对话 AI (11)
+### 🗣️ 语音合成与对话 AI (14)
 
 - [SheepLiu712/Agent-LuoTianyi](https://github.com/SheepLiu712/Agent-LuoTianyi) `★106 · Python` — 虚拟歌手洛天依（Luo Tianyi）智能对话Agent。
 - [xdedmmc2/GPT-SoVITS-Luo-Tianyi](https://github.com/xdedmmc2/GPT-SoVITS-Luo-Tianyi) `★26` — 让天依亲口说爱你！——基于GPT-SoVITS的一款模拟洛天依声线的语音生成模型
@@ -112,7 +115,10 @@
 - [ourcx/luotianyi-ai-passport](https://github.com/ourcx/luotianyi-ai-passport) `★1 · C` — Tianyi Player：FoloToy AI Passport 上的洛天依主题独立音乐播放器
 - [SamXiaoyiyuan/luotianyi-chatbot](https://github.com/SamXiaoyiyuan/luotianyi-chatbot) `★1 · Python` — 以 洛天依 身份陪你聊天的对话机器人： 原生 HTML / CSS / JavaScript 前端（用 axios 对接后端）+ FastAPI 后端（用 uv 管理依赖）+ DeepSeek 大模型 。
 - [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
+- [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+- [linhongyu3/Luo-Tianyi-cosplay-prompts](https://github.com/linhongyu3/Luo-Tianyi-cosplay-prompts) — 洛天依角色扮演模型提示词集：面向长上下文模型的人设与对话提示工程
 - [luotianyi712-lab/luotianyi](https://github.com/luotianyi712-lab/luotianyi) `Python` — Flask + 通义千问构建的洛天依人格对话应用，内置分层人设提示词（语言风格／性格行为），带本地记忆存储
+- [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
 - [xiaoluo-712/luotianyi-chat](https://github.com/xiaoluo-712/luotianyi-chat) `HTML` — 洛天依虚拟歌手聊天室（HTML 前端）
 
 ### 🎨 主题·美化·壁纸 (13)
@@ -150,7 +156,7 @@
 - [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
 - [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
 
-### 🎮 游戏·模组·硬件二创 (18)
+### 🎮 游戏·模组·硬件二创 (19)
 
 - [cyjin-yl/tianyitap](https://github.com/cyjin-yl/tianyitap) `★32 · JavaScript` — TianyiTap：Mikutap 的多音源改版，支持多歌姬音源
 - [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
@@ -169,17 +175,23 @@
 - [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
 - [memorydream/CyanStars](https://github.com/memorydream/CyanStars) `C#` — CyanStars：Vsinger 相关音乐游戏企划（Unity）
 - [Vel044/vsinger-fanclub-card](https://github.com/Vel044/vsinger-fanclub-card) `Python` — Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯
+- [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
 - [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) — 洛天依 Minecraft 材质包，当前包含天空材质
 
-### 🎵 音频·乐谱·创作素材 (5)
+### 🎵 音频·乐谱·创作素材 (10)
 
 - [luotianyi-dev/stickers-bilibili-chinese-vocaloid](https://github.com/luotianyi-dev/stickers-bilibili-chinese-vocaloid) `★18 · Python` — 哔哩哔哩 V 家表情包合集，提供 Telegram Sticker 与 CDN 分发
 - [mcxianyujun/luo-tianyi-piano](https://github.com/mcxianyujun/luo-tianyi-piano) `★4 · JavaScript` — 中文 洛天依-midi-钢琴 / English luo-tianyi-midi-piano
 - [Eiheir/Luo_Tianyi_Image](https://github.com/Eiheir/Luo_Tianyi_Image) `★3 · JavaScript` — 洛佬の美图：洛天依图片素材仓库
+- [YYYYYuno/gouzhi-qishi-mv](https://github.com/YYYYYuno/gouzhi-qishi-mv) `★2 · JavaScript` — 洛天依 / ilem《勾指起誓》同人 MV 工程：画面由代码逐帧绘制
 - [kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source](https://github.com/kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source) `★1` — 洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理
 - [leisquid/vsinger-voicebank-packages-design](https://github.com/leisquid/vsinger-voicebank-packages-design) `★1` — Vsinger voicebank packages design
+- [SomeVincentZyuMaths/luo-tianyi-chuang-pv](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv) `★1 · Python` — 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV：渲染源码与版本备份
+- [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
+- [tito-xiao/tianyin](https://github.com/tito-xiao/tianyin) `JavaScript` — 天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选
+- [Vctrkk/JingHuaShuiYue-ShuangSheng](https://github.com/Vctrkk/JingHuaShuiYue-ShuangSheng) `Python` — 《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序
 
-### 🌐 社区站点与周边服务 (18)
+### 🌐 社区站点与周边服务 (19)
 
 - [w8888-hh/luotianyi-running-app](https://github.com/w8888-hh/luotianyi-running-app) `★13 · Java` — 洛天依陪跑应用 - 节拍器 + 心率监测 + 音乐播放 + 语音引导的跑步健身 Web 应用
 - [tianyi-fanclub/tianyi-birthday-countdown](https://github.com/tianyi-fanclub/tianyi-birthday-countdown) `★4 · CSS` — 这是洛天依饭制 生日会倒计时🎂 网站。
@@ -187,6 +199,7 @@
 - [fanquanpp/mingyige](https://github.com/fanquanpp/mingyige) `★2 · TypeScript` — 鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/
 - [yunmianY/luotianyi_blog](https://github.com/yunmianY/luotianyi_blog) `★2 · Vue` — 关于洛天依的fastapi，vue3,mysql的博客
 - [Agnarr1800/yanhe-luotianyi-1314](https://github.com/Agnarr1800/yanhe-luotianyi-1314) `★1 · JavaScript` — 言和 13 周年 × 洛天依 14 周年生日纪念网页（1314·一生一世）：角色档案、时光轴、经典合唱曲目、生日倒计时、祝福墙与数据管理后台，纯静态零依赖
+- [cyu85289-gif/tianyi-dream-studio](https://github.com/cyu85289-gif/tianyi-dream-studio) `★1 · HTML` — 天依绘梦所：洛天依主题在线绘画工作台，纯前端 Canvas 画板 + 图生图代理
 - [D-6CF-X/vmap](https://github.com/D-6CF-X/vmap) `★1 · Kotlin` — V-Map 虚拟歌姬演出城市打卡地图（洛天依·依你随行 / 初音未来·因音而遇），Kotlin + Compose 自绘中国地图
 - [duoduoeeee/hbv](https://github.com/duoduoeeee/hbv) `★1 · JavaScript` — 洛天依与言和生日自动祝福脚本：在指定日期自动向网页插入生日元素，引一行 JS 即可使用
 - [klovelovely/6cf-f00](https://github.com/klovelovely/6cf-f00) `★1 · HTML` — 洛天依 × 乐正绫 主题单页
