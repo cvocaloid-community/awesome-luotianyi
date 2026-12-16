@@ -1442,7 +1442,8 @@
       "evidence": [
         "continuation of bai111111/dsh-pet-luotianyi (upstream account and repo deleted)",
         "maintained by IPF-Sinon"
-      ]
+      ],
+      "supersedes": "bai111111/dsh-pet-luotianyi"
     },
     {
       "id": 1469630189,
