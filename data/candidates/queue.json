@@ -1,4 +1,32 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 807575601,
+      "full_name": "admincmd-a/admincmd-a",
+      "desc": "",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-16T13:24:32Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "issue": null
+    }
+  ]
 }
