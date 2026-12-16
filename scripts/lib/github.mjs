@@ -114,6 +114,13 @@ export function createClient(options) {
   const client = {
     stats,
     request,
+    // The commit SHA is what makes a snapshot verifiable: it pins the exact tree that was
+    // listed, so an archived copy can be checked against it years later.
+    async headSha(fullName, branch) {
+      const res = await request('/repos/' + fullName + '/commits/' + encodeURIComponent(branch || 'HEAD'));
+      return (res.data && res.data.sha) || null;
+    },
+
     async repo(fullName) {
       const res = await request('/repos/' + fullName);
       return res.status === 404 ? null : res.data;

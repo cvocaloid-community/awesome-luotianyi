@@ -193,6 +193,23 @@ node scripts/add-entry.mjs exclude <owner/repo> --reason "..."
 - **描述不要覆盖**：除 `--all` 外，已有人工描述绝不改写。之前无条件用 GitHub 描述覆盖，第一次真跑就换掉了 29 条手写描述，其中一些解释了仓库为什么值得收录。
 - **聚合型仓库**：索引、排行榜、插件市场会把收录的每个项目名字都列一遍，关键词匹配必然命中。两道结构性防线：`readme:diluted`（每 20KB 不足一个强命中不给分）与 `excluded:aggregator`（README 中指向其他仓库的不同链接数 ≥ `thresholds.aggregator_links`，默认 40）。
 
+### 5.1.2 存档：为什么要存，存什么
+
+仓库失效不是假设。`bai111111/dsh-pet-luotianyi` 的作者账号和仓库一起消失了，`YuxiangWang0525/luotianyi-PCL2-Theme-Pack` 被作者删除。这类条目一旦消失，连“它曾经是什么”都无从查证。
+
+**不做全量压缩包。** 实测全部 `listed` 条目共 **10.4 GB**，14 个超过 100 MB（最大 4.3 GB）。GitHub 单仓库推荐上限 1 GB、单文件硬上限 100 MB，Actions 单次运行 6 小时、磁盘 14 GB——每天都跑不可能。而且把备份放进同一个 GitHub 账号，等于没有异地备份。
+
+**采用两层方案：**
+
+| 层 | 做什么 | 谁负责 |
+| --- | --- | --- |
+| 代码本体 | 永久保存 Git 历史 | [Software Heritage](https://archive.softwareheritage.org)（互联网档案馆源码分支） |
+| 记录 | 每天一份 JSON 快照，含每条目的 HEAD SHA、许可证、topics、描述 | 本仓库 `data/archive/snapshots/` |
+
+两者互补：SWH 保存内容但不保存“我们的索引曾经收录过它”这个事实；快照保存事实但没有代码。**HEAD SHA 是连接两者的钥匙**——仓库消失后，仍可用它去 SWH 定位归档副本。
+
+`archive.yml` 每天 05:23 运行：写入当日快照，并对尚未归档的仓库提交 SWH 归档请求。首次运行没有基线，因此按 `--limit` 分批推进，每轮快照会携带上一轮已记录的条目，最终收敛为全量。
+
 ### 5.2 评分与阈值
 
 每个信号被打分，超过阈值才进入下一步。评分维度（按权重从高到低）：
