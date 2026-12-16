@@ -540,7 +540,9 @@
     {
       "id": 1359224288,
       "full_name": "bai111111/dsh-pet-luotianyi",
-      "aliases": [],
+      "aliases": [
+        "bai111111/dsh-pet-luotianyi"
+      ],
       "category": "desktop-pet",
       "desc": "洛天依桌宠：住在 DSH 里的虚拟歌姬。可拖动可互动，台词支持预设/AI 两种模式，内置 token 用量与费用统计栏，支持换图 + AI 自动抠图与预览微调。",
       "stars": 3,
@@ -553,7 +555,8 @@
       "evidence": [
         "github-search",
         "score:154"
-      ]
+      ],
+      "supersededBy": "IPF-Sinon/dsh-pet-luotianyi"
     },
     {
       "id": 1248167522,
@@ -1424,6 +1427,42 @@
       ]
     },
     {
+      "id": 1498692764,
+      "full_name": "IPF-Sinon/dsh-pet-luotianyi",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-16T06:55:04Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "curation",
+      "evidence": [
+        "continuation of bai111111/dsh-pet-luotianyi (upstream account and repo deleted)",
+        "maintained by IPF-Sinon"
+      ]
+    },
+    {
+      "id": 1469630189,
+      "full_name": "IPF-Sinon/LuoCast",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15T07:46:41Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "curation",
+      "evidence": [
+        "added by maintainer request",
+        "theme colour 66CCFF / 天依蓝"
+      ]
+    },
+    {
       "id": 1351054666,
       "full_name": "J-SLY/LuoTianyi",
       "aliases": [],
@@ -1720,24 +1759,6 @@
         "score:70"
       ],
       "desc": "洛天依 Minecraft 材质包，当前包含天空材质"
-    },
-    {
-      "id": 342121672,
-      "full_name": "YuxiangWang0525/luotianyi-PCL2-Theme-Pack",
-      "aliases": [],
-      "category": "theme-skin",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2021-02-25T06:38:03Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:125"
-      ],
-      "desc": "洛天依主题的 PCL2 启动器特别版主题包"
     },
     {
       "id": 976439027,

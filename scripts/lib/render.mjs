@@ -44,9 +44,18 @@ export function renderEntries(entries, taxonomy, lang) {
       if (item.language) meta.push(item.language);
       if (item.archived) meta.push(lang === 'en' ? 'archived' : '已归档');
       const desc = clean(item.desc, 150);
+      // A dead upstream must not read as a live project. The entry keeps its history and
+      // points at wherever the work continues.
+      const successor = item.supersededBy;
+      if (successor) meta.push(lang === 'en' ? 'moved' : '已迁移');
       let line = '- [' + name + '](https://github.com/' + name + ')';
       if (meta.length) line += ' ' + BT + meta.join(' · ') + BT;
       if (desc) line += ' — ' + desc;
+      if (successor) {
+        line += lang === 'en'
+          ? ' → original repo is gone, continued at [' + successor + '](https://github.com/' + successor + ')'
+          : ' → 原仓库已失效，由 [' + successor + '](https://github.com/' + successor + ') 接续'
+      }
       lines.push(line);
     }
     lines.push('');

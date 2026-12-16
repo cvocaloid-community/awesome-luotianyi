@@ -33,6 +33,16 @@ function main() {
       if (listedNames.has(key) && listedNames.get(key) !== entry) errors.push('alias collides with listed entry: ' + alias);
     }
     if (!entry.desc || entry.desc.length < 3) warnings.push('thin description: ' + entry.full_name);
+    // A successor pointer must name a real listed entry, or the README links to a dead end
+    // twice over: the original is gone and the replacement does not exist either.
+    for (const field of ['supersededBy', 'supersedes']) {
+      const target = entry[field];
+      if (!target) continue;
+      if (!/^[^/]+\/[^/]+$/.test(String(target))) errors.push(field + ' must be owner/repo: ' + entry.full_name + ' -> ' + target);
+      else if (!registry.listed.entries.some((e) => String(e.full_name).toLowerCase() === String(target).toLowerCase())) {
+        warnings.push(field + ' points outside the listed set: ' + entry.full_name + ' -> ' + target);
+      }
+    }
     if (!entry.added_at) warnings.push('missing added_at: ' + entry.full_name);
     if (!entry.source) warnings.push('missing source: ' + entry.full_name);
     if (!Array.isArray(entry.evidence) || entry.evidence.length === 0) warnings.push('missing evidence: ' + entry.full_name);

@@ -221,35 +221,6 @@
       }
     },
     {
-      "id": 1498692764,
-      "full_name": "IPF-Sinon/dsh-pet-luotianyi",
-      "desc": "",
-      "stars": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-16T06:55:04Z",
-      "archived": false,
-      "fork": false,
-      "score": 101,
-      "signals": [
-        "core",
-        "name:strong",
-        "readme:strong"
-      ],
-      "category_suggestion": "desktop-pet",
-      "sources": [
-        "catalog"
-      ],
-      "evidence": [
-        "github-search",
-        "core",
-        "name:strong",
-        "readme:strong"
-      ],
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "issue": null
-    },
-    {
       "id": 1492776846,
       "full_name": "hd80606b/VSinger-song-splitter",
       "desc": "一个用于给VSinger歌切的通用skill+工具",

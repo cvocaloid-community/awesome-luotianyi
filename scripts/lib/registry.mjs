@@ -122,6 +122,10 @@ export function upsertListed(registry, repo, category, options) {
     source: opts.source || 'manual',
     evidence: opts.evidence || []
   };
+  // A repo can die while its work lives on in a successor. Keeping that link on the entry
+  // means the README points readers somewhere useful instead of at a 404.
+  if (opts.supersedes) entry.supersedes = opts.supersedes;
+  if (opts.supersededBy) entry.supersededBy = opts.supersededBy;
   removeEverywhere(registry, repo);
   registry.listed.entries.push(entry);
   invalidate(registry);
