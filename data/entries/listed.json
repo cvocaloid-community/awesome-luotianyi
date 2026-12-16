@@ -128,6 +128,23 @@
       ]
     },
     {
+      "id": 838626846,
+      "full_name": "include-xb/LuoPulse_Adornment",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品",
+      "stars": 14,
+      "language": "GDScript",
+      "pushed_at": "2026-11-11T15:29:37Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ]
+    },
+    {
       "id": 929780783,
       "full_name": "Pearl-Luo/Tianyicraft",
       "aliases": [],
@@ -1263,6 +1280,23 @@
       ]
     },
     {
+      "id": 1484986965,
+      "full_name": "XEsx630/xiaoluobao-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-06T14:20:15Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ]
+    },
+    {
       "id": 1132127354,
       "full_name": "YiGuMoYan/lty_agent",
       "aliases": [],
@@ -1298,6 +1332,23 @@
       ]
     },
     {
+      "id": 1497672912,
+      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-15T11:17:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
+      ]
+    },
+    {
       "id": 1114130912,
       "full_name": "2362371984/luotianyi-website",
       "aliases": [],
@@ -1313,6 +1364,23 @@
       "evidence": [
         "github-search",
         "score:70"
+      ]
+    },
+    {
+      "id": 1488669435,
+      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
+      "aliases": [],
+      "category": "community-site",
+      "desc": "洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T15:38:29Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
       ]
     },
     {
@@ -1475,6 +1543,23 @@
       "evidence": [
         "github-search",
         "score:114"
+      ]
+    },
+    {
+      "id": 1476492478,
+      "full_name": "Hobjl-lian/astrobox-resource-979851832216",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "AstroBox 洛天依资源包",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-11-29T10:29:19Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
       ]
     },
     {
@@ -1822,6 +1907,23 @@
       "source": "queue-review",
       "evidence": [
         "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ]
+    },
+    {
+      "id": 1351027489,
+      "full_name": "orge-8/cv_lyric_context",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-28T09:58:49Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: maintainer approved"
       ]
     },
     {

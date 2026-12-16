@@ -26,12 +26,24 @@
       "issue": null
     },
     {
+      "id": 1488666467,
+      "full_name": "Aoi-Karlin/astrbot_plugin_vcpedia",
+      "reason": "中V 百科插件，覆盖全部中文虚拟歌手",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": 1317457432,
       "full_name": "api-evangelist/luotianyi",
       "reason": "第三方 API 目录自动生成页面，非洛天依项目",
       "by": "maintainer",
       "at": "2026-11-08",
       "issue": null
+    },
+    {
+      "id": 1336702649,
+      "full_name": "baobao1270/lrc-sharing-vc-albums",
+      "reason": "中V 专辑 LRC 站，洛天依仅贡献一个色值",
+      "added_at": "2026-12-16"
     },
     {
       "id": 1317835558,
@@ -66,6 +78,12 @@
       "issue": null
     },
     {
+      "id": 1210749148,
+      "full_name": "Guko-Project/Gokohime",
+      "reason": "QQ 机器人，默认音源为洛天依但支持 8 种声库，主题是通用群聊机器人",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": 1169915899,
       "full_name": "himyjan/yt-vsinger-singer-disover",
       "reason": "通用 VTuber 追踪平台，vsinger 仅作为检索关键词出现一次，非洛天依项目",
@@ -74,12 +92,24 @@
       "issue": null
     },
     {
+      "id": 1484350488,
+      "full_name": "hxj720614-bit/vka-gacha",
+      "reason": "中V 曲库抽卡，洛天依是 8 位歌姬之一",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": 691397867,
       "full_name": "hyrious/palette",
       "reason": "通用颜色工具集，仅 README 提及洛天依配色",
       "by": "maintainer",
       "at": "2026-11-08",
       "issue": null
+    },
+    {
+      "id": 1445333047,
+      "full_name": "jinyiwei2012/VocaloidTTS",
+      "reason": "通用 VOCALOID 调教工具，洛天依是测试用例",
+      "added_at": "2026-12-16"
     },
     {
       "id": 1153582434,
@@ -98,6 +128,12 @@
       "issue": null
     },
     {
+      "id": 906693670,
+      "full_name": "KOKOWORK/VPulse",
+      "reason": "音游，README 仅一句提及且已于 2026-12-10 宣布终止开发",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": 93931417,
       "full_name": "LovelyA72/8051qianchenrumeng",
       "reason": "8051 播放《千本樱》，与洛天依无关",
@@ -112,6 +148,12 @@
       "by": "maintainer",
       "at": "2026-11-08",
       "issue": null
+    },
+    {
+      "id": 997808324,
+      "full_name": "Luotianyi-0712/Luotianyi-0712.github.io",
+      "reason": "名字指向天依，实际是 Fuwari 博客模板，README 无一处提及",
+      "added_at": "2026-12-16"
     },
     {
       "id": 1136602267,
@@ -226,6 +268,12 @@
       "issue": null
     },
     {
+      "id": 1457754149,
+      "full_name": "wwwsh111/dsh-music",
+      "reason": "通用 DSH 音乐插件，洛天依是语调教流程示例",
+      "added_at": "2026-12-16"
+    },
+    {
       "id": 1364574748,
       "full_name": "xinxiangshiicheng/xinxiangshiicheng",
       "reason": "纯个人 profile 仓库，洛天依仅是横幅插画与兴趣标签",
@@ -264,6 +312,12 @@
       "by": "IPF-Sinon",
       "at": "2026-11-12",
       "issue": null
+    },
+    {
+      "id": 1490787004,
+      "full_name": "zcz712/astrbot_plugin_collection_gacha",
+      "reason": "通用收藏集抽卡，洛天依只是一个卡池配置",
+      "added_at": "2026-12-16"
     },
     {
       "id": 1425039329,
