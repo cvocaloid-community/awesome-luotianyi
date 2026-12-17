@@ -20,6 +20,8 @@ const ENGINE = [
   'scripts/lib/search.mjs',
   'scripts/lib/snapshot.mjs',
   'scripts/lib/swh.mjs',
+  'scripts/lib/i18n.mjs',
+  'scripts/lib/readme-template.mjs',
   'scripts/lib/util.mjs',
   'scripts/add-entry.mjs',
   'scripts/archive-snapshot.mjs',

@@ -2,8 +2,227 @@
   "version": 1,
   "entries": [
     {
+      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
+      "bytes": 4548,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "1a57danc3/chrome-luotianyi-theme",
+      "bytes": 604,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "2024080911015/luotianyi_model",
+      "bytes": 3732,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "2362371984/luotianyi-website",
+      "bytes": 19,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Abc133123/LTYAI-Agent",
+      "bytes": 2271,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Abc133123/LTYAI-ASI",
+      "bytes": 8246,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Agnarr1800/yanhe-luotianyi-1314",
+      "bytes": 1727,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "bytes": 6709,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
+      "bytes": 8211,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Aoi-Karlin/Luo_Tianyi_v6Accel",
+      "bytes": 212,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Arce0406/vsinger-translation",
+      "bytes": 21,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "bai111111/dsh-pet-luotianyi",
+      "error": "/repos/bai111111/dsh-pet-luotianyi/commits/HEAD -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Cartethyia-0612/Tianyicraft-Soundpack",
+      "bytes": 1635,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ChinaYosh007/LuoTianYi-pet",
+      "bytes": 335,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ClF3/tianyi-grub-theme",
+      "bytes": 657,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
       "full_name": "cyjin-yl/tianyitap",
       "bytes": 1463,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "cyu85289-gif/tianyi-dream-studio",
+      "bytes": 5474,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "D-6CF-X/vmap",
+      "bytes": 2934,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "dajunHuang/Luotianyi_Firework_Fabric_Mod",
+      "bytes": 640,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "dmnkx/vsinger-rn",
+      "bytes": 881,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Dragonzhi/luotianyi-song-list",
+      "bytes": 5095,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Drigrow/120712",
+      "bytes": 7083,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "duoduoeeee/hbv",
+      "bytes": 962,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Eiheir/Luo_Tianyi_Image",
+      "bytes": 6936,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "fanquanpp/mingyige",
+      "bytes": 6468,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ffccyy555/-",
+      "error": "/repos/ffccyy555/-/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Fujishima-Rurino/vsinger-song-finder",
+      "bytes": 1662,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "FunnyMudTureGoPee/CK3_Vsinger_mod",
+      "bytes": 61,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "fyf-buaa/LuoTianyi-db",
+      "bytes": 6356,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "fyf-buaa/luotianyi-feicuishi",
+      "bytes": 2893,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "fzr110911G/luotianyi",
+      "error": "/repos/fzr110911G/luotianyi/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "haufionect/tianyi-playground",
+      "bytes": 2277,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "hedanbaomi/tianyi-inspired-companion",
+      "bytes": 3811,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Hermite215/ACE-Vsinger-software-",
+      "bytes": 1984,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "hiluoxiaohe/luo-tianyi-sddm-login",
+      "bytes": 3133,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Hobjl-lian/astrobox-resource-979851832216",
+      "bytes": 64,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "HuTao71566/dsh-skin-tianyi-azure",
+      "bytes": 11123,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "HuxiaoRoar/Poilive2dNLTY1lingshi",
+      "bytes": 1007,
       "truncated": false,
       "saved_at": "2026-12-17"
     },
@@ -14,8 +233,185 @@
       "saved_at": "2026-12-17"
     },
     {
+      "full_name": "indoly/celestial-grub",
+      "bytes": 117,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "IPF-Sinon/dsh-pet-luotianyi",
+      "bytes": 8410,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "IPF-Sinon/LuoCast",
+      "bytes": 7826,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "J-SLY/LuoTianyi",
+      "bytes": 18,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
+      "bytes": 2863,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "jinyiwei2012/ar-tianyi",
+      "bytes": 4224,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "jinyiwei2012/Luo-Sandbox",
+      "bytes": 2734,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "jmgay114514/LuoTianyi",
+      "error": "/repos/jmgay114514/LuoTianyi/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Jobsecond/pigeon-pv-list",
+      "bytes": 16069,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Karunari-luoling/LuoTianYi_GrubTheme",
+      "bytes": 83,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Kevin14827/LuoTianyi-TTS",
+      "bytes": 3614,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "kindedddddddddddit/aliyun-luotianyi",
+      "bytes": 19428,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
+      "bytes": 260,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "klovelovely/6cf-f00",
+      "error": "/repos/klovelovely/6cf-f00/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "koibi2/Vocaloid-singer-name-in-VSQX",
+      "bytes": 1054,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Kotokowa/luotianyiPost",
+      "error": "/repos/Kotokowa/luotianyiPost/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
       "full_name": "LazyCreeper/LuoTianyi",
       "bytes": 1992,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "leisquid/vsinger-voicebank-packages-design",
+      "bytes": 1323,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "LIGHT-just/luotianyi.github.io",
+      "bytes": 1297,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "linhongyu3/Luo-Tianyi-cosplay-prompts",
+      "bytes": 1570,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "LinusTrevian/New-Singer-Grub",
+      "bytes": 1905,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "lishu620/luotianyi-wiki",
+      "bytes": 34967,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "llly712/pocket-tianyi",
+      "bytes": 4598,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "llly712/tianyi-desktop-pet",
+      "bytes": 2592,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "LonakoBc/luo-yi-ba",
+      "bytes": 4882,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "lty-hongsejinwei/dsh-luotianyi-skin",
+      "bytes": 4961,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Luke-lujunxian/Vocaloid-files",
+      "bytes": 341,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "luo-tian-yi/lty",
+      "bytes": 56,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "luo-tian-yi/lty_ver",
+      "bytes": 55,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "luotianyi-dev/luotianyi-random-lyric",
+      "bytes": 16498,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "luotianyi-dev/luotianyi-wordpress-librelive2d",
+      "bytes": 557,
       "truncated": false,
       "saved_at": "2026-12-17"
     },
@@ -26,14 +422,198 @@
       "saved_at": "2026-12-17"
     },
     {
+      "full_name": "luotianyi-dev/stickers-luotianyi-http-code",
+      "bytes": 702,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "luotianyi712-lab/luotianyi",
+      "error": "/repos/luotianyi712-lab/luotianyi/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Maitokine/luotianyipet",
+      "bytes": 14728,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "mcxianyujun/luo-tianyi-piano",
+      "bytes": 6151,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "MeetWq/vocal-album-list",
+      "bytes": 31830,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "memorydream/CyanStars",
+      "bytes": 2470,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "mistrain1128/rainlove-opensource",
+      "bytes": 5133,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "MUKEKANN/Luo-Agent",
+      "bytes": 2860,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
+      "bytes": 6961,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Not-the-same/luotianyi",
+      "error": "/repos/Not-the-same/luotianyi/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Oallay2/dsh-pet-luotianyi",
+      "bytes": 7263,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "orge-8/cv_lyric_context",
+      "bytes": 76786,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ourcx/luotianyi-ai-passport",
+      "bytes": 4526,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Pearl-Luo/Tianyicraft",
+      "bytes": 5313,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "qifanmaker/LuoTianyi-Agent",
+      "bytes": 3391,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "qqwqqk/Vocaloid.github.io",
+      "bytes": 539,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Rhonsua/deskpet",
+      "bytes": 46841,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Sakaki773/Vsinger_reversi",
+      "bytes": 11276,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Sakaki773/VsingerShudu",
+      "bytes": 5338,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "SamXiaoyiyuan/luotianyi-chatbot",
+      "bytes": 39028,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
       "full_name": "SheepLiu712/Agent-LuoTianyi",
       "bytes": 13367,
       "truncated": false,
       "saved_at": "2026-12-17"
     },
     {
+      "full_name": "SomeVincentZyuMaths/luo-tianyi-chuang-pv",
+      "bytes": 30004,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ssYanhuo/LuoTianyi-Watchface",
+      "bytes": 22,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "StarryFirefly-Armillary/Tianyi-Claude-Pet",
+      "bytes": 2421,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "sunny-luoyun/bilibili_vc",
+      "bytes": 10401,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "tianyi-fanclub/tianyi-birthday-countdown",
+      "bytes": 269,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
+      "bytes": 1213,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "tito-xiao/tianyin",
+      "bytes": 6428,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
       "full_name": "unsignedzhang/luotianyi-live2d",
       "bytes": 3822,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Vctrkk/JingHuaShuiYue-ShuangSheng",
+      "bytes": 1062,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Vel044/vsinger-fanclub-card",
+      "bytes": 2131,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "w8888-hh/luotianyi-running-app",
+      "bytes": 13073,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
+      "bytes": 20040,
       "truncated": false,
       "saved_at": "2026-12-17"
     },
@@ -47,6 +627,92 @@
       "full_name": "xdedmmc2/GPT-SoVITS-Luo-Tianyi",
       "bytes": 2565,
       "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "XEsx630/xiaoluobao-pet",
+      "bytes": 5919,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "xiaoluo-712/luotianyi-chat",
+      "error": "/repos/xiaoluo-712/luotianyi-chat/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "XinChengP/Luo_Tianyi_Image",
+      "bytes": 230,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "xxy150310git/LTY-GAME",
+      "bytes": 2094,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "YiGuMoYan/lty_agent",
+      "bytes": 5655,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Yiying-P/VOCAL-Browser",
+      "bytes": 1522,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "yumuq/Luo-Tianyi",
+      "bytes": 83,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "yunmianY/luotianyi_blog",
+      "error": "/repos/yunmianY/luotianyi_blog/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "YYRMMAYO/xuxin-desktop-pet",
+      "bytes": 6079,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "YYYYYuno/gouzhi-qishi-mv",
+      "bytes": 9671,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
+      "bytes": 4943,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "zb23333ww/koishi-plugin-vsinger-gacha",
+      "bytes": 9188,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "Zenflash233/luotianyi-10th-grub-theme",
+      "bytes": 1791,
+      "truncated": false,
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "zxt4230980/LuoTianyiVOCALOID",
+      "error": "/repos/zxt4230980/LuoTianyiVOCALOID/readme -> 404",
+      "saved_at": "2026-12-17"
+    },
+    {
+      "full_name": "ZYZXYYDS/LuoTianYi",
+      "error": "/repos/ZYZXYYDS/LuoTianYi/readme -> 404",
       "saved_at": "2026-12-17"
     }
   ]

@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-17T04:11:14.322Z",
+  "generated_at": "2026-12-17T04:20:07.695Z",
   "listed": [
-    {
-      "full_name": "cyjin-yl/tianyitap",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
     {
       "full_name": "unsignedzhang/luotianyi-live2d",
       "current": "luotianyi",
@@ -42,8 +36,7 @@
     {
       "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
       "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character",
+      "expected": "luotianyi",
       "tags_before": [
         "theme-skin",
         "audio-assets",
@@ -55,7 +48,8 @@
         "theme-skin",
         "voicebank",
         "sticker"
-      ]
+      ],
+      "action": "retag"
     },
     {
       "full_name": "x66ccff/lty-lv2d-v3",
@@ -130,7 +124,8 @@
     {
       "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
       "current": "luotianyi",
-      "expected": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
       "tags_before": [
         "tts-ai",
         "game-mod",
@@ -142,8 +137,7 @@
         "tts-ai",
         "audio-assets",
         "agent"
-      ],
-      "action": "retag"
+      ]
     },
     {
       "full_name": "luotianyi-dev/stickers-luotianyi-http-code",
@@ -188,7 +182,7 @@
       "action": "reassign-character"
     },
     {
-      "full_name": "MeetWq/vocal-album-list",
+      "full_name": "YYRMMAYO/xuxin-desktop-pet",
       "current": "luotianyi",
       "expected": "other",
       "action": "reassign-character"
@@ -208,12 +202,6 @@
         "gptsovits"
       ],
       "action": "retag"
-    },
-    {
-      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
     },
     {
       "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
@@ -300,12 +288,6 @@
       "action": "retag"
     },
     {
-      "full_name": "Hermite215/ACE-Vsinger-software-",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
       "full_name": "jinyiwei2012/Luo-Sandbox",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -344,7 +326,8 @@
     {
       "full_name": "klovelovely/6cf-f00",
       "current": "luotianyi",
-      "expected": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
       "tags_before": [
         "theme-skin",
         "audio-assets",
@@ -354,8 +337,7 @@
         "community-site",
         "theme-skin",
         "audio-assets"
-      ],
-      "action": "retag"
+      ]
     },
     {
       "full_name": "leisquid/vsinger-voicebank-packages-design",
@@ -598,12 +580,6 @@
       "action": "retag"
     },
     {
-      "full_name": "koibi2/Vocaloid-singer-name-in-VSQX",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
       "full_name": "Kotokowa/luotianyiPost",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -734,7 +710,7 @@
       "action": "reassign-character"
     },
     {
-      "full_name": "tito-xiao/tianyin",
+      "full_name": "Vel044/vsinger-fanclub-card",
       "current": "luotianyi",
       "expected": "other",
       "action": "reassign-character"
@@ -967,7 +943,7 @@
   "excluded": [],
   "summary": {
     "listed_total": 121,
-    "listed_needing_action": 54,
+    "listed_needing_action": 50,
     "low_total": 46,
     "low_worth_listing": 14,
     "rejected_total": 43,

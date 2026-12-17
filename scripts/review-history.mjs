@@ -16,6 +16,14 @@ function readJson(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
 }
 
+// Character detection is much weaker without the README: the name and a one-line
+// description rarely name the character, while the README usually does.
+function readmeFor(root, fullName) {
+  try {
+    return fs.readFileSync(path.join(root, 'data/archive/readme', String(fullName).replace('/', '__') + '.md'), 'utf8');
+  } catch { return ''; }
+}
+
 function main() {
   const args = parseArgs(process.argv.slice(2));
   const root = path.resolve(args.root || process.cwd());
@@ -34,7 +42,7 @@ function main() {
     const expected = assignCharacter({
       full_name: entry.full_name, name: String(entry.full_name).split('/')[1],
       desc: entry.desc, topics: entry.topics || []
-    }, characters, '');
+    }, characters, readmeFor(root, entry.full_name));
     const item = { full_name: entry.full_name, current: entry.character || null, expected };
     if (entry.character && entry.character !== expected) item.action = 'reassign-character';
     const nextTags = assignTags(entry, tagsConfig, manual);

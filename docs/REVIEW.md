@@ -7,7 +7,7 @@
 | 项 | 数量 |
 | --- | --- |
 | listed_total | 121 |
-| listed_needing_action | 54 |
+| listed_needing_action | 50 |
 | low_total | 46 |
 | low_worth_listing | 14 |
 | rejected_total | 43 |
@@ -15,14 +15,11 @@
 
 ## 已收录：需要调整
 
-- `cyjin-yl/tianyitap` — reassign-character
-  - 角色：luotianyi → other
 - `unsignedzhang/luotianyi-live2d` — retag
   - 标签：["desktop-pet","live2d","community-site"] → ["live2d","desktop-pet","community-site"]
 - `xdedmmc2/GPT-SoVITS-Luo-Tianyi` — retag
   - 标签：["live2d","tts-ai","gptsovits"] → ["tts-ai","live2d","gptsovits"]
-- `luotianyi-dev/stickers-bilibili-chinese-vocaloid` — reassign-character
-  - 角色：luotianyi → other
+- `luotianyi-dev/stickers-bilibili-chinese-vocaloid` — retag
   - 标签：["theme-skin","audio-assets","voicebank","sticker"] → ["audio-assets","theme-skin","voicebank","sticker"]
 - `x66ccff/lty-lv2d-v3` — retag
   - 标签：["desktop-pet","live2d","community-site"] → ["live2d","desktop-pet","community-site"]
@@ -32,7 +29,8 @@
   - 标签：["tts-ai","audio-assets","community-site","web","music"] → ["community-site","tts-ai","audio-assets","web","music"]
 - `alsunmengy/LuoTianyi-PCB-Art` — retag
   - 标签：["theme-skin","game-mod","countdown","hardware"] → ["game-mod","theme-skin","countdown","hardware"]
-- `wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world` — retag
+- `wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world` — reassign-character
+  - 角色：luotianyi → other
   - 标签：["tts-ai","game-mod","audio-assets","agent"] → ["game-mod","tts-ai","audio-assets","agent"]
 - `luotianyi-dev/stickers-luotianyi-http-code` — retag
   - 标签：["theme-skin","data-tools","sticker"] → ["data-tools","theme-skin","sticker"]
@@ -40,12 +38,10 @@
   - 标签：["live2d","tts-ai","gptsovits","mcp","agent"] → ["tts-ai","live2d","gptsovits","mcp","agent"]
 - `JingyuNankin/StatisticsOfChineseVirtualSingers` — reassign-character
   - 角色：luotianyi → other
-- `MeetWq/vocal-album-list` — reassign-character
+- `YYRMMAYO/xuxin-desktop-pet` — reassign-character
   - 角色：luotianyi → other
 - `Kevin14827/LuoTianyi-TTS` — retag
   - 标签：["live2d","tts-ai","gptsovits"] → ["tts-ai","live2d","gptsovits"]
-- `tianyi-fanclub/tianyi-covered-song-lyrics` — reassign-character
-  - 角色：luotianyi → other
 - `zb23333ww/astrbot_plugin_vsinger_gacha` — reassign-character
   - 角色：luotianyi → other
   - 标签：["tts-ai","game-mod","community-site","mcp"] → ["game-mod","tts-ai","community-site","mcp"]
@@ -57,13 +53,12 @@
   - 标签：["audio-assets","community-site"] → ["community-site","audio-assets"]
 - `ffccyy555/-` — retag
   - 标签：["audio-assets","docs","music"] → ["docs","audio-assets","music"]
-- `Hermite215/ACE-Vsinger-software-` — reassign-character
-  - 角色：luotianyi → other
 - `jinyiwei2012/Luo-Sandbox` — retag
   - 标签：["tts-ai","game-mod","community-site","minecraft","mcp"] → ["game-mod","tts-ai","community-site","minecraft","mcp"]
 - `kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source` — retag
   - 标签：["data-tools","audio-assets","voicebank"] → ["audio-assets","data-tools","voicebank"]
-- `klovelovely/6cf-f00` — retag
+- `klovelovely/6cf-f00` — reassign-character
+  - 角色：luotianyi → other
   - 标签：["theme-skin","audio-assets","community-site"] → ["community-site","theme-skin","audio-assets"]
 - `leisquid/vsinger-voicebank-packages-design` — reassign-character
   - 角色：luotianyi → other
@@ -102,8 +97,6 @@
   - 标签：["audio-assets","community-site"] → ["community-site","audio-assets"]
 - `kindedddddddddddit/aliyun-luotianyi` — retag
   - 标签：["desktop-pet","tts-ai","community-site"] → ["tts-ai","desktop-pet","community-site"]
-- `koibi2/Vocaloid-singer-name-in-VSQX` — reassign-character
-  - 角色：luotianyi → other
 - `Kotokowa/luotianyiPost` — retag
   - 标签：["theme-skin","community-site","image"] → ["community-site","theme-skin","image"]
 - `LIGHT-just/luotianyi.github.io` — retag
@@ -122,7 +115,7 @@
   - 标签：["tts-ai","data-tools","audio-assets","community-site","mcp"] → ["data-tools","tts-ai","audio-assets","community-site","mcp"]
 - `sunny-luoyun/bilibili_vc` — reassign-character
   - 角色：luotianyi → other
-- `tito-xiao/tianyin` — reassign-character
+- `Vel044/vsinger-fanclub-card` — reassign-character
   - 角色：luotianyi → other
 - `xxy150310git/LTY-GAME` — retag
   - 标签：["data-tools","game-mod","audio-assets","music","game"] → ["game-mod","data-tools","audio-assets","music","game"]
