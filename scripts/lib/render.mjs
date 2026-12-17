@@ -1,8 +1,9 @@
 import { MARKERS, replaceBlock } from './util.mjs';
+import { buildRanking, RANK_RENDER_LIMIT, tagCounts, byTag } from './rank.mjs';
 
 const BT = String.fromCharCode(96);
 
-function clean(text, limit) {
+export function clean(text, limit) {
   const value = String(text || '')
     .replace(/[\r\n\t]+/g, ' ')
     .replace(/\|/g, '/')
@@ -14,70 +15,46 @@ function clean(text, limit) {
   return value.slice(0, cut - 1).trimEnd() + '…';
 }
 
-function label(category, lang) {
-  const name = lang === 'en' ? category.en : category.zh;
-  return (category.emoji ? category.emoji + ' ' : '') + name;
+export function tagLabel(tagsConfig, id, lang) {
+  const t = (tagsConfig.tags || []).find((x) => x.id === id);
+  if (!t) return id;
+  return lang === 'en' ? (t.en || t.zh || id) : (t.zh || id);
 }
 
-export function categoryOrder(taxonomy) {
-  const list = (taxonomy.categories || []).slice();
-  list.sort((a, b) => Number(a.order || 0) - Number(b.order || 0) || String(a.id).localeCompare(String(b.id)));
-  return list;
+function tagList(entry, tagsConfig, lang) {
+  const ids = entry.tags || [];
+  if (!ids.length) return '';
+  return ids.map((id) => tagLabel(tagsConfig, id, lang)).join(', ');
 }
 
-export function renderEntries(entries, taxonomy, lang) {
-  const categories = categoryOrder(taxonomy);
-  const known = new Set(categories.map((item) => item.id));
-  const lines = [];
-  const leftovers = entries.filter((entry) => !known.has(entry.category));
-  for (const category of categories) {
-    const items = entries
-      .filter((entry) => entry.category === category.id)
-      .sort((a, b) => (Number(b.stars || 0) - Number(a.stars || 0)) || String(a.full_name).localeCompare(String(b.full_name)));
-    if (!items.length) continue;
-    lines.push('### ' + label(category, lang) + ' (' + items.length + ')');
-    lines.push('');
-    for (const item of items) {
-      const name = item.full_name || 'unknown';
-      const meta = [];
-      if (item.stars) meta.push('★' + item.stars);
-      if (item.language) meta.push(item.language);
-      if (item.archived) meta.push(lang === 'en' ? 'archived' : '已归档');
-      const desc = clean(item.desc, 150);
-      // A dead upstream must not read as a live project. The entry keeps its history and
-      // points at wherever the work continues.
-      const successor = item.supersededBy;
-      if (successor) meta.push(lang === 'en' ? 'moved' : '已迁移');
-      let line = '- [' + name + '](https://github.com/' + name + ')';
-      if (meta.length) line += ' ' + BT + meta.join(' · ') + BT;
-      if (desc) line += ' — ' + desc;
-      if (successor) {
-        line += lang === 'en'
-          ? ' → original repo is gone, continued at [' + successor + '](https://github.com/' + successor + ')'
-          : ' → 原仓库已失效，由 [' + successor + '](https://github.com/' + successor + ') 接续'
-      }
-      lines.push(line);
-    }
-    lines.push('');
+/** One README line. Featured entries have no number; ranked ones are prefixed. */
+export function entryLine(entry, options) {
+  const opts = options || {};
+  const lang = opts.lang || 'zh';
+  const tagsConfig = opts.tagsConfig || { tags: [] };
+  const name = entry.full_name || 'unknown';
+  const meta = [];
+  if (entry.stars) meta.push('★' + entry.stars);
+  if (entry.language) meta.push(entry.language);
+  const tags = tagList(entry, tagsConfig, lang);
+  if (tags) meta.push((lang === 'en' ? 'tags: ' : '标签: ') + tags);
+  const desc = clean(entry.desc, 150);
+  const prefix = opts.rank ? opts.rank + '. ' : '';
+  let line = prefix + '[' + name + '](https://github.com/' + name + ')';
+  if (meta.length) line += ' ' + BT + meta.join(' · ') + BT;
+  if (desc) line += ' — ' + desc;
+  const successor = entry.supersededBy;
+  if (successor) {
+    line += lang === 'en'
+      ? ' → original repo is gone, continued at [' + successor + '](https://github.com/' + successor + ')'
+      : ' → 原仓库已失效，由 [' + successor + '](https://github.com/' + successor + ') 接续';
   }
-  if (leftovers.length) {
-    lines.push('### ' + (lang === 'en' ? 'Uncategorised' : '未分类') + ' (' + leftovers.length + ')');
-    lines.push('');
-    for (const item of leftovers) lines.push('- [' + item.full_name + '](https://github.com/' + item.full_name + ')');
-    lines.push('');
-  }
-  if (!lines.length) {
-    lines.push(lang === 'en' ? '_No entries yet — the catalog is being seeded._' : '_暂无条目 — 索引正在初始化。_');
-    lines.push('');
-  }
-  return lines.join('\n');
+  return line;
 }
 
-export function renderStats(entries, taxonomy, lang) {
-  const categories = categoryOrder(taxonomy);
-  const total = entries.length;
-  const byCategory = new Map();
-  for (const entry of entries) byCategory.set(entry.category, (byCategory.get(entry.category) || 0) + 1);
+export function renderStats(entries, tagsConfig, lang) {
+  const counts = tagCounts(entries);
+  const topics = (tagsConfig.tags || []).filter((t) => t.kind === 'topic');
   const languages = new Map();
   for (const entry of entries) {
     const key = entry.language || 'other';
@@ -86,10 +63,6 @@ export function renderStats(entries, taxonomy, lang) {
   const topLanguages = Array.from(languages.entries())
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, 6);
-  // This used to report the newest pushed_at across entries, which reads as "the data was
-  // updated then" but actually means "some repository pushed then" -- two unrelated facts
-  // that agree only by accident. Report the catalog build date instead, and keep the
-  // activity figure as its own labelled number.
   const day = new Date().toISOString().slice(0, 10);
   let newest = '';
   for (const entry of entries) {
@@ -97,32 +70,197 @@ export function renderStats(entries, taxonomy, lang) {
     if (stamp && stamp > newest) newest = stamp;
   }
   const active = newest ? newest.slice(0, 10) : '-';
-  const activeCategories = categories.filter((category) => byCategory.get(category.id)).length;
   const lines = [];
   if (lang === 'en') {
-    lines.push('**' + total + ' repositories · ' + activeCategories + ' categories · built ' + day + ' · newest repository activity ' + active + '**');
+    lines.push('**' + entries.length + ' repositories · ' + topics.length + ' categories · built ' + day + ' · newest repository activity ' + active + '**');
     lines.push('');
     lines.push('| Category | Repos |');
     lines.push('| --- | --- |');
   } else {
-    lines.push('**' + total + ' 个仓库 · ' + activeCategories + ' 个分类 · 构建于 ' + day + ' · 最新仓库活动 ' + active + '**');
+    lines.push('**' + entries.length + ' 个仓库 · ' + topics.length + ' 个分类 · 构建于 ' + day + ' · 最新仓库活动 ' + active + '**');
     lines.push('');
     lines.push('| 分类 | 仓库数 |');
     lines.push('| --- | --- |');
   }
-  for (const category of categories) {
-    const count = byCategory.get(category.id) || 0;
-    if (!count) continue;
-    lines.push('| ' + label(category, lang) + ' | ' + count + ' |');
+  for (const t of topics) {
+    const n = counts.get(t.id) || 0;
+    if (!n) continue;
+    lines.push('| ' + tagLabel(tagsConfig, t.id, lang) + ' | ' + n + ' |');
   }
   lines.push('');
-  lines.push('**' + (lang === 'en' ? 'Primary languages' : '主要语言') + '**：' + topLanguages.map((item) => item[0] + ' (' + item[1] + ')').join(' · '));
+  lines.push('**' + (lang === 'en' ? 'Primary languages' : '主要语言') + '**：' + topLanguages.map((x) => x[0] + ' (' + x[1] + ')').join(' · '));
   lines.push('');
   return lines.join('\n');
 }
 
-export function renderReadme(template, registry, lang) {
+/** The five README sections, in order. Shared by sub-repos and the main repo. */
+export function renderSections(state) {
+  const { entries, featuredNames, tagsConfig, lang, lowEntries, excludedCount, siteUrl, isMain, subrepos } = state;
+  const ranking = buildRanking(entries, featuredNames);
+  const opts = { lang, tagsConfig };
+  const L = [];
+  const H = (zh, en) => (lang === 'en' ? en : zh);
+
+  L.push('## ' + H('精选列表（人工认定）', 'Featured'));
+  L.push('');
+  if (!ranking.featured.length) {
+    L.push(H('_暂无人工精选条目。_', '_No featured entries yet._'));
+  } else {
+    for (const e of ranking.featured) L.push(entryLine(e, opts));
+  }
+  L.push('');
+
+  L.push('## ' + H('推荐列表', 'Recommended'));
+  L.push('');
+  L.push(H('_程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_', '_Automatically the top 5 by stars, excluding featured entries and those with 0 stars._'));
+  L.push('');
+  if (!ranking.recommended.length) {
+    L.push(H('_暂无推荐条目。_', '_Nothing recommended yet._'));
+  } else {
+    for (const x of ranking.recommended) L.push(entryLine(x.entry, { ...opts, rank: x.rank }));
+  }
+  L.push('');
+
+  L.push('## ' + H('排行列表', 'Ranked'));
+  L.push('');
+  if (!ranking.ranked.length) {
+    L.push(H('_暂无更多条目。_', '_No further entries._'));
+  } else {
+    for (const x of ranking.ranked) L.push(entryLine(x.entry, { ...opts, rank: x.rank }));
+  }
+  if (ranking.rest.length) {
+    L.push('');
+    L.push('→ ' + H('第 ' + (RANK_RENDER_LIMIT + 1) + ' 位起见 [docs/RANKING.md](docs/RANKING.md)', 'Entries from #' + (RANK_RENDER_LIMIT + 1) + ' onward: [docs/RANKING.md](docs/RANKING.md)'));
+  }
+  L.push('');
+
+  L.push('## ' + H('相关性较低列表', 'Low relevance'));
+  L.push('');
+  if (!lowEntries || !lowEntries.length) {
+    L.push(H('_暂无。_', '_None._'));
+  } else {
+    for (const e of lowEntries) {
+      const desc = clean(e.desc, 120);
+      L.push('- [' + e.full_name + '](https://github.com/' + e.full_name + ')' + (e.stars ? ' ' + BT + '★' + e.stars + BT : '') + (desc ? ' — ' + desc : ''));
+    }
+  }
+  L.push('');
+
+  L.push('## ' + H('已排除列表', 'Excluded'));
+  L.push('');
+  L.push('→ ' + H('已排除 ' + (excludedCount || 0) + ' 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)', (excludedCount || 0) + ' repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)'));
+  L.push('');
+
+  L.push('## ' + H('标签排行', 'By tag'));
+  L.push('');
+  const counts = tagCounts(entries);
+  const used = (tagsConfig.tags || []).filter((t) => (counts.get(t.id) || 0) > 0);
+  if (!used.length) {
+    L.push(H('_暂无。_', '_None._'));
+  } else {
+    L.push(H('完整标签索引见 [docs/TAGS.md](docs/TAGS.md)。', 'Full tag index: [docs/TAGS.md](docs/TAGS.md).'));
+    L.push('');
+    for (const t of used) {
+      L.push('- [' + tagLabel(tagsConfig, t.id, lang) + '](docs/tags/' + t.id + '.md) (' + (counts.get(t.id) || 0) + ')');
+    }
+  }
+  L.push('');
+
+  if (isMain && subrepos && subrepos.length) {
+    L.push('## ' + H('角色分卷', 'Character volumes'));
+    L.push('');
+    L.push('| ' + H('角色', 'Character') + ' | ' + H('仓库', 'Repository') + ' |');
+    L.push('| --- | --- |');
+    for (const s of subrepos) L.push('| ' + s.zh + ' | [' + s.repo + '](https://github.com/cvocaloid-community/' + s.repo + ') |');
+    L.push('');
+    if (siteUrl) {
+      L.push('→ ' + H('在线搜索站：' + siteUrl, 'Searchable site: ' + siteUrl));
+      L.push('');
+    }
+  }
+  return L.join('\n');
+}
+
+/** Tag ranking documents (docs/TAGS.md and docs/tags/<id>.md). */
+export function renderTagDocs(entries, tagsConfig, lang) {
+  const counts = tagCounts(entries);
+  const used = (tagsConfig.tags || []).filter((t) => (counts.get(t.id) || 0) > 0);
+  const H = (zh, en) => (lang === 'en' ? en : zh);
+  const overview = [];
+  overview.push('# ' + H('标签索引', 'Tag index'));
+  overview.push('');
+  overview.push(H('每个标签的完整排行见对应文档。', 'Each tag has its own ranked document.'));
+  overview.push('');
+  overview.push('| ' + H('标签', 'Tag') + ' | ' + H('数量', 'Count') + ' |');
+  overview.push('| --- | --- |');
+  for (const t of used) overview.push('| [' + tagLabel(tagsConfig, t.id, lang) + '](tags/' + t.id + '.md) | ' + (counts.get(t.id) || 0) + ' |');
+  overview.push('');
+  const perTag = new Map();
+  for (const t of used) {
+    const items = byTag(entries, t.id);
+    const lines = [];
+    lines.push('# ' + tagLabel(tagsConfig, t.id, lang) + ' (' + items.length + ')');
+    lines.push('');
+    lines.push('← [' + H('返回标签索引', 'Back to tag index') + '](../TAGS.md)');
+    lines.push('');
+    items.forEach((e, i) => {
+      if (i >= RANK_RENDER_LIMIT) return;
+      lines.push(entryLine(e, { lang, tagsConfig, rank: i + 1 }));
+    });
+    if (items.length > RANK_RENDER_LIMIT) {
+      lines.push('');
+      lines.push('→ ' + H('第 ' + (RANK_RENDER_LIMIT + 1) + ' 位起见 [RANKING.md](../RANKING.md)', 'From #' + (RANK_RENDER_LIMIT + 1) + ': [RANKING.md](../RANKING.md)'));
+    }
+    lines.push('');
+    perTag.set(t.id, lines.join('\n'));
+  }
+  return { overview: overview.join('\n'), perTag };
+}
+
+/** docs/RANKING.md -- the full list beyond the README limit. */
+export function renderRankingDoc(entries, featuredNames, tagsConfig, lang) {
+  const ranking = buildRanking(entries, featuredNames);
+  const H = (zh, en) => (lang === 'en' ? en : zh);
+  const lines = [];
+  lines.push('# ' + H('完整排行', 'Full ranking'));
+  lines.push('');
+  lines.push('← [' + H('返回索引', 'Back to index') + '](../README.md)');
+  lines.push('');
+  lines.push(H('共 ' + ranking.all.length + ' 个条目，按 Star 数排列。', ranking.all.length + ' entries, ordered by stars.'));
+  lines.push('');
+  for (const x of ranking.all) lines.push(entryLine(x.entry, { lang, tagsConfig, rank: x.rank }));
+  lines.push('');
+  return lines.join('\n');
+}
+
+/** docs/EXCLUDED.md -- the only place excluded entries are listed in full. */
+export function renderExcludedDoc(excluded, rejected, lang) {
+  const H = (zh, en) => (lang === 'en' ? en : zh);
+  const lines = [];
+  lines.push('# ' + H('已排除名单', 'Excluded list'));
+  lines.push('');
+  lines.push('← [' + H('返回索引', 'Back to index') + '](../README.md)');
+  lines.push('');
+  lines.push(H('技术性排除 ' + excluded.length + ' 个，人工否决 ' + rejected.length + ' 个。**一旦落定，自动化不再提出。**', excluded.length + ' technically excluded, ' + rejected.length + ' rejected. Once settled, automation never re-proposes them.'));
+  lines.push('');
+  lines.push('## ' + H('技术性排除', 'Excluded'));
+  lines.push('');
+  if (!excluded.length) lines.push(H('_暂无。_', '_None._'));
+  for (const e of excluded) lines.push('- ' + e.full_name + (e.reason ? ' — ' + clean(e.reason, 120) : ''));
+  lines.push('');
+  lines.push('## ' + H('人工否决', 'Rejected'));
+  lines.push('');
+  if (!rejected.length) lines.push(H('_暂无。_', '_None._'));
+  for (const e of rejected) lines.push('- ' + e.full_name + (e.reason ? ' — ' + clean(e.reason, 120) : ''));
+  lines.push('');
+  return lines.join('\n');
+}
+
+export function renderReadme(template, registry, lang, extra) {
+  const opts = extra || {};
   const entries = registry.listed.entries;
-  const withStats = replaceBlock(template, MARKERS.statsBegin, MARKERS.statsEnd, renderStats(entries, registry.taxonomy, lang));
-  return replaceBlock(withStats, MARKERS.entriesBegin, MARKERS.entriesEnd, renderEntries(entries, registry.taxonomy, lang));
+  const stats = renderStats(entries, opts.tagsConfig || { tags: [] }, lang);
+  const withStats = replaceBlock(template, MARKERS.statsBegin, MARKERS.statsEnd, stats);
+  const sections = renderSections({ ...opts, entries, lang });
+  return replaceBlock(withStats, MARKERS.entriesBegin, MARKERS.entriesEnd, sections);
 }

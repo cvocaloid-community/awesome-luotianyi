@@ -439,3 +439,5 @@
 {"at":"2026-12-16T17:59:37Z","action":"radar-scan","scanned":35,"queued":0,"excluded":0,"skipped":34,"watermark":"2026-12-16"}
 {"at":"2026-12-16T20:31:16Z","action":"catalog-scan","scanned":24,"queued":1,"excluded":0,"updated":0,"water":"2026-12-16"}
 {"at":"2026-12-17T00:10:04Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T00:46:08Z","action":"migrate-multirepo","tagged":121,"moved_to_low":46}
+{"at":"2026-12-17T00:47:10Z","action":"retag","changed":73}

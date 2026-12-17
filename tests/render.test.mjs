@@ -1,103 +1,97 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { renderEntries, renderStats, renderReadme, categoryOrder } from '../scripts/lib/render.mjs';
+import { renderStats, renderSections, entryLine, renderTagDocs, renderExcludedDoc } from '../scripts/lib/render.mjs';
 
 const BT = String.fromCharCode(96);
 
-const taxonomy = {
-  categories: [
-    { id: 'desktop-pet', zh: '桌面宠物', en: 'Desktop Pets', emoji: '🐱', order: 1 },
-    { id: 'live2d', zh: 'Live2D', en: 'Live2D', emoji: '🎭', order: 2 },
-    { id: 'docs', zh: '教程与文档', en: 'Docs', emoji: '📚', order: 3 }
-  ],
-  fallback: 'desktop-pet'
+const tagsConfig = {
+  tags: [
+    { id: 'desktop-pet', zh: '桌面宠物', en: 'Desktop Pet', kind: 'topic', order: 1 },
+    { id: 'tts-ai', zh: '语音合成', en: 'TTS', kind: 'topic', order: 2 },
+    { id: 'other', zh: '其他', en: 'Other', kind: 'feature', order: 99 }
+  ]
 };
 
 function entry(over) {
   return {
-    id: 1,
     full_name: 'alice/pet',
     desc: '一个洛天依桌宠',
     stars: 10,
     language: 'TypeScript',
     pushed_at: '2026-01-05T00:00:00Z',
-    category: 'desktop-pet',
+    tags: ['desktop-pet', 'other'],
     ...over
   };
 }
 
-test('entries render under their category, sorted by stars desc', () => {
-  const out = renderEntries([entry({ stars: 5, full_name: 'b/five' }), entry({ id: 2, stars: 50, full_name: 'a/fifty' })], taxonomy, 'zh');
-  assert.match(out, /### 🐱 桌面宠物 \(2\)/);
-  const aIndex = out.indexOf('[a/fifty]');
-  const bIndex = out.indexOf('[b/five]');
-  assert.ok(aIndex > 0 && aIndex < bIndex, 'higher stars first');
+test('an entry line carries stars, language, tags and description', () => {
+  const line = entryLine(entry({}), { lang: 'zh', tagsConfig });
+  assert.match(line, /\[alice\/pet\]\(https:\/\/github\.com\/alice\/pet\)/);
+  assert.match(line, /★10/);
+  assert.match(line, /TypeScript/);
+  assert.match(line, /标签: 桌面宠物, 其他/);
+  assert.match(line, /一个洛天依桌宠/);
 });
 
-test('empty category sections are skipped and empty list falls back to placeholder', () => {
-  const out = renderEntries([entry()], taxonomy, 'zh');
-  assert.equal(out.includes('### 🎭 Live2D'), false);
-  const empty = renderEntries([], taxonomy, 'zh');
-  assert.match(empty, /暂无条目/);
+test('a ranked line is numbered and a featured line is not', () => {
+  assert.match(entryLine(entry({}), { lang: 'zh', tagsConfig, rank: 7 }), /^7\. /);
+  assert.doesNotMatch(entryLine(entry({}), { lang: 'zh', tagsConfig }), /^[0-9]+\. /);
 });
 
-test('descriptions are flattened, escapes pipes and truncated', () => {
-  const long = 'x'.repeat(400);
-  const out = renderEntries([entry({ desc: 'line1\nline2 | pipe [bracket] ' + long })], taxonomy, 'zh');
-  assert.equal(out.includes('\n- ['), true);
-  const line = out.split('\n').find((item) => item.startsWith('- [alice/pet]'));
-  assert.equal(line.includes('|'), false);
-  assert.equal(line.includes('line1 line2'), true);
-  assert.ok(line.length < 260);
-  assert.ok(line.includes('…'));
+test('a superseded entry says where it went', () => {
+  const line = entryLine(entry({ supersededBy: 'bob/pet' }), { lang: 'zh', tagsConfig });
+  assert.match(line, /原仓库已失效/);
+  assert.match(line, /bob\/pet/);
 });
 
-test('unknown category entries are collected in an uncategorised section', () => {
-  const out = renderEntries([entry({ category: 'ghost' })], taxonomy, 'zh');
-  assert.match(out, /### 未分类 \(1\)/);
+test('stats report counts by topic tag and the build date', () => {
+  const out = renderStats([entry({}), entry({ full_name: 'b/x', tags: ['tts-ai', 'other'] })], tagsConfig, 'zh');
+  assert.match(out, /2 个仓库/);
+  assert.match(out, /构建于 \d{4}-\d{2}-\d{2}/);
+  assert.match(out, /桌面宠物 \| 1/);
 });
 
-test('stats block reports totals and per-category counts', () => {
-  const stats = renderStats([entry(), entry({ id: 2, category: 'live2d' })], taxonomy, 'zh');
-  assert.match(stats, /2 个仓库/);
-  assert.match(stats, /\| 🐱 桌面宠物 \| 1 \|/);
-  assert.match(stats, /最新仓库活动 2026-01-05/);
+test('sections appear in the required order', () => {
+  const out = renderSections({ entries: [entry({})], featuredNames: [], tagsConfig, lang: 'zh', lowEntries: [], excludedCount: 0 });
+  const order = ['精选列表', '推荐列表', '排行列表', '相关性较低列表', '已排除列表', '标签排行'].map((h) => out.indexOf(h));
+  for (let i = 1; i < order.length; i += 1) assert.ok(order[i] > order[i - 1], 'section order: ' + i);
 });
 
-test('renderReadme only replaces marker blocks and is deterministic', () => {
-  const template = '# Title\n\n<!-- BEGIN:STATS -->\nold\n<!-- END:STATS -->\n\ntext\n\n<!-- BEGIN:ENTRIES -->\nold\n<!-- END:ENTRIES -->\n\nfooter\n';
-  const registry = { listed: { entries: [entry()] }, taxonomy };
-  const once = renderReadme(template, registry, 'zh');
-  const twice = renderReadme(once, registry, 'zh');
-  assert.equal(once, twice, 'idempotent');
-  assert.equal(once.includes('text'), true);
-  assert.equal(once.includes('footer'), true);
-  assert.equal(once.includes('old'), false);
-  assert.ok(once.indexOf('<!-- BEGIN:ENTRIES -->') > once.indexOf('<!-- END:STATS -->'));
+test('the excluded section is a single link, never a list', () => {
+  const out = renderSections({ entries: [entry({})], featuredNames: [], tagsConfig, lang: 'zh', lowEntries: [], excludedCount: 42 });
+  const start = out.indexOf('已排除列表');
+  // Stop at the next section: the tag section legitimately contains markdown links.
+  const end = out.indexOf('## 标签排行', start);
+  const block = out.slice(start, end === -1 ? out.length : end);
+  assert.match(block, /docs\/EXCLUDED\.md/);
+  assert.match(block, /42/);
+  assert.doesNotMatch(block, /^- \[/m, 'no entries listed inline');
 });
 
-test('category order follows the order field', () => {
-  const order = categoryOrder({ categories: [{ id: 'b', order: 2 }, { id: 'a', order: 1 }] });
-  assert.deepEqual(order.map((item) => item.id), ['a', 'b']);
+test('featured entries render without a rank and stay out of recommended', () => {
+  const out = renderSections({ entries: [entry({ full_name: 'a/f' })], featuredNames: ['a/f'], tagsConfig, lang: 'zh', lowEntries: [], excludedCount: 0 });
+  const featured = out.slice(out.indexOf('精选列表'), out.indexOf('推荐列表'));
+  assert.match(featured, /a\/f/);
+  assert.doesNotMatch(featured, /^1\. /m);
+  const recommended = out.slice(out.indexOf('推荐列表'), out.indexOf('排行列表'));
+  assert.doesNotMatch(recommended, /a\/f/);
 });
 
-test('rendered entry lines use single backticks for metadata', () => {
-  const out = renderEntries([entry()], taxonomy, 'zh');
-  assert.ok(out.includes(BT + '★10 · TypeScript' + BT));
+test('low relevance entries are listed with their reason', () => {
+  const out = renderSections({ entries: [], featuredNames: [], tagsConfig, lang: 'zh', lowEntries: [{ full_name: 'l/x', desc: '弱相关', stars: 3 }], excludedCount: 0 });
+  assert.match(out, /l\/x/);
+  assert.match(out, /弱相关/);
 });
 
-test('the build date is today, not the newest repository push', () => {
-  // These were the same field before, so the header claimed the catalog was updated on a
-  // day when nothing had been scanned -- it just happened to be some repo's last push.
-  const old = entry({ pushed_at: '2020-01-01T00:00:00Z' });
-  const out = renderStats([old], taxonomy, 'zh');
-  const today = new Date().toISOString().slice(0, 10);
-  assert.match(out, new RegExp('构建于 ' + today));
-  assert.match(out, /最新仓库活动 2020-01-01/);
+test('tag documents have an overview and one file per used tag', () => {
+  const docs = renderTagDocs([entry({})], tagsConfig, 'zh');
+  assert.match(docs.overview, /桌面宠物/);
+  assert.equal(docs.perTag.has('desktop-pet'), true);
+  assert.match(docs.perTag.get('desktop-pet'), /alice\/pet/);
 });
 
-test('the english header separates build date from activity', () => {
-  const out = renderStats([entry({ pushed_at: '2020-01-01T00:00:00Z' })], taxonomy, 'en');
-  assert.match(out, /built \d{4}-\d{2}-\d{2}/);
-  assert.match(out, /newest repository activity 2020-01-01/);
+test('the excluded document lists both excluded and rejected with reasons', () => {
+  const out = renderExcludedDoc([{ full_name: 'e/x', reason: 'archived' }], [{ full_name: 'r/y', reason: '无关' }], 'zh');
+  assert.match(out, /e\/x.*archived/);
+  assert.match(out, /r\/y.*无关/);
 });

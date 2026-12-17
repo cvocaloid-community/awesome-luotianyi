@@ -1,0 +1,148 @@
+# 已排除名单
+
+← [返回索引](../README.md)
+
+技术性排除 94 个，人工否决 43 个。**一旦落定，自动化不再提出。**
+
+## 技术性排除
+
+- 18734191804china-sys/- — empty
+- 641i130/ddb-extraction — archived
+- adc1236/luotianyia.github.io — empty repository
+- AL549984/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- anbeime/skill — aggregator: README indexes many unrelated repositories
+- atompanze/pieft — empty
+- BalloonUpdate/Tool — archived
+- baobao1270/awsl.css — archived
+- chuidi-12/1 — aggregator: README indexes many unrelated repositories
+- chunlaili/timetraveller — empty
+- coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- daviesleslie4290/dav — empty
+- dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
+- dstubbler/qmxu — empty
+- fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
+- fufutianyi/tianyiAIAR — empty repository
+- Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
+- hanshirong/vsinger1.0 — 仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符
+- himyjan/yt-vsinger-singer-disover-analytics — empty repository
+- huangblue/xie — empty
+- i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
+- jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
+- kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
+- knutchimen/scldf — empty
+- koenvermee/vryav — empty
+- Kxnrl/Store — archived
+- LeeKyungwook/get-arxiv-noti — empty
+- LIGHT-just/luotianyi — empty repository
+- losebird/dsh-plugin-market — 聚合型仓库：435KB README 里只在插件列表中提到一个洛天依皮肤，不是洛天依项目
+- loulin/favorites — empty
+- lty-vsinger/DMC-Combat-System — name-collision
+- lty-vsinger/escape — name-collision
+- lty-vsinger/Famg_Zi_Lang_Deom — name-collision
+- luo-tian-yi-del/re-0 — empty repository
+- luo-tian-yi-del/re-6 — empty repository
+- luo-tian-yi/Happy-Mother-s-Day — name-collision
+- Luotiany17/-- — empty repository
+- Luotianyi-0712-tech/dsh_callbigfish — name collision only: no luotianyi signal in description/topics/readme
+- Luotianyi-0712-tech/harmonica — name collision only: no luotianyi signal in description/topics/readme
+- Luotianyi-0712-tech/luotianyi — empty repository
+- Luotianyi-0712/3Dmigoto-Sword — name-collision
+- Luotianyi-0712/Arm-pro- — name-collision
+- Luotianyi-0712/DanhengServer-Public — archived
+- Luotianyi-0712/DanhengServer-Resources — archived
+- Luotianyi-0712/Luotianyi-0712 — GitHub 个人资料仓库，仓库名为用户名而非主题（重发：上次并发推送冲突未落库）
+- Luotianyi-0712/NahidaImpact-Server — name-collision
+- Luotianyi-0712/NTQQproto — name-collision
+- Luotianyi-0712/OpenOIDC — name-collision
+- Luotianyi-0712/speed — name-collision
+- LuoTianyi-arm64/bf-asm — name-collision
+- luotianyi-dev/drivebrowser — name collision only: no luotianyi signal in description/topics/readme
+- luotianyi1314520/luotianyi1314520 — empty repository
+- luotianyimeng/luotianyimeng — empty repository
+- luotianyimiku/luotianyimiku — empty repository
+- luotianyiprincess/luotianyiprincess — empty repository
+- LuoYumoOvO/luotianyi — empty repository
+- Ming3o3/Pinky-Swear-MV-2 — empty repository
+- nanashi-unofficial/nanashi-fansite — explicitly unrelated (negative signal)
+- NeiKos49/Z80LtyFx — empty repository
+- NotoOotori/chinese_chess_online — archived
+- pedroctp/qmhl — empty
+- ryuuganime/very-old-and-random-anime-db — archived
+- SelinLee/ai-moe-atlas — aggregator: README indexes many unrelated repositories
+- seunghyunhan/daily-arxiv-noti — empty
+- Sleepwalking/Rocaloid-old — archived
+- soycodetrail/deepseek-harness-plugins — aggregator: README indexes many unrelated repositories
+- Sparkzure/PCL-Slash — empty repository
+- ssdomei232/v-alarm — archived
+- SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- Tianyi-Communtiy-Team/CVIMap-docs — empty repository
+- u2017/pohai — empty
+- u2017/zx — empty
+- Ukenn2112/BTPanel — archived
+- villegasmary57/medjbw — empty
+- Vincy1230/BTPanel-beautification — archived
+- Vsinger-yi/securing-your-code — name-collision
+- warmecho/ci — empty
+- Wenston-dev/awesome-dsh-plugin — aggregator: README indexes many unrelated repositories
+- wilsoncheryl06/wil — empty
+- WingLim/Write — archived
+- wo-jio/- — empty repository
+- xingyiling/luotianyi — empty repository
+- yg-ren/AgentLuo — empty repository
+- Yoshk4e/sonetto-rs — archived
+- YUE-Inc/StrengthsFinder2.0 — empty
+- YuFengyinOvO/LuoTIanyi-wallpapperData — empty repository
+- Yukeaaa/arxiv-daily — empty
+- yunusarda-sudo/mcp-benchmark — aggregator: README indexes many unrelated repositories
+- YuxiangWang0525/luotianyi-PCL2-Theme-Pack — repository deleted by its owner; no successor found
+- yzjdxl/vsinger — empty repository
+- zhangsong246/JOB — empty
+- zhengxiaoyao0716/TianYi-YanHe---butter-fuli — archived
+- zhengxiaoyao0716/TianYi-YanHe---ShiLiHongZhuang — archived
+- zoq/arxiv-updates — empty
+
+## 人工否决
+
+- 1437649480/miku-hermes-chat — 初音未来主题对话系统，洛天依未出现
+- 16Miku/chat2-spring-ai — 初音未来主题 AI 项目，与洛天依无关
+- 2513502304/bilibili-collection — 全站 B 站收藏集索引工具，洛天依只是自动生成表格里的一行，与项目主题无关
+- Aoi-Karlin/astrbot_plugin_vcpedia — 中V 百科插件，覆盖全部中文虚拟歌手
+- api-evangelist/luotianyi — 第三方 API 目录自动生成页面，非洛天依项目
+- baobao1270/lrc-sharing-vc-albums — 中V 专辑 LRC 站，洛天依仅贡献一个色值
+- FangHean/miku-luotianyi-classifier-web — 无描述的分类器演示仓库，无主题内容
+- fun2025-git/luotianyi — 无描述、无 README 的占位仓库
+- FunctionSir/yolo-coser-recognition — 角色识别演示，洛天依仅为被识别类别之一
+- gppy312-wq/vsinger-chronicle — 日文虚拟歌手资讯站，主体与洛天依无关
+- Guko-Project/Gokohime — QQ 机器人，默认音源为洛天依但支持 8 种声库，主题是通用群聊机器人
+- himyjan/yt-vsinger-singer-disover — 通用 VTuber 追踪平台，vsinger 仅作为检索关键词出现一次，非洛天依项目
+- hxj720614-bit/vka-gacha — 中V 曲库抽卡，洛天依是 8 位歌姬之一
+- hyrious/palette — 通用颜色工具集，仅 README 提及洛天依配色
+- jinyiwei2012/VocaloidTTS — 通用 VOCALOID 调教工具，洛天依是测试用例
+- Jonah-Wu23/anima-companion — 通用二次元陪伴系统，洛天依不是项目主体
+- Keisuke-Hiraki/yuni-youtube-analytics — YuNi 是日本虚拟歌手，不是洛天依
+- KOKOWORK/VPulse — 音游，README 仅一句提及且已于 2026-12-10 宣布终止开发
+- LovelyA72/8051qianchenrumeng — 8051 播放《千本樱》，与洛天依无关
+- Luotianyi-0712/cto — 通用 OpenAI 兼容代理服务，仅 owner 用户名命中洛天依
+- Luotianyi-0712/Luotianyi-0712.github.io — 名字指向天依，实际是 Fuwari 博客模板，README 无一处提及
+- LuoTianyi-arm64/printrgb — 终端彩色输出工具，仅 owner 用户名命中
+- luotianyi-wzd/lty-cli — 个人 CLI 脚手架试验仓库，无洛天依内容
+- luotianyi233/luotianyi233 — GitHub 个人主页自动生成仓库，仅因用户名命中
+- luotianyi34/luotianyi34.github.io — 个人博客仓库，无洛天依主题内容
+- luotianyi712-lab/luotianyi_bot — 通用机器人框架，与洛天依无关，仅 owner 名命中
+- luotianyimiku/luotianyimiku.github.io — 站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）
+- lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers — 仅以 Vsinger 作为编程练习背景，非洛天依主题项目
+- Miyuki1215/Miyuki1215.githhub.io — 台湾 VTuber 浠Mizuki 的个人主页，Vsinger 此处为虚拟歌手泛称（重发：上次并发推送冲突未落库）
+- Mustard-hub/Mustard-hub — GitHub 个人主页自动生成仓库，无洛天依相关内容
+- PLFJY/PLFJY — GitHub 个人主页自动生成仓库，无任何项目内容
+- SoraKasvgano/YaheiPHP7ProbeByLuminous — 仅在描述中附带 luotianyi.vc 链接，项目本体无关
+- SummerTianYi/anime-agent-mvp — 通用 3D 桌宠 Agent 框架，洛天依仅是内置示例人格，非项目定位
+- wangxinleo/practise-vue-shop-front — Vue 练习商店项目，已归档，与洛天依无关
+- wangxinleo/practise-vue-shop-server — Vue 练习商店后端，已归档，与洛天依无关
+- wwwsh111/dsh-music — 通用 DSH 音乐插件，洛天依是语调教流程示例
+- xinxiangshiicheng/xinxiangshiicheng — 纯个人 profile 仓库，洛天依仅是横幅插画与兴趣标签
+- xvyourang/luotianyiily — 仅注册「洛天依.我爱你」域名占位，无实际项目内容
+- yi-tytyty-tianyi-luotianyi-tianyi712/.Vsinger — 仓库仅有 LICENSE 一个文件，README 404，无代码、数据或素材（重发：上次并发推送冲突未落库）
+- YuxiangWang0525/luotianyi-anti-fan-publish-one — 仅 70 字节 README 的“黑粉披露”临时站，无任何实质项目内容（重发：上次并发推送冲突未落库）
+- yyshevwhsg627829-lab/gpt-sovits-mobile — 通用 TTS 工具，洛天依只是 README 里的示例音色之一，不是项目主题
+- zcz712/astrbot_plugin_collection_gacha — 通用收藏集抽卡，洛天依只是一个卡池配置
+- zhuzhuxing131420-maker/wanan-jiaoda-assistant — 校园助手应用，与洛天依无关
