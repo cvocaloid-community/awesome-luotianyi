@@ -465,3 +465,5 @@
 {"at":"2026-12-17T06:38:44Z","action":"exclude","repo":"Sunday005/dreamy-christmas-tree","id":1500239446,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-17T06:38:44Z","action":"catalog-scan","scanned":204,"queued":0,"excluded":5,"updated":0,"water":"2026-12-17"}
 {"at":"2026-12-17T06:45:28Z","action":"catalog-scan","scanned":204,"queued":0,"excluded":0,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T10:35:17Z","action":"exclude","repo":"hungsgthb/Yugoslavia-new","id":1500493605,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T10:35:17Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":1,"updated":0,"water":"2026-12-17"}
