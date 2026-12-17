@@ -120,32 +120,6 @@
       ]
     },
     {
-      "id": 442627209,
-      "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
-      "aliases": [
-        "luotianyi-dev/vocaloid-bilibili-stickers"
-      ],
-      "category": "audio-assets",
-      "desc": "哔哩哔哩 V 家表情包合集，提供 Telegram Sticker 与 CDN 分发",
-      "stars": 18,
-      "language": "Python",
-      "pushed_at": "2024-08-17T04:37:36Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "theme-skin",
-        "audio-assets",
-        "voicebank",
-        "sticker"
-      ]
-    },
-    {
       "id": 281003219,
       "full_name": "x66ccff/lty-lv2d-v3",
       "aliases": [],
@@ -438,54 +412,6 @@
       ]
     },
     {
-      "id": 425279639,
-      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "Statistics of Chinese Virtual Singers，中文虚拟歌手调查。主要用于发布中文虚拟歌手领域有关数据。",
-      "stars": 6,
-      "language": null,
-      "pushed_at": "2022-04-19T12:41:04Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:64"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets"
-      ]
-    },
-    {
-      "id": 1319980291,
-      "full_name": "LonakoBc/luo-yi-ba",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "洛一把：洛天依等 14 位歌姬的猜歌网页游戏，540 首曲库，含多人联机与曲目喜好表",
-      "stars": 6,
-      "language": "JavaScript",
-      "pushed_at": "2026-10-22T09:32:29Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "audio-assets",
-        "web",
-        "music",
-        "game"
-      ]
-    },
-    {
       "id": 1273456632,
       "full_name": "ChinaYosh007/LuoTianYi-pet",
       "aliases": [],
@@ -532,28 +458,6 @@
       ]
     },
     {
-      "id": 281150380,
-      "full_name": "MeetWq/vocal-album-list",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "中V & SV 相关专辑列表，数据主要来自 VocaDB",
-      "stars": 5,
-      "language": null,
-      "pushed_at": "2023-03-07T04:13:28Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "music"
-      ]
-    },
-    {
       "id": 1423274670,
       "full_name": "Rhonsua/deskpet",
       "aliases": [],
@@ -576,30 +480,6 @@
         "tts-ai",
         "audio-assets",
         "music"
-      ]
-    },
-    {
-      "id": 1102682870,
-      "full_name": "LinusTrevian/New-Singer-Grub",
-      "aliases": [],
-      "category": "theme-skin",
-      "desc": "少女乐队 GRUB 主题合集，含天依、初音等主题",
-      "stars": 4,
-      "language": null,
-      "pushed_at": "2025-12-07T15:35:21Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "theme-skin",
-        "audio-assets",
-        "voicebank",
-        "wallpaper"
       ]
     },
     {
@@ -743,32 +623,6 @@
       "tags": [
         "community-site",
         "countdown"
-      ]
-    },
-    {
-      "id": 1331552235,
-      "full_name": "YYRMMAYO/xuxin-desktop-pet",
-      "aliases": [],
-      "category": "desktop-pet",
-      "desc": "安卓悬浮窗桌宠：初音未来/洛天依/乐正绫程序化角色建模、骨骼动画、语音互动与陪伴系统（Kotlin/Canvas）",
-      "stars": 4,
-      "language": "Kotlin",
-      "pushed_at": "2026-10-31T11:58:35Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:94"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "desktop-pet",
-        "live2d",
-        "tts-ai",
-        "theme-skin",
-        "audio-assets"
       ]
     },
     {
@@ -1077,32 +931,6 @@
       ]
     },
     {
-      "id": 761255367,
-      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "为 B 站上的 VOCALOID·UTAU 分区的音乐提供现成的LRC歌词文件",
-      "stars": 2,
-      "language": null,
-      "pushed_at": "2024-11-10T05:25:19Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:71"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "community-site",
-        "voicebank",
-        "music"
-      ]
-    },
-    {
       "id": 1203843386,
       "full_name": "yunmianY/luotianyi_blog",
       "aliases": [],
@@ -1145,31 +973,6 @@
       "tags": [
         "audio-assets",
         "music"
-      ]
-    },
-    {
-      "id": 1447031336,
-      "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "B站收藏集抽卡 · AstrBot 移植版（Pillow 渲染，积分与 Azure 打卡互通）",
-      "stars": 2,
-      "language": "Python",
-      "pushed_at": "2026-12-13T13:58:47Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:70"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "game-mod",
-        "community-site",
-        "mcp"
       ]
     },
     {
@@ -1361,29 +1164,6 @@
       ]
     },
     {
-      "id": 911285894,
-      "full_name": "Hermite215/ACE-Vsinger-software-",
-      "aliases": [],
-      "category": "docs",
-      "desc": "Help more people know Vsinger",
-      "stars": 1,
-      "language": null,
-      "pushed_at": "2025-01-02T17:02:32Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:131"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "docs",
-        "other"
-      ]
-    },
-    {
       "id": 1425837714,
       "full_name": "HuTao71566/dsh-skin-tianyi-azure",
       "aliases": [],
@@ -1429,78 +1209,6 @@
         "community-site",
         "minecraft",
         "mcp"
-      ]
-    },
-    {
-      "id": 608913369,
-      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
-      "aliases": [],
-      "category": "audio-assets",
-      "stars": 1,
-      "language": null,
-      "pushed_at": "2023-03-03T01:37:24Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:147"
-      ],
-      "desc": "洛天依、乐正绫、言和的 VOCALOID5 官方声库资源整理",
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "voicebank"
-      ]
-    },
-    {
-      "id": 41724144,
-      "full_name": "klovelovely/6cf-f00",
-      "aliases": [],
-      "category": "community-site",
-      "desc": "洛天依 × 乐正绫 主题单页",
-      "stars": 1,
-      "language": "HTML",
-      "pushed_at": "2015-09-01T07:44:31Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "theme-skin",
-        "audio-assets",
-        "community-site"
-      ]
-    },
-    {
-      "id": 877318669,
-      "full_name": "leisquid/vsinger-voicebank-packages-design",
-      "aliases": [],
-      "category": "audio-assets",
-      "desc": "Vsinger voicebank packages design",
-      "stars": 1,
-      "language": null,
-      "pushed_at": "2024-10-31T14:48:43Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:114"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "audio-assets",
-        "voicebank",
-        "sticker"
       ]
     },
     {
@@ -1570,55 +1278,6 @@
         "theme-skin",
         "audio-assets",
         "music"
-      ]
-    },
-    {
-      "id": 176635847,
-      "full_name": "qqwqqk/Vocaloid.github.io",
-      "aliases": [],
-      "category": "community-site",
-      "desc": "vsinger music player",
-      "stars": 1,
-      "language": "TypeScript",
-      "pushed_at": "2020-07-07T07:06:58Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:61"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "audio-assets",
-        "community-site",
-        "voicebank",
-        "music"
-      ]
-    },
-    {
-      "id": 1284852273,
-      "full_name": "Sakaki773/Vsinger_reversi",
-      "aliases": [],
-      "category": "game-mod",
-      "stars": 1,
-      "language": "Python",
-      "pushed_at": "2026-07-04T09:28:02Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:139"
-      ],
-      "desc": "洛天依与言和主题的翻转棋小游戏",
-      "character": "luotianyi",
-      "tags": [
-        "theme-skin",
-        "game-mod",
-        "game"
       ]
     },
     {
@@ -1766,55 +1425,6 @@
       ]
     },
     {
-      "id": 1446351349,
-      "full_name": "zb23333ww/koishi-plugin-vsinger-gacha",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "基于js的一套VSinger b站收藏集模拟抽卡插件",
-      "stars": 1,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-13T13:58:49Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:100"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "community-site",
-        "mcp"
-      ]
-    },
-    {
-      "id": 1497672912,
-      "full_name": "1449256968-dev/ace-studio-ling-tianyi",
-      "aliases": [],
-      "category": "tts-ai",
-      "desc": "ACE Studio 中文歌声调教 Skill：乐正绫主唱、洛天依和声，含双声部案例与离线检查工具",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-15T11:17:17Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: maintainer approved"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "data-tools",
-        "audio-assets",
-        "voicebank",
-        "mcp"
-      ]
-    },
-    {
       "id": 1114130912,
       "full_name": "2362371984/luotianyi-website",
       "aliases": [],
@@ -1837,54 +1447,6 @@
         "data-tools",
         "community-site",
         "web"
-      ]
-    },
-    {
-      "id": 1488669435,
-      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
-      "aliases": [],
-      "category": "community-site",
-      "desc": "洛一把 · 中V 猜曲：内置洛天依入门曲库与经典曲目预设",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-08T15:38:29Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: maintainer approved"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "audio-assets",
-        "community-site",
-        "mcp",
-        "music"
-      ]
-    },
-    {
-      "id": 563546343,
-      "full_name": "Arce0406/vsinger-translation",
-      "aliases": [],
-      "category": "docs",
-      "desc": "VSinger 相關公告、訪談與募資說明的中文翻譯，以及從海外贈送花籃（スタンド花）到日本的教學文件",
-      "stars": 0,
-      "language": "HTML",
-      "pushed_at": "2024-10-22T16:01:38Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:115"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "docs",
-        "other"
       ]
     },
     {
@@ -1912,29 +1474,6 @@
       ]
     },
     {
-      "id": 1336715276,
-      "full_name": "dmnkx/vsinger-rn",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "React Native List App",
-      "stars": 0,
-      "language": "TypeScript",
-      "pushed_at": "2026-08-17T05:32:46Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:70"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "web"
-      ]
-    },
-    {
       "id": 1379840955,
       "full_name": "Dragonzhi/luotianyi-song-list",
       "aliases": [],
@@ -1956,52 +1495,6 @@
         "data-tools",
         "audio-assets",
         "music"
-      ]
-    },
-    {
-      "id": 1235919640,
-      "full_name": "Fujishima-Rurino/vsinger-song-finder",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "node.js utility to search through vsinger/tuber streams for specific songs",
-      "stars": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-05-11T21:52:20Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:100"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "music"
-      ]
-    },
-    {
-      "id": 1091095304,
-      "full_name": "FunnyMudTureGoPee/CK3_Vsinger_mod",
-      "aliases": [],
-      "category": "game-mod",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2026-06-07T06:58:05Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:70"
-      ],
-      "desc": "CK3（十字军之王3）Vsinger 肖像 mod",
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "other"
       ]
     },
     {
@@ -2217,28 +1710,6 @@
       ]
     },
     {
-      "id": 1431076475,
-      "full_name": "jmgay114514/LuoTianyi",
-      "aliases": [],
-      "category": "community-site",
-      "desc": "Vsinger 六位角色介绍站，含洛天依、言和、乐正绫、乐正龙牙、徵羽摩柯与墨清弦分页",
-      "stars": 0,
-      "language": "HTML",
-      "pushed_at": "2026-10-24T12:21:21Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "audio-assets",
-        "community-site"
-      ]
-    },
-    {
       "id": 1136747471,
       "full_name": "Karunari-luoling/LuoTianYi_GrubTheme",
       "aliases": [],
@@ -2281,30 +1752,6 @@
         "desktop-pet",
         "tts-ai",
         "community-site"
-      ]
-    },
-    {
-      "id": 184075388,
-      "full_name": "koibi2/Vocaloid-singer-name-in-VSQX",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "Vocaloid歌手信息的对应表。vocaloid singer's name in vsqx(vocaloid3、4)。",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2019-05-29T13:32:57Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:64"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "voicebank"
       ]
     },
     {
@@ -2447,30 +1894,6 @@
       ]
     },
     {
-      "id": 468213689,
-      "full_name": "memorydream/CyanStars",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "CyanStars：Vsinger 相关音乐游戏企划（Unity）",
-      "stars": 0,
-      "language": "C#",
-      "pushed_at": "2024-10-26T07:27:51Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "audio-assets",
-        "music",
-        "game"
-      ]
-    },
-    {
       "id": 1463908725,
       "full_name": "mistrain1128/rainlove-opensource",
       "aliases": [],
@@ -2562,80 +1985,6 @@
       ]
     },
     {
-      "id": 1351027489,
-      "full_name": "orge-8/cv_lyric_context",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "中V 歌词识别与歌曲库插件：递归同步 Category:洛天依歌曲 等约 4000 词条，为 MaiBot 注入歌曲上下文",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-11-28T09:58:49Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: maintainer approved"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "data-tools",
-        "audio-assets",
-        "community-site",
-        "mcp"
-      ]
-    },
-    {
-      "id": 1236431677,
-      "full_name": "sunny-luoyun/bilibili_vc",
-      "aliases": [],
-      "category": "data-tools",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-06-13T01:50:44Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:64"
-      ],
-      "desc": "B 站中文 VOCALOID 周刊统计数据整理",
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "community-site",
-        "voicebank"
-      ]
-    },
-    {
-      "id": 1479289324,
-      "full_name": "tito-xiao/tianyin",
-      "aliases": [],
-      "category": "audio-assets",
-      "desc": "天音：Windows 音乐播放器，支持本地音频与 B 站视频独立音轨，可按声库与演唱者筛选",
-      "stars": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-01T12:35:19Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: strongly related to Luo Tianyi"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "audio-assets",
-        "community-site",
-        "voicebank",
-        "music"
-      ]
-    },
-    {
       "id": 1475413139,
       "full_name": "Vctrkk/JingHuaShuiYue-ShuangSheng",
       "aliases": [],
@@ -2655,30 +2004,6 @@
       "tags": [
         "audio-assets",
         "other"
-      ]
-    },
-    {
-      "id": 1183919025,
-      "full_name": "Vel044/vsinger-fanclub-card",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "Vsinger fanclub 粉丝俱乐部卡，洛天依、言和、乐正绫、乐正龙牙、墨清弦、徴羽摩柯",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-03-17T04:52:53Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:146"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "audio-assets",
-        "community-site"
       ]
     },
     {

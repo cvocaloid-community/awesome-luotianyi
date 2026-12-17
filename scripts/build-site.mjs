@@ -13,6 +13,7 @@ function payload(entries, tagsConfig, charactersConfig) {
   const tagName = new Map((tagsConfig.tags || []).map((t) => [t.id, t.zh]));
   const charName = new Map((charactersConfig.characters || []).map((c) => [c.id, c.zh]));
   if (charactersConfig.other) charName.set(charactersConfig.other.id, charactersConfig.other.zh);
+  if (charactersConfig.general) charName.set(charactersConfig.general.id, charactersConfig.general.zh);
   return entries.map((e) => ({
     n: e.full_name,
     d: e.desc || '',

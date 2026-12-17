@@ -1,5 +1,7 @@
 # 星尘 开源生态索引 · Awesome Xingchen
 
+**中文** | [English](README_EN.md)
+
 <div align="center">
 
 **搜集与星尘（Xingchen）相关的中V开源仓库、工具、资源与二创项目**

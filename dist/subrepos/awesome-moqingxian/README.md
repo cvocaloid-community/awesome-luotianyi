@@ -1,5 +1,7 @@
 # 墨清弦 开源生态索引 · Awesome Mo Qingxian
 
+**中文** | [English](README_EN.md)
+
 <div align="center">
 
 **搜集与墨清弦（Mo Qingxian）相关的中V开源仓库、工具、资源与二创项目**

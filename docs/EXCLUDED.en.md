@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-94 technically excluded, 43 rejected. Once settled, automation never re-proposes them.
+104 technically excluded, 43 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -19,6 +19,7 @@
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
 - daviesleslie4290/dav — empty
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
@@ -34,6 +35,8 @@
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
 - Kxnrl/Store — archived
+- laolaoshiren/claude-code-skills-zh — aggregator: README indexes many unrelated repositories
+- ldlin07-creator/TrendRadar-deploy — empty repository
 - LeeKyungwook/get-arxiv-noti — empty
 - LIGHT-just/luotianyi — empty repository
 - losebird/dsh-plugin-market — 聚合型仓库：435KB README 里只在插件列表中提到一个洛天依皮肤，不是洛天依项目
@@ -41,6 +44,7 @@
 - lty-vsinger/DMC-Combat-System — name-collision
 - lty-vsinger/escape — name-collision
 - lty-vsinger/Famg_Zi_Lang_Deom — name-collision
+- luismanfroni/awesome-stars — aggregator: README indexes many unrelated repositories
 - luo-tian-yi-del/re-0 — empty repository
 - luo-tian-yi-del/re-6 — empty repository
 - luo-tian-yi/Happy-Mother-s-Day — name-collision
@@ -69,6 +73,8 @@
 - NeiKos49/Z80LtyFx — empty repository
 - NotoOotori/chinese_chess_online — archived
 - pedroctp/qmhl — empty
+- Peno-zzp/MicroDuck-Dance-200 — empty repository
+- quantskills/quantskills — aggregator: README indexes many unrelated repositories
 - ryuuganime/very-old-and-random-anime-db — archived
 - SelinLee/ai-moe-atlas — aggregator: README indexes many unrelated repositories
 - seunghyunhan/daily-arxiv-noti — empty
@@ -77,6 +83,7 @@
 - Sparkzure/PCL-Slash — empty repository
 - ssdomei232/v-alarm — archived
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- thuquant/awesome-quant — aggregator: README indexes many unrelated repositories
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository
 - u2017/pohai — empty
 - u2017/zx — empty
@@ -84,11 +91,13 @@
 - villegasmary57/medjbw — empty
 - Vincy1230/BTPanel-beautification — archived
 - Vsinger-yi/securing-your-code — name-collision
+- wangjirong670/ortho-rehab-harness — archived
 - warmecho/ci — empty
 - Wenston-dev/awesome-dsh-plugin — aggregator: README indexes many unrelated repositories
 - wilsoncheryl06/wil — empty
 - WingLim/Write — archived
 - wo-jio/- — empty repository
+- xianshang33/llm-paper-daily — aggregator: README indexes many unrelated repositories
 - xingyiling/luotianyi — empty repository
 - yg-ren/AgentLuo — empty repository
 - Yoshk4e/sonetto-rs — archived
@@ -101,6 +110,7 @@
 - zhangsong246/JOB — empty
 - zhengxiaoyao0716/TianYi-YanHe---butter-fuli — archived
 - zhengxiaoyao0716/TianYi-YanHe---ShiLiHongZhuang — archived
+- zhuozhiyongde/Stargazer — aggregator: README indexes many unrelated repositories
 - zoq/arxiv-updates — empty
 
 ## Rejected

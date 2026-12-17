@@ -56,6 +56,8 @@ function characterConfig(characters, sub) {
   const all = characters.characters || [];
   const hit = all.find((c) => c.id === sub.character);
   if (hit) return { version: 1, character: hit };
+  if (characters.other && characters.other.id === sub.character) return { version: 1, character: characters.other };
+  if (characters.general && characters.general.id === sub.character) return { version: 1, character: characters.general };
   return { version: 1, character: characters.other };
 }
 

@@ -6,26 +6,26 @@
 
 | 标签 | 数量 |
 | --- | --- |
-| [桌面宠物](tags/desktop-pet.md) | 17 |
-| [Live2D](tags/live2d.md) | 20 |
-| [语音合成与对话 AI](tags/tts-ai.md) | 29 |
-| [主题·美化·壁纸](tags/theme-skin.md) | 35 |
-| [数据·知识库·工具链](tags/data-tools.md) | 25 |
-| [游戏·模组·硬件](tags/game-mod.md) | 22 |
-| [音频·乐谱·素材](tags/audio-assets.md) | 50 |
-| [社区站点与服务](tags/community-site.md) | 36 |
-| [教程与文档](tags/docs.md) | 4 |
+| [桌面宠物](tags/desktop-pet.md) | 16 |
+| [Live2D](tags/live2d.md) | 19 |
+| [语音合成与对话 AI](tags/tts-ai.md) | 23 |
+| [主题·美化·壁纸](tags/theme-skin.md) | 30 |
+| [数据·知识库·工具链](tags/data-tools.md) | 15 |
+| [游戏·模组·硬件](tags/game-mod.md) | 15 |
+| [音频·乐谱·素材](tags/audio-assets.md) | 31 |
+| [社区站点与服务](tags/community-site.md) | 25 |
+| [教程与文档](tags/docs.md) | 2 |
 | [Minecraft](tags/minecraft.md) | 5 |
 | [GPT-SoVITS](tags/gptsovits.md) | 3 |
-| [声库与调教](tags/voicebank.md) | 14 |
-| [MCP / Agent 插件](tags/mcp.md) | 21 |
-| [壁纸与主题](tags/wallpaper.md) | 6 |
-| [表情包](tags/sticker.md) | 4 |
-| [Web 前端](tags/web.md) | 14 |
+| [声库与调教](tags/voicebank.md) | 4 |
+| [MCP / Agent 插件](tags/mcp.md) | 16 |
+| [壁纸与主题](tags/wallpaper.md) | 5 |
+| [表情包](tags/sticker.md) | 2 |
+| [Web 前端](tags/web.md) | 12 |
 | [AI Agent](tags/agent.md) | 9 |
-| [音乐作品](tags/music.md) | 25 |
+| [音乐作品](tags/music.md) | 17 |
 | [纪念与倒计时](tags/countdown.md) | 5 |
 | [图像素材](tags/image.md) | 3 |
 | [硬件与实体](tags/hardware.md) | 4 |
-| [游戏](tags/game.md) | 7 |
-| [其他](tags/other.md) | 11 |
+| [游戏](tags/game.md) | 4 |
+| [其他](tags/other.md) | 8 |
