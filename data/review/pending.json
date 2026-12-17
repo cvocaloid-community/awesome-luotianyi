@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:20:07.695Z",
+  "generated_at": "2026-12-17T07:38:20.100Z",
   "listed": [
     {
       "full_name": "unsignedzhang/luotianyi-live2d",
@@ -30,24 +30,6 @@
         "tts-ai",
         "live2d",
         "gptsovits"
-      ],
-      "action": "retag"
-    },
-    {
-      "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "theme-skin",
-        "audio-assets",
-        "voicebank",
-        "sticker"
-      ],
-      "tags_after": [
-        "audio-assets",
-        "theme-skin",
-        "voicebank",
-        "sticker"
       ],
       "action": "retag"
     },
@@ -176,18 +158,6 @@
       "action": "retag"
     },
     {
-      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
-      "full_name": "YYRMMAYO/xuxin-desktop-pet",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
       "full_name": "Kevin14827/LuoTianyi-TTS",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -202,24 +172,6 @@
         "gptsovits"
       ],
       "action": "retag"
-    },
-    {
-      "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character",
-      "tags_before": [
-        "tts-ai",
-        "game-mod",
-        "community-site",
-        "mcp"
-      ],
-      "tags_after": [
-        "game-mod",
-        "tts-ai",
-        "community-site",
-        "mcp"
-      ]
     },
     {
       "full_name": "Agnarr1800/yanhe-luotianyi-1314",
@@ -308,90 +260,6 @@
       "action": "retag"
     },
     {
-      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "data-tools",
-        "audio-assets",
-        "voicebank"
-      ],
-      "tags_after": [
-        "audio-assets",
-        "data-tools",
-        "voicebank"
-      ],
-      "action": "retag"
-    },
-    {
-      "full_name": "klovelovely/6cf-f00",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character",
-      "tags_before": [
-        "theme-skin",
-        "audio-assets",
-        "community-site"
-      ],
-      "tags_after": [
-        "community-site",
-        "theme-skin",
-        "audio-assets"
-      ]
-    },
-    {
-      "full_name": "leisquid/vsinger-voicebank-packages-design",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character",
-      "tags_before": [
-        "tts-ai",
-        "audio-assets",
-        "voicebank",
-        "sticker"
-      ],
-      "tags_after": [
-        "audio-assets",
-        "tts-ai",
-        "voicebank",
-        "sticker"
-      ]
-    },
-    {
-      "full_name": "qqwqqk/Vocaloid.github.io",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character",
-      "tags_before": [
-        "audio-assets",
-        "community-site",
-        "voicebank",
-        "music"
-      ],
-      "tags_after": [
-        "community-site",
-        "audio-assets",
-        "voicebank",
-        "music"
-      ]
-    },
-    {
-      "full_name": "Sakaki773/Vsinger_reversi",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "theme-skin",
-        "game-mod",
-        "game"
-      ],
-      "tags_after": [
-        "game-mod",
-        "theme-skin",
-        "game"
-      ],
-      "action": "retag"
-    },
-    {
       "full_name": "Sakaki773/VsingerShudu",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -448,12 +316,6 @@
       "action": "retag"
     },
     {
-      "full_name": "zb23333ww/koishi-plugin-vsinger-gacha",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
       "full_name": "2362371984/luotianyi-website",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -470,50 +332,6 @@
         "web"
       ],
       "action": "retag"
-    },
-    {
-      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "tts-ai",
-        "audio-assets",
-        "community-site",
-        "mcp",
-        "music"
-      ],
-      "tags_after": [
-        "community-site",
-        "tts-ai",
-        "audio-assets",
-        "mcp",
-        "music"
-      ],
-      "action": "retag"
-    },
-    {
-      "full_name": "Arce0406/vsinger-translation",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
-      "full_name": "dmnkx/vsinger-rn",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
-      "full_name": "Fujishima-Rurino/vsinger-song-finder",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
-      "full_name": "FunnyMudTureGoPee/CK3_Vsinger_mod",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
     },
     {
       "full_name": "haufionect/tianyi-playground",
@@ -548,20 +366,6 @@
         "data-tools",
         "theme-skin"
       ]
-    },
-    {
-      "full_name": "jmgay114514/LuoTianyi",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "audio-assets",
-        "community-site"
-      ],
-      "tags_after": [
-        "community-site",
-        "audio-assets"
-      ],
-      "action": "retag"
     },
     {
       "full_name": "kindedddddddddddit/aliyun-luotianyi",
@@ -646,12 +450,6 @@
       "action": "retag"
     },
     {
-      "full_name": "memorydream/CyanStars",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
       "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
       "current": "luotianyi",
       "expected": "luotianyi",
@@ -682,38 +480,6 @@
         "theme-skin"
       ],
       "action": "retag"
-    },
-    {
-      "full_name": "orge-8/cv_lyric_context",
-      "current": "luotianyi",
-      "expected": "luotianyi",
-      "tags_before": [
-        "tts-ai",
-        "data-tools",
-        "audio-assets",
-        "community-site",
-        "mcp"
-      ],
-      "tags_after": [
-        "data-tools",
-        "tts-ai",
-        "audio-assets",
-        "community-site",
-        "mcp"
-      ],
-      "action": "retag"
-    },
-    {
-      "full_name": "sunny-luoyun/bilibili_vc",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
-    },
-    {
-      "full_name": "Vel044/vsinger-fanclub-card",
-      "current": "luotianyi",
-      "expected": "other",
-      "action": "reassign-character"
     },
     {
       "full_name": "xxy150310git/LTY-GAME",
@@ -942,8 +708,8 @@
   ],
   "excluded": [],
   "summary": {
-    "listed_total": 121,
-    "listed_needing_action": 50,
+    "listed_total": 93,
+    "listed_needing_action": 30,
     "low_total": 46,
     "low_worth_listing": 14,
     "rejected_total": 43,

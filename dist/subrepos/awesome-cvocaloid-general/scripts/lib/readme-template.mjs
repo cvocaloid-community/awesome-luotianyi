@@ -13,17 +13,22 @@ export function subrepoReadme(character, opts) {
   const org = o.org || 'cvocaloid-community';
   const zh = character.zh;
   const en = character.en || character.id;
+  const isGeneral = character.id === 'general';
   const site = 'https://' + org + '.github.io/awesome-cvocaloid/';
   const main = 'https://github.com/' + org + '/awesome-cvocaloid';
   const H = (a, b) => (lang === 'en' ? b : a);
   return [
-    H('# ' + zh + ' 开源生态索引 · Awesome ' + en, '# Awesome ' + en + ' (' + zh + ') · Open Source Index'),
+    isGeneral
+      ? H('# 中V综合 · Awesome 中V General', '# Awesome 中V General · Chinese VOCALOID, No Single Character')
+      : H('# ' + zh + ' 开源生态索引 · Awesome ' + en, '# Awesome ' + en + ' (' + zh + ') · Open Source Index'),
     '',
     switchLine(lang),
     '',
     '<div align="center">',
     '',
-    H('**搜集与' + zh + '（' + en + '）相关的中V开源仓库、工具、资源与二创项目**', '**A curated index of open-source projects related to ' + en + ' (' + zh + ') — a Chinese VOCALOID character**'),
+    isGeneral
+      ? H('**收录中V（中文虚拟歌手）相关、但不针对某一特定角色的开源仓库、工具、资源与二创项目**', '**Chinese VOCALOID projects that are not about one specific character — data, tooling, multi-character and general works**')
+      : H('**搜集与' + zh + '（' + en + '）相关的中V开源仓库、工具、资源与二创项目**', '**A curated index of open-source projects related to ' + en + ' (' + zh + ') — a Chinese VOCALOID character**'),
     '',
     '[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)',
     '[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)',
@@ -36,9 +41,11 @@ export function subrepoReadme(character, opts) {
     '<!-- BEGIN:STATS -->',
     '<!-- END:STATS -->',
     '',
-    H('## 关于' + zh, '## About ' + en),
+    isGeneral ? H('## 关于中V综合', '## About 中V General') : H('## 关于' + zh, '## About ' + en),
     '',
-    H(zh + ' 是中V（中文虚拟歌手）体系中的角色之一。本仓库把围绕' + zh + '的开源项目整理成可检索、可维护的索引。', en + ' is one of the characters in the Chinese VOCALOID (中V) scene. This repo indexes the open-source projects built around ' + en + '.'),
+    isGeneral
+      ? H('本卷收录与中V（中文虚拟歌手）整体相关、但不针对某一特定角色的项目：数据站、通用工具、多角色企划等。', 'This volume covers projects about Chinese VOCALOID as a whole rather than one character: datasets, general tooling, multi-character projects.')
+      : H(zh + ' 是中V（中文虚拟歌手）体系中的角色之一。本仓库把围绕' + zh + '的开源项目整理成可检索、可维护的索引。', en + ' is one of the characters in the Chinese VOCALOID (中V) scene. This repo indexes the open-source projects built around ' + en + '.'),
     '',
     H('**本仓库为非官方社区索引，与各企划官方无隶属关系。**', '**This is an unofficial community index, not affiliated with or endorsed by any official project.**'),
     '',

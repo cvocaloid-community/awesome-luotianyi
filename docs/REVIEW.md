@@ -6,8 +6,8 @@
 
 | 项 | 数量 |
 | --- | --- |
-| listed_total | 121 |
-| listed_needing_action | 50 |
+| listed_total | 93 |
+| listed_needing_action | 30 |
 | low_total | 46 |
 | low_worth_listing | 14 |
 | rejected_total | 43 |
@@ -19,8 +19,6 @@
   - 标签：["desktop-pet","live2d","community-site"] → ["live2d","desktop-pet","community-site"]
 - `xdedmmc2/GPT-SoVITS-Luo-Tianyi` — retag
   - 标签：["live2d","tts-ai","gptsovits"] → ["tts-ai","live2d","gptsovits"]
-- `luotianyi-dev/stickers-bilibili-chinese-vocaloid` — retag
-  - 标签：["theme-skin","audio-assets","voicebank","sticker"] → ["audio-assets","theme-skin","voicebank","sticker"]
 - `x66ccff/lty-lv2d-v3` — retag
   - 标签：["desktop-pet","live2d","community-site"] → ["live2d","desktop-pet","community-site"]
 - `Pearl-Luo/Tianyicraft` — retag
@@ -36,15 +34,8 @@
   - 标签：["theme-skin","data-tools","sticker"] → ["data-tools","theme-skin","sticker"]
 - `qifanmaker/LuoTianyi-Agent` — retag
   - 标签：["live2d","tts-ai","gptsovits","mcp","agent"] → ["tts-ai","live2d","gptsovits","mcp","agent"]
-- `JingyuNankin/StatisticsOfChineseVirtualSingers` — reassign-character
-  - 角色：luotianyi → other
-- `YYRMMAYO/xuxin-desktop-pet` — reassign-character
-  - 角色：luotianyi → other
 - `Kevin14827/LuoTianyi-TTS` — retag
   - 标签：["live2d","tts-ai","gptsovits"] → ["tts-ai","live2d","gptsovits"]
-- `zb23333ww/astrbot_plugin_vsinger_gacha` — reassign-character
-  - 角色：luotianyi → other
-  - 标签：["tts-ai","game-mod","community-site","mcp"] → ["game-mod","tts-ai","community-site","mcp"]
 - `Agnarr1800/yanhe-luotianyi-1314` — retag
   - 标签：["data-tools","audio-assets","community-site","web","music"] → ["community-site","data-tools","audio-assets","web","music"]
 - `cyu85289-gif/tianyi-dream-studio` — retag
@@ -55,46 +46,19 @@
   - 标签：["audio-assets","docs","music"] → ["docs","audio-assets","music"]
 - `jinyiwei2012/Luo-Sandbox` — retag
   - 标签：["tts-ai","game-mod","community-site","minecraft","mcp"] → ["game-mod","tts-ai","community-site","minecraft","mcp"]
-- `kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source` — retag
-  - 标签：["data-tools","audio-assets","voicebank"] → ["audio-assets","data-tools","voicebank"]
-- `klovelovely/6cf-f00` — reassign-character
-  - 角色：luotianyi → other
-  - 标签：["theme-skin","audio-assets","community-site"] → ["community-site","theme-skin","audio-assets"]
-- `leisquid/vsinger-voicebank-packages-design` — reassign-character
-  - 角色：luotianyi → other
-  - 标签：["tts-ai","audio-assets","voicebank","sticker"] → ["audio-assets","tts-ai","voicebank","sticker"]
-- `qqwqqk/Vocaloid.github.io` — reassign-character
-  - 角色：luotianyi → other
-  - 标签：["audio-assets","community-site","voicebank","music"] → ["community-site","audio-assets","voicebank","music"]
-- `Sakaki773/Vsinger_reversi` — retag
-  - 标签：["theme-skin","game-mod","game"] → ["game-mod","theme-skin","game"]
 - `Sakaki773/VsingerShudu` — retag
   - 标签：["theme-skin","game-mod","game"] → ["game-mod","theme-skin","game"]
 - `SamXiaoyiyuan/luotianyi-chatbot` — retag
   - 标签：["live2d","tts-ai","community-site","web","agent"] → ["tts-ai","live2d","community-site","web","agent"]
 - `YiGuMoYan/lty_agent` — retag
   - 标签：["desktop-pet","live2d","tts-ai","data-tools","mcp"] → ["tts-ai","desktop-pet","live2d","data-tools","mcp"]
-- `zb23333ww/koishi-plugin-vsinger-gacha` — reassign-character
-  - 角色：luotianyi → other
 - `2362371984/luotianyi-website` — retag
   - 标签：["theme-skin","data-tools","community-site","web"] → ["community-site","theme-skin","data-tools","web"]
-- `Aoi-Karlin/astrbot_plugin_luoyiba` — retag
-  - 标签：["tts-ai","audio-assets","community-site","mcp","music"] → ["community-site","tts-ai","audio-assets","mcp","music"]
-- `Arce0406/vsinger-translation` — reassign-character
-  - 角色：luotianyi → other
-- `dmnkx/vsinger-rn` — reassign-character
-  - 角色：luotianyi → other
-- `Fujishima-Rurino/vsinger-song-finder` — reassign-character
-  - 角色：luotianyi → other
-- `FunnyMudTureGoPee/CK3_Vsinger_mod` — reassign-character
-  - 角色：luotianyi → other
 - `haufionect/tianyi-playground` — retag
   - 标签：["theme-skin","game-mod","audio-assets","web","music"] → ["game-mod","theme-skin","audio-assets","web","music"]
 - `IPF-Sinon/LuoCast` — reassign-character
   - 角色：luotianyi → other
   - 标签：["theme-skin","data-tools"] → ["data-tools","theme-skin"]
-- `jmgay114514/LuoTianyi` — retag
-  - 标签：["audio-assets","community-site"] → ["community-site","audio-assets"]
 - `kindedddddddddddit/aliyun-luotianyi` — retag
   - 标签：["desktop-pet","tts-ai","community-site"] → ["tts-ai","desktop-pet","community-site"]
 - `Kotokowa/luotianyiPost` — retag
@@ -105,18 +69,10 @@
   - 标签：["live2d","tts-ai","audio-assets","agent"] → ["tts-ai","live2d","audio-assets","agent"]
 - `lishu620/luotianyi-wiki` — retag
   - 标签：["data-tools","audio-assets","community-site"] → ["community-site","data-tools","audio-assets"]
-- `memorydream/CyanStars` — reassign-character
-  - 角色：luotianyi → other
 - `Nico-cop/luotianyi-qwen3-14b-beta` — retag
   - 标签：["live2d","tts-ai","theme-skin","agent"] → ["tts-ai","live2d","theme-skin","agent"]
 - `Not-the-same/luotianyi` — retag
   - 标签：["theme-skin","community-site"] → ["community-site","theme-skin"]
-- `orge-8/cv_lyric_context` — retag
-  - 标签：["tts-ai","data-tools","audio-assets","community-site","mcp"] → ["data-tools","tts-ai","audio-assets","community-site","mcp"]
-- `sunny-luoyun/bilibili_vc` — reassign-character
-  - 角色：luotianyi → other
-- `Vel044/vsinger-fanclub-card` — reassign-character
-  - 角色：luotianyi → other
 - `xxy150310git/LTY-GAME` — retag
   - 标签：["data-tools","game-mod","audio-assets","music","game"] → ["game-mod","data-tools","audio-assets","music","game"]
 - `ZYZXYYDS/LuoTianYi` — retag

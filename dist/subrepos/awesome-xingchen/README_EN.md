@@ -15,6 +15,12 @@
 </div>
 
 <!-- BEGIN:STATS -->
+**0 repositories · 9 categories · built 2026-12-17 · newest repository activity -**
+
+| Category | Repos |
+| --- | --- |
+
+**Primary languages**：
 <!-- END:STATS -->
 
 ## About Xingchen
@@ -36,6 +42,31 @@ The full rubric is in [docs/CRITERIA.en.md](docs/CRITERIA.en.md).
 ## Index
 
 <!-- BEGIN:ENTRIES -->
+## Featured
+
+_No featured entries yet._
+
+## Recommended
+
+_Automatically the top 5 by stars, excluding featured entries and those with 0 stars._
+
+_Nothing recommended yet._
+
+## Ranked
+
+_No further entries._
+
+## Low relevance
+
+_None._
+
+## Excluded
+
+→ 0 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+
+## By tag
+
+_None._
 <!-- END:ENTRIES -->
 
 ## List policy
