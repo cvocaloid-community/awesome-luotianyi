@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "full_name": "IPF-Sinon/LuoCast",
+      "action": "reassign-character",
+      "note": "maintainer's own project; stays in the luotianyi volume",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "AR-Vidal/Vsinger-Studio",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Croon00/vsinger_info",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Kinshutei/vtuber_vsinger_VinculumFamiliae",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Kousaka-Kirino/luotianyi521jpg.github.io",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Luotianyi0712/Luotianyi0712.github.io",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Minigamer42/pr-sorter-vsinger-covers",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Minigamer42/pr-sorter-vsinger-originals",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "RyogiMutsuki/luotianyi",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "shinoaliceKabocha/flutter.vsinger.graph",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Sunskimmer822/vsinger",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "xiaxinghe4096/LuoTianYiW.github.io",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "YanChenBai/vsinger-songlint",
+      "action": "consider-listing",
+      "note": "reviewed 2026-12-17: stays low relevance",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "16Miku/chat2-spring-ai",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "2513502304/bilibili-collection",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "FunctionSir/yolo-coser-recognition",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "gppy312-wq/vsinger-chronicle",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "himyjan/yt-vsinger-singer-disover",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "hyrious/palette",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "Luotianyi-0712/cto",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "luotianyi712-lab/luotianyi_bot",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "luotianyimiku/luotianyimiku.github.io",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "SummerTianYi/anime-agent-mvp",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "wangxinleo/practise-vue-shop-front",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "wangxinleo/practise-vue-shop-server",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "xinxiangshiicheng/xinxiangshiicheng",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "xvyourang/luotianyiily",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "yyshevwhsg627829-lab/gpt-sovits-mobile",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "zcz712/astrbot_plugin_collection_gacha",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    },
+    {
+      "full_name": "zhuzhuxing131420-maker/wanan-jiaoda-assistant",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-17: rejection stands under the 中V scope",
+      "at": "2026-12-17"
+    }
+  ]
+}

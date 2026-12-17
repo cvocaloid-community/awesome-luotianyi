@@ -28,6 +28,30 @@
       ]
     },
     {
+      "id": 1243240481,
+      "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "《Outer Wilds》世末歌者同人剧情 MOD，洛天依作为可对话 NPC 登场，另含乐正绫",
+      "stars": 9,
+      "language": "C#",
+      "pushed_at": "2026-06-06T16:31:22Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "general",
+      "tags": [
+        "tts-ai",
+        "game-mod",
+        "audio-assets",
+        "agent"
+      ]
+    },
+    {
       "id": 425279639,
       "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
       "aliases": [],
@@ -144,6 +168,28 @@
         "live2d",
         "tts-ai",
         "theme-skin",
+        "audio-assets"
+      ]
+    },
+    {
+      "id": 93931417,
+      "full_name": "LovelyA72/8051qianchenrumeng",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "8051 单片机播放洛天依的歌 Qianchenrumeng 的小程序",
+      "stars": 2,
+      "language": "C",
+      "pushed_at": "2017-06-10T11:02:49Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "game-mod",
         "audio-assets"
       ]
     },
@@ -294,6 +340,28 @@
       ]
     },
     {
+      "id": 585931879,
+      "full_name": "lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers",
+      "aliases": [],
+      "category": "docs",
+      "desc": "以 Vsinger 为背景的 Python 基础教程示例代码",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2023-02-17T12:05:00Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "docs",
+        "other"
+      ]
+    },
+    {
       "id": 176635847,
       "full_name": "qqwqqk/Vocaloid.github.io",
       "aliases": [],
@@ -440,6 +508,31 @@
       ]
     },
     {
+      "id": 1336702649,
+      "full_name": "baobao1270/lrc-sharing-vc-albums",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "VC歌词分享网：以专辑为单位浏览与下载 LRC 的中文 VOCALOID 静态站",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-13T10:57:47Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "voicebank",
+        "music"
+      ]
+    },
+    {
       "id": 1336715276,
       "full_name": "dmnkx/vsinger-rn",
       "aliases": [],
@@ -506,6 +599,28 @@
       "tags": [
         "game-mod",
         "other"
+      ]
+    },
+    {
+      "id": 1265907104,
+      "full_name": "Jeffreyz8102/vsinger-live-track",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "VSinger 演出歌单追踪：Vsinger 六人 + 嘉宾演出者，events/setlists 数据",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-06-22T06:37:45Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "data-tools",
+        "audio-assets"
       ]
     },
     {
@@ -601,6 +716,29 @@
         "audio-assets",
         "community-site",
         "mcp"
+      ]
+    },
+    {
+      "id": 1143295841,
+      "full_name": "snowrabbit-top/vsinger",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "VSinger 资料站：洛天依、言和、乐正绫等歌手资料、作品与活动数据",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-01-28T08:40:59Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-17",
+      "source": "review",
+      "evidence": [
+        "review 2026-12-17: promoted after re-review"
+      ],
+      "character": "general",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "community-site"
       ]
     },
     {

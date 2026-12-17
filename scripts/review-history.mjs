@@ -34,6 +34,10 @@ function main() {
   const manual = readJson(path.join(root, 'data/tags.manual.json'), {});
   const rules = loadRules(path.join(root, 'data/rules/detection.json'));
   const low = readJson(path.join(root, 'data/entries/low.json'), { version: 1, entries: [] });
+  // A waiver records a maintainer decision that a suggestion is rejected: without it the
+  // same item is re-suggested on every run.
+  const waivers = readJson(path.join(root, 'data/review/waivers.json'), { entries: [] });
+  const waived = new Set((waivers.entries || []).map((w) => w.full_name + '|' + w.action));
 
   const report = { generated_at: new Date().toISOString(), listed: [], low: [], rejected: [], excluded: [], summary: {} };
 
@@ -51,7 +55,7 @@ function main() {
       item.tags_after = nextTags;
       item.action = item.action || 'retag';
     }
-    if (item.action) report.listed.push(item);
+    if (item.action && !waived.has(item.full_name + '|' + item.action)) report.listed.push(item);
   }
 
   // 2. Low relevance: would any of them qualify as listed under the current rules?
@@ -62,7 +66,7 @@ function main() {
       archived: false, fork: false, size: 1
     }, rules, {});
     if (evaluation.verdict === 'issue' || evaluation.verdict === 'queue') {
-      report.low.push({ full_name: entry.full_name, score: evaluation.score, verdict: evaluation.verdict, action: 'consider-listing' });
+      if (!waived.has(entry.full_name + '|consider-listing')) report.low.push({ full_name: entry.full_name, score: evaluation.score, verdict: evaluation.verdict, action: 'consider-listing' });
     }
   }
 
@@ -72,7 +76,7 @@ function main() {
     // A rejection whose stated reason is about Luo Tianyi specifically may not hold now
     // that other characters have their own volumes.
     if (/仅|只|与洛天依|不相关|相关性/.test(reason) && /洛天依/.test(reason)) {
-      report.rejected.push({ full_name: entry.full_name, reason, action: 'review-against-new-scope' });
+      if (!waived.has(entry.full_name + '|review-against-new-scope')) report.rejected.push({ full_name: entry.full_name, reason, action: 'review-against-new-scope' });
     }
   }
 

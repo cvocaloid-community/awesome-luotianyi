@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-104 technically excluded, 43 rejected. Once settled, automation never re-proposes them.
+111 technically excluded, 40 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -19,8 +19,11 @@
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
+- cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
 - daviesleslie4290/dav — empty
+- dick318/awesome-stars — aggregator: README indexes many unrelated repositories
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
 - fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
@@ -71,6 +74,7 @@
 - Ming3o3/Pinky-Swear-MV-2 — empty repository
 - nanashi-unofficial/nanashi-fansite — explicitly unrelated (negative signal)
 - NeiKos49/Z80LtyFx — empty repository
+- nin0080/uaehk — empty
 - NotoOotori/chinese_chess_online — archived
 - pedroctp/qmhl — empty
 - Peno-zzp/MicroDuck-Dance-200 — empty repository
@@ -82,15 +86,18 @@
 - soycodetrail/deepseek-harness-plugins — aggregator: README indexes many unrelated repositories
 - Sparkzure/PCL-Slash — empty repository
 - ssdomei232/v-alarm — archived
+- Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
 - thuquant/awesome-quant — aggregator: README indexes many unrelated repositories
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository
 - u2017/pohai — empty
 - u2017/zx — empty
 - Ukenn2112/BTPanel — archived
+- ukhidoo/zoyue — empty
 - villegasmary57/medjbw — empty
 - Vincy1230/BTPanel-beautification — archived
 - Vsinger-yi/securing-your-code — name-collision
+- wangjiezhe/awesome-stars — aggregator: README indexes many unrelated repositories
 - wangjirong670/ortho-rehab-harness — archived
 - warmecho/ci — empty
 - Wenston-dev/awesome-dsh-plugin — aggregator: README indexes many unrelated repositories
@@ -120,7 +127,6 @@
 - 2513502304/bilibili-collection — 全站 B 站收藏集索引工具，洛天依只是自动生成表格里的一行，与项目主题无关
 - Aoi-Karlin/astrbot_plugin_vcpedia — 中V 百科插件，覆盖全部中文虚拟歌手
 - api-evangelist/luotianyi — 第三方 API 目录自动生成页面，非洛天依项目
-- baobao1270/lrc-sharing-vc-albums — 中V 专辑 LRC 站，洛天依仅贡献一个色值
 - FangHean/miku-luotianyi-classifier-web — 无描述的分类器演示仓库，无主题内容
 - fun2025-git/luotianyi — 无描述、无 README 的占位仓库
 - FunctionSir/yolo-coser-recognition — 角色识别演示，洛天依仅为被识别类别之一
@@ -133,7 +139,6 @@
 - Jonah-Wu23/anima-companion — 通用二次元陪伴系统，洛天依不是项目主体
 - Keisuke-Hiraki/yuni-youtube-analytics — YuNi 是日本虚拟歌手，不是洛天依
 - KOKOWORK/VPulse — 音游，README 仅一句提及且已于 2026-12-10 宣布终止开发
-- LovelyA72/8051qianchenrumeng — 8051 播放《千本樱》，与洛天依无关
 - Luotianyi-0712/cto — 通用 OpenAI 兼容代理服务，仅 owner 用户名命中洛天依
 - Luotianyi-0712/Luotianyi-0712.github.io — 名字指向天依，实际是 Fuwari 博客模板，README 无一处提及
 - LuoTianyi-arm64/printrgb — 终端彩色输出工具，仅 owner 用户名命中
@@ -142,7 +147,6 @@
 - luotianyi34/luotianyi34.github.io — 个人博客仓库，无洛天依主题内容
 - luotianyi712-lab/luotianyi_bot — 通用机器人框架，与洛天依无关，仅 owner 名命中
 - luotianyimiku/luotianyimiku.github.io — 站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）
-- lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers — 仅以 Vsinger 作为编程练习背景，非洛天依主题项目
 - Miyuki1215/Miyuki1215.githhub.io — 台湾 VTuber 浠Mizuki 的个人主页，Vsinger 此处为虚拟歌手泛称（重发：上次并发推送冲突未落库）
 - Mustard-hub/Mustard-hub — GitHub 个人主页自动生成仓库，无洛天依相关内容
 - PLFJY/PLFJY — GitHub 个人主页自动生成仓库，无任何项目内容

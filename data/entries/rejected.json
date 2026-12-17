@@ -40,12 +40,6 @@
       "issue": null
     },
     {
-      "id": 1336702649,
-      "full_name": "baobao1270/lrc-sharing-vc-albums",
-      "reason": "中V 专辑 LRC 站，洛天依仅贡献一个色值",
-      "added_at": "2026-12-16"
-    },
-    {
       "id": 1317835558,
       "full_name": "FangHean/miku-luotianyi-classifier-web",
       "reason": "无描述的分类器演示仓库，无主题内容",
@@ -134,14 +128,6 @@
       "added_at": "2026-12-16"
     },
     {
-      "id": 93931417,
-      "full_name": "LovelyA72/8051qianchenrumeng",
-      "reason": "8051 播放《千本樱》，与洛天依无关",
-      "by": "maintainer",
-      "at": "2026-11-08",
-      "issue": null
-    },
-    {
       "id": 1078642629,
       "full_name": "Luotianyi-0712/cto",
       "reason": "通用 OpenAI 兼容代理服务，仅 owner 用户名命中洛天依",
@@ -201,14 +187,6 @@
       "reason": "站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）",
       "by": "IPF-Sinon",
       "at": "2026-11-09",
-      "issue": null
-    },
-    {
-      "id": 585931879,
-      "full_name": "lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers",
-      "reason": "仅以 Vsinger 作为编程练习背景，非洛天依主题项目",
-      "by": "IPF-Sinon",
-      "at": "2026-11-08",
       "issue": null
     },
     {

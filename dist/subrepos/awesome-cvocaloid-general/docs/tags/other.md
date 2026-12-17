@@ -1,7 +1,8 @@
-# 其他 (3)
+# 其他 (4)
 
 ← [返回标签索引](../TAGS.md)
 
 1. [Hermite215/ACE-Vsinger-software-](https://github.com/Hermite215/ACE-Vsinger-software-) `★1 · 标签: 教程与文档, 其他` — Help more people know Vsinger
-2. [Arce0406/vsinger-translation](https://github.com/Arce0406/vsinger-translation) `HTML · 标签: 教程与文档, 其他` — VSinger 相關公告、訪談與募資說明的中文翻譯，以及從海外贈送花籃（スタンド花）到日本的教學文件
-3. [FunnyMudTureGoPee/CK3_Vsinger_mod](https://github.com/FunnyMudTureGoPee/CK3_Vsinger_mod) `标签: 游戏·模组·硬件, 其他` — CK3（十字军之王3）Vsinger 肖像 mod
+2. [lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers](https://github.com/lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers) `★1 · Python · 标签: 教程与文档, 其他` — 以 Vsinger 为背景的 Python 基础教程示例代码
+3. [Arce0406/vsinger-translation](https://github.com/Arce0406/vsinger-translation) `HTML · 标签: 教程与文档, 其他` — VSinger 相關公告、訪談與募資說明的中文翻譯，以及從海外贈送花籃（スタンド花）到日本的教學文件
+4. [FunnyMudTureGoPee/CK3_Vsinger_mod](https://github.com/FunnyMudTureGoPee/CK3_Vsinger_mod) `标签: 游戏·模组·硬件, 其他` — CK3（十字军之王3）Vsinger 肖像 mod
