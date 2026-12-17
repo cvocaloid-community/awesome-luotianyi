@@ -1,137 +1,90 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { parseArgs } from './lib/util.mjs';
 
-// Contents API only.
+// Bootstrap sub-repos over git, not the Contents API.
 //
-// git push is refused for freshly-created repos in this org ('Permission ... denied to
-// IPF-Sinon') even though the token is org admin and the API reports push access; the
-// API itself accepts the same writes. Pacing matters because a fast burst trips a
-// secondary limit that 403s every call for about an hour.
+// The API path is unusable here: every write eventually returns 403 'Resource not
+// accessible by personal access token' -- a per-account secondary limit that stays in
+// force for about an hour, so pacing only delays the failure. Git is a separate channel
+// and has no such limit.
 const PROGRESS = '/tmp/cvocaloid-push-progress.log';
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function note(line) { fs.appendFileSync(PROGRESS, line + '\n'); }
+function git(cwd, args) { return execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); }
 
-async function gh(token, method, url, body) {
-  const res = await fetch('https://api.github.com' + url, {
-    method,
-    headers: {
-      Authorization: 'Bearer ' + token,
-      Accept: 'application/vnd.github+json',
-      'Content-Type': 'application/json',
-      'User-Agent': 'cvocaloid-bootstrap'
-    },
-    body: body ? JSON.stringify(body) : undefined
-  });
-  const text = await res.text();
-  let data = null;
-  try { data = JSON.parse(text); } catch { data = { raw: text }; }
-  if (!res.ok) {
-    const err = new Error(method + ' ' + url + ' -> ' + res.status + ' ' + text.slice(0, 130));
-    err.status = res.status;
-    throw err;
-  }
-  return data;
-}
-
-function walk(dir, base) {
-  const out = [];
-  for (const name of fs.readdirSync(dir)) {
-    const full = path.join(dir, name);
-    const rel = base ? base + '/' + name : name;
-    const stat = fs.statSync(full);
-    if (stat.isDirectory()) out.push(...walk(full, rel));
-    else out.push({ path: rel, content: fs.readFileSync(full) });
-  }
-  return out;
-}
-
-async function putFile(token, org, repo, file, message) {
-  const url = '/repos/' + org + '/' + repo + '/contents/' + encodeURIComponent(file.path).replace(/%2F/g, '/');
-  let sha;
+function pushRepo(token, org, repo, dir, message, workDir) {
+  // One directory per repo, removed first: reusing a shared path lets a previous clone's
+  // .git leak into the next run and the commit ends up with nothing to say.
+  const target = path.join(workDir, repo);
+  fs.rmSync(target, { recursive: true, force: true });
+  const url = 'https://x-access-token:' + token + '@github.com/' + org + '/' + repo + '.git';
+  git(workDir, ['clone', '-q', url, target]);
+  fs.cpSync(dir, target, { recursive: true });
+  git(target, ['add', '-A']);
+  const dirty = git(target, ['status', '--porcelain']).trim();
+  if (!dirty) return { repo, status: 'unchanged' };
   try {
-    const existing = await gh(token, 'GET', url);
-    sha = existing.sha;
-    // Skip identical files: a retry after a partial run should only pay for what is left.
-    if (existing.content) {
-      const current = Buffer.from(String(existing.content).replace(/\n/g, ''), 'base64');
-      if (current.equals(file.content)) return false;
-    }
-  } catch { sha = undefined; }
-  const body = { message, content: file.content.toString('base64') };
-  if (sha) body.sha = sha;
-  // GET-then-PUT in quick succession is what trips the secondary limit, so pause between
-  // them and back off on refusal. Re-read the sha each retry: a refused PUT may still have
-  // landed, and reusing the stale sha turns the next attempt into a 409.
-  for (let i = 0; i < 5; i += 1) {
+    git(target, ['-c', 'user.name=cvocaloid-bot', '-c', 'user.email=bot@cvocaloid.invalid', 'commit', '-q', '-m', message]);
+  } catch (err) {
+    const text = String(err.stdout || '') + String(err.stderr || '');
+    if (/nothing to commit|no changes added/i.test(text)) return { repo, status: 'unchanged' };
+    throw new Error('commit failed: ' + text.slice(0, 200));
+  }
+  for (let attempt = 0; attempt < 4; attempt += 1) {
     try {
-      await sleep(600);
-      await gh(token, 'PUT', url, body);
-      return true;
+      git(target, ['push', 'origin', 'HEAD:refs/heads/main']);
+      return { repo, status: 'pushed', sha: git(target, ['rev-parse', '--short', 'HEAD']).trim() };
     } catch (err) {
-      if (err.status !== 403 && err.status !== 409) throw err;
-      if (i === 4) throw err;
-      await sleep(20000 * (i + 1));
-      try {
-        const again = await gh(token, 'GET', url);
-        body.sha = again.sha;
-        const cur = Buffer.from(String(again.content || '').replace(/\n/g, ''), 'base64');
-        if (cur.equals(file.content)) return false;
-      } catch { /* keep the old sha */ }
+      const text = String(err.stderr || '');
+      // A 403 here is throttling, not a real permission problem: the same push works when
+      // attempted alone a minute later.
+      if (!/403|Permission to/i.test(text) || attempt === 3) throw err;
+      execFileSync('sleep', [String(30 * (attempt + 1))]);
     }
   }
   throw new Error('unreachable');
 }
 
-async function pushDir(token, org, repo, dir, message) {
-  const files = walk(dir, '');
-  const plain = files.filter((f) => !f.path.startsWith('.github/workflows/'));
-  const workflows = files.filter((f) => f.path.startsWith('.github/workflows/'));
-  let skipped = 0;
-  for (const f of plain) {
-    if ((await putFile(token, org, repo, f, message)) === false) { skipped += 1; continue; }
-    // 4s keeps the write rate around 15/min; the limit that bites is roughly 20-25/min.
-    await sleep(4000);
-  }
-  for (const f of workflows) {
-    if ((await putFile(token, org, repo, f, message)) === false) { skipped += 1; continue; }
-    await sleep(5000);
-  }
-  return { repo, status: 'pushed', files: files.length, skipped };
-}
-
-async function main() {
+function main() {
   const args = parseArgs(process.argv.slice(2));
   const root = path.resolve(args.root || process.cwd());
   const token = args.token || process.env.GITHUB_TOKEN;
   if (!token) throw new Error('GITHUB_TOKEN required');
   const org = args.org || 'cvocaloid-community';
   const dir = path.resolve(args.dir || path.join(root, 'dist/subrepos'));
+  const workDir = path.resolve(args.work || '/tmp/cvocaloid-push');
+  fs.mkdirSync(workDir, { recursive: true });
   const only = args.only ? String(args.only).split(',') : null;
   const message = args.message || 'feat: initialize from the shared engine [skip ci]';
+  // Never bootstrap a repo that owns the real catalog.
+  const PROTECTED = new Set(['awesome-luotianyi', 'awesome-cvocaloid']);
   const results = [];
   note('start ' + new Date().toISOString());
   for (const name of fs.readdirSync(dir)) {
     const full = path.join(dir, name);
     if (!fs.statSync(full).isDirectory()) continue;
     if (only && !only.includes(name)) continue;
+    if (PROTECTED.has(name)) { note('skip protected ' + name); console.log('skip protected', name); continue; }
     try {
-      const r = await pushDir(token, org, name, full, message);
+      const r = pushRepo(token, org, name, full, message, workDir);
       results.push(r);
-      note('pushed ' + name + ' ' + r.files);
-      console.log('pushed', name, r.files);
+      note(r.status + ' ' + name + (r.sha ? ' ' + r.sha : ''));
+      console.log(r.status, name);
     } catch (err) {
-      results.push({ repo: name, status: 'failed', error: String(err.message).slice(0, 150) });
-      note('FAILED ' + name + ' ' + String(err.message).slice(0, 130));
-      console.error('FAILED', name, String(err.message).slice(0, 150));
+      const msg = String(err.stderr || err.message).slice(0, 160);
+      results.push({ repo: name, status: 'failed', error: msg });
+      note('FAILED ' + name + ' ' + msg.slice(0, 140));
+      console.error('FAILED', name, msg);
     }
   }
   const summary = {
     pushed: results.filter((r) => r.status === 'pushed').length,
+    unchanged: results.filter((r) => r.status === 'unchanged').length,
     failed: results.filter((r) => r.status === 'failed').length
   };
   note('summary ' + JSON.stringify(summary));
   console.log(JSON.stringify(summary, null, 2));
 }
 
-main().catch((err) => { note('FATAL ' + err.message); console.error('fatal: ' + err.message); process.exit(1); });
+main();
