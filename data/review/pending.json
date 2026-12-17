@@ -1,0 +1,976 @@
+{
+  "generated_at": "2026-12-17T04:11:14.322Z",
+  "listed": [
+    {
+      "full_name": "cyjin-yl/tianyitap",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "unsignedzhang/luotianyi-live2d",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "desktop-pet",
+        "live2d",
+        "community-site"
+      ],
+      "tags_after": [
+        "live2d",
+        "desktop-pet",
+        "community-site"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "xdedmmc2/GPT-SoVITS-Luo-Tianyi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "gptsovits"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "gptsovits"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "luotianyi-dev/stickers-bilibili-chinese-vocaloid",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
+      "tags_before": [
+        "theme-skin",
+        "audio-assets",
+        "voicebank",
+        "sticker"
+      ],
+      "tags_after": [
+        "audio-assets",
+        "theme-skin",
+        "voicebank",
+        "sticker"
+      ]
+    },
+    {
+      "full_name": "x66ccff/lty-lv2d-v3",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "desktop-pet",
+        "live2d",
+        "community-site"
+      ],
+      "tags_after": [
+        "live2d",
+        "desktop-pet",
+        "community-site"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Pearl-Luo/Tianyicraft",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "game-mod",
+        "minecraft"
+      ],
+      "tags_after": [
+        "game-mod",
+        "theme-skin",
+        "minecraft"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "w8888-hh/luotianyi-running-app",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "tts-ai",
+        "audio-assets",
+        "community-site",
+        "web",
+        "music"
+      ],
+      "tags_after": [
+        "community-site",
+        "tts-ai",
+        "audio-assets",
+        "web",
+        "music"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "game-mod",
+        "countdown",
+        "hardware"
+      ],
+      "tags_after": [
+        "game-mod",
+        "theme-skin",
+        "countdown",
+        "hardware"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "wingtings/OuterWildsMOD-The-Singer-of-the-End-of-the-world",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "tts-ai",
+        "game-mod",
+        "audio-assets",
+        "agent"
+      ],
+      "tags_after": [
+        "game-mod",
+        "tts-ai",
+        "audio-assets",
+        "agent"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "luotianyi-dev/stickers-luotianyi-http-code",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "data-tools",
+        "sticker"
+      ],
+      "tags_after": [
+        "data-tools",
+        "theme-skin",
+        "sticker"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "qifanmaker/LuoTianyi-Agent",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "gptsovits",
+        "mcp",
+        "agent"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "gptsovits",
+        "mcp",
+        "agent"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "MeetWq/vocal-album-list",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "Kevin14827/LuoTianyi-TTS",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "gptsovits"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "gptsovits"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "tianyi-fanclub/tianyi-covered-song-lyrics",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "zb23333ww/astrbot_plugin_vsinger_gacha",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
+      "tags_before": [
+        "tts-ai",
+        "game-mod",
+        "community-site",
+        "mcp"
+      ],
+      "tags_after": [
+        "game-mod",
+        "tts-ai",
+        "community-site",
+        "mcp"
+      ]
+    },
+    {
+      "full_name": "Agnarr1800/yanhe-luotianyi-1314",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "web",
+        "music"
+      ],
+      "tags_after": [
+        "community-site",
+        "data-tools",
+        "audio-assets",
+        "web",
+        "music"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "cyu85289-gif/tianyi-dream-studio",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "community-site",
+        "web"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin",
+        "web"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "D-6CF-X/vmap",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "audio-assets",
+        "community-site"
+      ],
+      "tags_after": [
+        "community-site",
+        "audio-assets"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "ffccyy555/-",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "audio-assets",
+        "docs",
+        "music"
+      ],
+      "tags_after": [
+        "docs",
+        "audio-assets",
+        "music"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Hermite215/ACE-Vsinger-software-",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "jinyiwei2012/Luo-Sandbox",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "tts-ai",
+        "game-mod",
+        "community-site",
+        "minecraft",
+        "mcp"
+      ],
+      "tags_after": [
+        "game-mod",
+        "tts-ai",
+        "community-site",
+        "minecraft",
+        "mcp"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
+      ],
+      "tags_after": [
+        "audio-assets",
+        "data-tools",
+        "voicebank"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "klovelovely/6cf-f00",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "audio-assets",
+        "community-site"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin",
+        "audio-assets"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "leisquid/vsinger-voicebank-packages-design",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
+      "tags_before": [
+        "tts-ai",
+        "audio-assets",
+        "voicebank",
+        "sticker"
+      ],
+      "tags_after": [
+        "audio-assets",
+        "tts-ai",
+        "voicebank",
+        "sticker"
+      ]
+    },
+    {
+      "full_name": "qqwqqk/Vocaloid.github.io",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
+      "tags_before": [
+        "audio-assets",
+        "community-site",
+        "voicebank",
+        "music"
+      ],
+      "tags_after": [
+        "community-site",
+        "audio-assets",
+        "voicebank",
+        "music"
+      ]
+    },
+    {
+      "full_name": "Sakaki773/Vsinger_reversi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "game-mod",
+        "game"
+      ],
+      "tags_after": [
+        "game-mod",
+        "theme-skin",
+        "game"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Sakaki773/VsingerShudu",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "game-mod",
+        "game"
+      ],
+      "tags_after": [
+        "game-mod",
+        "theme-skin",
+        "game"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "SamXiaoyiyuan/luotianyi-chatbot",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "community-site",
+        "web",
+        "agent"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "community-site",
+        "web",
+        "agent"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "YiGuMoYan/lty_agent",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "desktop-pet",
+        "live2d",
+        "tts-ai",
+        "data-tools",
+        "mcp"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "desktop-pet",
+        "live2d",
+        "data-tools",
+        "mcp"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "zb23333ww/koishi-plugin-vsinger-gacha",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "2362371984/luotianyi-website",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "data-tools",
+        "community-site",
+        "web"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin",
+        "data-tools",
+        "web"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "tts-ai",
+        "audio-assets",
+        "community-site",
+        "mcp",
+        "music"
+      ],
+      "tags_after": [
+        "community-site",
+        "tts-ai",
+        "audio-assets",
+        "mcp",
+        "music"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Arce0406/vsinger-translation",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "dmnkx/vsinger-rn",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "Fujishima-Rurino/vsinger-song-finder",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "FunnyMudTureGoPee/CK3_Vsinger_mod",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "haufionect/tianyi-playground",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "game-mod",
+        "audio-assets",
+        "web",
+        "music"
+      ],
+      "tags_after": [
+        "game-mod",
+        "theme-skin",
+        "audio-assets",
+        "web",
+        "music"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "IPF-Sinon/LuoCast",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character",
+      "tags_before": [
+        "theme-skin",
+        "data-tools"
+      ],
+      "tags_after": [
+        "data-tools",
+        "theme-skin"
+      ]
+    },
+    {
+      "full_name": "jmgay114514/LuoTianyi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "audio-assets",
+        "community-site"
+      ],
+      "tags_after": [
+        "community-site",
+        "audio-assets"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "kindedddddddddddit/aliyun-luotianyi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "desktop-pet",
+        "tts-ai",
+        "community-site"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "desktop-pet",
+        "community-site"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "koibi2/Vocaloid-singer-name-in-VSQX",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "Kotokowa/luotianyiPost",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "community-site",
+        "image"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin",
+        "image"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "LIGHT-just/luotianyi.github.io",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "audio-assets",
+        "community-site",
+        "voicebank"
+      ],
+      "tags_after": [
+        "community-site",
+        "audio-assets",
+        "voicebank"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "linhongyu3/Luo-Tianyi-cosplay-prompts",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "audio-assets",
+        "agent"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "audio-assets",
+        "agent"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "lishu620/luotianyi-wiki",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "data-tools",
+        "audio-assets",
+        "community-site"
+      ],
+      "tags_after": [
+        "community-site",
+        "data-tools",
+        "audio-assets"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "memorydream/CyanStars",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "agent"
+      ],
+      "tags_after": [
+        "tts-ai",
+        "live2d",
+        "theme-skin",
+        "agent"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "Not-the-same/luotianyi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "community-site"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "orge-8/cv_lyric_context",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "tts-ai",
+        "data-tools",
+        "audio-assets",
+        "community-site",
+        "mcp"
+      ],
+      "tags_after": [
+        "data-tools",
+        "tts-ai",
+        "audio-assets",
+        "community-site",
+        "mcp"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "sunny-luoyun/bilibili_vc",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "tito-xiao/tianyin",
+      "current": "luotianyi",
+      "expected": "other",
+      "action": "reassign-character"
+    },
+    {
+      "full_name": "xxy150310git/LTY-GAME",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "data-tools",
+        "game-mod",
+        "audio-assets",
+        "music",
+        "game"
+      ],
+      "tags_after": [
+        "game-mod",
+        "data-tools",
+        "audio-assets",
+        "music",
+        "game"
+      ],
+      "action": "retag"
+    },
+    {
+      "full_name": "ZYZXYYDS/LuoTianYi",
+      "current": "luotianyi",
+      "expected": "luotianyi",
+      "tags_before": [
+        "theme-skin",
+        "community-site",
+        "web"
+      ],
+      "tags_after": [
+        "community-site",
+        "theme-skin",
+        "web"
+      ],
+      "action": "retag"
+    }
+  ],
+  "low": [
+    {
+      "full_name": "AR-Vidal/Vsinger-Studio",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Croon00/vsinger_info",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Jeffreyz8102/vsinger-live-track",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Kinshutei/vtuber_vsinger_VinculumFamiliae",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Kousaka-Kirino/luotianyi521jpg.github.io",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Luotianyi0712/Luotianyi0712.github.io",
+      "score": 55,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Minigamer42/pr-sorter-vsinger-covers",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Minigamer42/pr-sorter-vsinger-originals",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "RyogiMutsuki/luotianyi",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "shinoaliceKabocha/flutter.vsinger.graph",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "snowrabbit-top/vsinger",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "Sunskimmer822/vsinger",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "xiaxinghe4096/LuoTianYiW.github.io",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    },
+    {
+      "full_name": "YanChenBai/vsinger-songlint",
+      "score": 45,
+      "verdict": "queue",
+      "action": "consider-listing"
+    }
+  ],
+  "rejected": [
+    {
+      "full_name": "16Miku/chat2-spring-ai",
+      "reason": "初音未来主题 AI 项目，与洛天依无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "2513502304/bilibili-collection",
+      "reason": "全站 B 站收藏集索引工具，洛天依只是自动生成表格里的一行，与项目主题无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "baobao1270/lrc-sharing-vc-albums",
+      "reason": "中V 专辑 LRC 站，洛天依仅贡献一个色值",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "FunctionSir/yolo-coser-recognition",
+      "reason": "角色识别演示，洛天依仅为被识别类别之一",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "gppy312-wq/vsinger-chronicle",
+      "reason": "日文虚拟歌手资讯站，主体与洛天依无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "himyjan/yt-vsinger-singer-disover",
+      "reason": "通用 VTuber 追踪平台，vsinger 仅作为检索关键词出现一次，非洛天依项目",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "hyrious/palette",
+      "reason": "通用颜色工具集，仅 README 提及洛天依配色",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "LovelyA72/8051qianchenrumeng",
+      "reason": "8051 播放《千本樱》，与洛天依无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "Luotianyi-0712/cto",
+      "reason": "通用 OpenAI 兼容代理服务，仅 owner 用户名命中洛天依",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "luotianyi712-lab/luotianyi_bot",
+      "reason": "通用机器人框架，与洛天依无关，仅 owner 名命中",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "luotianyimiku/luotianyimiku.github.io",
+      "reason": "站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "lytCNAORevision2018/Python_Learning_Examples_Based_on_Vsingers",
+      "reason": "仅以 Vsinger 作为编程练习背景，非洛天依主题项目",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "SummerTianYi/anime-agent-mvp",
+      "reason": "通用 3D 桌宠 Agent 框架，洛天依仅是内置示例人格，非项目定位",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "wangxinleo/practise-vue-shop-front",
+      "reason": "Vue 练习商店项目，已归档，与洛天依无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "wangxinleo/practise-vue-shop-server",
+      "reason": "Vue 练习商店后端，已归档，与洛天依无关",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "xinxiangshiicheng/xinxiangshiicheng",
+      "reason": "纯个人 profile 仓库，洛天依仅是横幅插画与兴趣标签",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "xvyourang/luotianyiily",
+      "reason": "仅注册「洛天依.我爱你」域名占位，无实际项目内容",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "yyshevwhsg627829-lab/gpt-sovits-mobile",
+      "reason": "通用 TTS 工具，洛天依只是 README 里的示例音色之一，不是项目主题",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "zcz712/astrbot_plugin_collection_gacha",
+      "reason": "通用收藏集抽卡，洛天依只是一个卡池配置",
+      "action": "review-against-new-scope"
+    },
+    {
+      "full_name": "zhuzhuxing131420-maker/wanan-jiaoda-assistant",
+      "reason": "校园助手应用，与洛天依无关",
+      "action": "review-against-new-scope"
+    }
+  ],
+  "excluded": [],
+  "summary": {
+    "listed_total": 121,
+    "listed_needing_action": 54,
+    "low_total": 46,
+    "low_worth_listing": 14,
+    "rejected_total": 43,
+    "rejected_to_review": 20
+  }
+}
