@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "character": {
+    "id": "chiyu",
+    "zh": "赤羽",
+    "en": "Chiyu",
+    "repo": "awesome-chiyu",
+    "group": "五维介质",
+    "color": "#E74C3C",
+    "aliases": [
+      "赤羽",
+      "Chiyu",
+      "chiyu"
+    ],
+    "queries": [
+      "赤羽",
+      "chiyu"
+    ]
+  }
+}

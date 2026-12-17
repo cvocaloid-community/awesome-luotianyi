@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "character": {
+    "id": "xingchen",
+    "zh": "星尘",
+    "en": "Xingchen",
+    "repo": "awesome-xingchen",
+    "group": "五维介质",
+    "color": "#9B59B6",
+    "aliases": [
+      "星尘",
+      "星塵",
+      "Xingchen",
+      "xingchen",
+      "Infinity"
+    ],
+    "queries": [
+      "星尘",
+      "xingchen"
+    ]
+  }
+}

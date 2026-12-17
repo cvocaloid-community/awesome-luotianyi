@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "character": {
+    "id": "moqingxian",
+    "zh": "墨清弦",
+    "en": "Mo Qingxian",
+    "repo": "awesome-moqingxian",
+    "group": "Vsinger",
+    "color": "#8A2BE2",
+    "aliases": [
+      "墨清弦",
+      "Mo Qingxian",
+      "moqingxian",
+      "清弦"
+    ],
+    "queries": [
+      "墨清弦",
+      "moqingxian"
+    ]
+  }
+}

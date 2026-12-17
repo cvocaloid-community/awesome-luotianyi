@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "character": {
+    "id": "yanhe",
+    "zh": "言和",
+    "en": "Yan He",
+    "repo": "awesome-yanhe",
+    "group": "Vsinger",
+    "color": "#00FFCC",
+    "aliases": [
+      "言和",
+      "Yan He",
+      "yanhe"
+    ],
+    "queries": [
+      "言和",
+      "yanhe"
+    ]
+  }
+}

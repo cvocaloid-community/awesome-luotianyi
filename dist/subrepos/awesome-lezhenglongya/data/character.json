@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "character": {
+    "id": "lezhenglongya",
+    "zh": "乐正龙牙",
+    "en": "Yuezheng Longya",
+    "repo": "awesome-lezhenglongya",
+    "group": "Vsinger",
+    "color": "#00A0A0",
+    "aliases": [
+      "乐正龙牙",
+      "樂正龍牙",
+      "Yuezheng Longya",
+      "lezhenglongya",
+      "龙牙"
+    ],
+    "queries": [
+      "乐正龙牙",
+      "lezhenglongya"
+    ]
+  }
+}

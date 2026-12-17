@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "character": {
+    "id": "cangqiong",
+    "zh": "苍穹",
+    "en": "Cangqiong",
+    "repo": "awesome-cangqiong",
+    "group": "五维介质",
+    "color": "#2C3E50",
+    "aliases": [
+      "苍穹",
+      "蒼穹",
+      "Cangqiong",
+      "cangqiong"
+    ],
+    "queries": [
+      "苍穹",
+      "cangqiong"
+    ]
+  }
+}

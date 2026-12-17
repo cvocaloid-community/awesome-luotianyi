@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "character": {
+    "id": "xinhua",
+    "zh": "心华",
+    "en": "Xin Hua",
+    "repo": "awesome-xinhua",
+    "group": "独立",
+    "color": "#FFB6C1",
+    "aliases": [
+      "心华",
+      "心華",
+      "Xin Hua",
+      "xinhua"
+    ],
+    "queries": [
+      "心华",
+      "xinhua"
+    ]
+  }
+}

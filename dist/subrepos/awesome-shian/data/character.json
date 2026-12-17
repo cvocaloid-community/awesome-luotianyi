@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "character": {
+    "id": "shian",
+    "zh": "诗岸",
+    "en": "Shian",
+    "repo": "awesome-shian",
+    "group": "五维介质",
+    "color": "#3498DB",
+    "aliases": [
+      "诗岸",
+      "詩岸",
+      "Shian",
+      "shian"
+    ],
+    "queries": [
+      "诗岸",
+      "shian"
+    ]
+  }
+}

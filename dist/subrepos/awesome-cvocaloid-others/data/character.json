@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "character": {
+    "id": "other",
+    "zh": "其他中V角色",
+    "en": "Other Chinese Vocaloids",
+    "repo": "awesome-cvocaloid-others",
+    "group": "其他",
+    "color": "#95A5A6"
+  }
+}
