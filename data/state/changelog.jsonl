@@ -441,3 +441,11 @@
 {"at":"2026-12-17T00:10:04Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
 {"at":"2026-12-17T00:46:08Z","action":"migrate-multirepo","tagged":121,"moved_to_low":46}
 {"at":"2026-12-17T00:47:10Z","action":"retag","changed":73}
+{"at":"2026-12-17T04:03:37Z","action":"exclude","repo":"thuquant/awesome-quant","id":58469357,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T04:03:42Z","action":"exclude","repo":"cvocaloid-community/awesome-luotianyi","id":1450150436,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T04:03:43Z","action":"exclude","repo":"laolaoshiren/claude-code-skills-zh","id":1210288370,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T04:03:45Z","action":"exclude","repo":"quantskills/quantskills","id":1279781303,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T04:03:46Z","action":"exclude","repo":"xianshang33/llm-paper-daily","id":723933053,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T04:03:50Z","action":"exclude","repo":"wangjirong670/ortho-rehab-harness","id":1472765511,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T04:03:50Z","action":"exclude","repo":"Peno-zzp/MicroDuck-Dance-200","id":1500127777,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T04:03:50Z","action":"catalog-scan","scanned":208,"queued":2,"excluded":7,"updated":0,"water":"2026-12-17"}

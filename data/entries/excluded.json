@@ -68,6 +68,12 @@
       "at": "2026-12-13"
     },
     {
+      "id": 1450150436,
+      "full_name": "cvocaloid-community/awesome-luotianyi",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1451707936,
       "full_name": "daviesleslie4290/dav",
       "reason": "empty",
@@ -156,6 +162,12 @@
       "full_name": "Kxnrl/Store",
       "reason": "archived",
       "at": "2026-11-08"
+    },
+    {
+      "id": 1210288370,
+      "full_name": "laolaoshiren/claude-code-skills-zh",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 357777833,
@@ -368,6 +380,18 @@
       "at": "2026-12-14"
     },
     {
+      "id": 1500127777,
+      "full_name": "Peno-zzp/MicroDuck-Dance-200",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1279781303,
+      "full_name": "quantskills/quantskills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 256303584,
       "full_name": "ryuuganime/very-old-and-random-anime-db",
       "reason": "archived",
@@ -416,6 +440,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 58469357,
+      "full_name": "thuquant/awesome-quant",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1440811983,
       "full_name": "Tianyi-Communtiy-Team/CVIMap-docs",
       "reason": "empty repository",
@@ -458,6 +488,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 1472765511,
+      "full_name": "wangjirong670/ortho-rehab-harness",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
       "id": 8412168,
       "full_name": "warmecho/ci",
       "reason": "empty",
@@ -486,6 +522,12 @@
       "full_name": "wo-jio/-",
       "reason": "empty repository",
       "at": "2026-11-08"
+    },
+    {
+      "id": 723933053,
+      "full_name": "xianshang33/llm-paper-daily",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 1284680513,
