@@ -458,3 +458,9 @@
 {"at":"2026-12-17T05:57:19Z","action":"exclude","repo":"nin0080/uaehk","id":1500174451,"reason":"empty","actor":"automation"}
 {"at":"2026-12-17T05:57:19Z","action":"exclude","repo":"ukhidoo/zoyue","id":1500174453,"reason":"empty","actor":"automation"}
 {"at":"2026-12-17T05:57:20Z","action":"radar-scan","scanned":7,"queued":0,"excluded":2,"skipped":5,"watermark":"2026-12-17"}
+{"at":"2026-12-17T06:38:33Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid","id":1499973160,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:38:34Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid-general","id":1500254941,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T06:38:36Z","action":"exclude","repo":"wangjiezhe/awesome-stars","id":64724851,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:38:41Z","action":"exclude","repo":"dick318/awesome-stars","id":489605306,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T06:38:44Z","action":"exclude","repo":"Sunday005/dreamy-christmas-tree","id":1500239446,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T06:38:44Z","action":"catalog-scan","scanned":204,"queued":0,"excluded":5,"updated":0,"water":"2026-12-17"}

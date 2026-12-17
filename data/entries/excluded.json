@@ -68,6 +68,18 @@
       "at": "2026-12-13"
     },
     {
+      "id": 1499973160,
+      "full_name": "cvocaloid-community/awesome-cvocaloid",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1500254941,
+      "full_name": "cvocaloid-community/awesome-cvocaloid-general",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1450150436,
       "full_name": "cvocaloid-community/awesome-luotianyi",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -78,6 +90,12 @@
       "full_name": "daviesleslie4290/dav",
       "reason": "empty",
       "at": "2026-11-09"
+    },
+    {
+      "id": 489605306,
+      "full_name": "dick318/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 1333391018,
@@ -452,6 +470,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 1500239446,
+      "full_name": "Sunday005/dreamy-christmas-tree",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
       "id": 587697268,
       "full_name": "SunsetMkt/Bilibili-Video-Reply-Crawler-Production",
       "reason": "archived",
@@ -510,6 +534,12 @@
       "full_name": "Vsinger-yi/securing-your-code",
       "reason": "name-collision",
       "at": "2026-11-08"
+    },
+    {
+      "id": 64724851,
+      "full_name": "wangjiezhe/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 1472765511,
