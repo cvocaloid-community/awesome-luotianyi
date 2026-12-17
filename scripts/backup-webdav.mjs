@@ -15,16 +15,26 @@ function davAuth(user, pass) {
   return 'Basic ' + Buffer.from(user + ':' + pass).toString('base64');
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 async function dav(url, method, auth, body, headers) {
-  const res = await fetch(url, {
-    method,
-    headers: { Authorization: auth, ...(headers || {}) },
-    body
-  });
-  if (!res.ok && res.status !== 405 && res.status !== 409 && res.status !== 201 && res.status !== 204) {
-    throw new Error(method + ' ' + url + ' -> ' + res.status);
+  for (let attempt = 0; attempt < 4; attempt += 1) {
+    const res = await fetch(url, {
+      method,
+      headers: { Authorization: auth, ...(headers || {}) },
+      body
+    });
+    // 429 is throttling, not a permanent refusal: back off and retry.
+    if (res.status === 429 && attempt < 3) {
+      await sleep(5000 * (attempt + 1));
+      continue;
+    }
+    if (!res.ok && res.status !== 405 && res.status !== 409) {
+      throw new Error(method + ' ' + url + ' -> ' + res.status);
+    }
+    return res;
   }
-  return res;
+  throw new Error(method + ' ' + url + ' -> 429 after retries');
 }
 
 async function ensureDir(base, rel, auth) {
@@ -32,9 +42,8 @@ async function ensureDir(base, rel, auth) {
   let cur = base;
   for (const p of parts) {
     cur = cur.replace(/\/$/, '') + '/' + encodeURIComponent(p);
-    const res = await fetch(cur, { method: 'MKCOL', headers: { Authorization: auth } });
-    // 405 means it already exists, which is fine.
-    if (!res.ok && res.status !== 405) throw new Error('MKCOL ' + cur + ' -> ' + res.status);
+    await dav(cur, 'MKCOL', auth);
+    await sleep(400);
   }
   return cur;
 }

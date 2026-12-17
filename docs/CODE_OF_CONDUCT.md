@@ -1,5 +1,7 @@
 # 行为准则（CODE_OF_CONDUCT）
 
+**中文** | [English](CODE_OF_CONDUCT.en.md)
+
 本文件改编自 [Contributor Covenant v2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)，并按本项目（洛天依开源生态索引）的实际情况做了删改与补充。我们不修改其精神：把参与门槛降到最低，把骚扰成本提到最高。
 
 ## 目录

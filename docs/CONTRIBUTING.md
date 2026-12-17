@@ -1,5 +1,7 @@
 # 贡献指南（CONTRIBUTING）
 
+**中文** | [English](CONTRIBUTING.en.md)
+
 本仓库是洛天依（Luo Tianyi）开源生态的**非官方社区索引**。我们只做三件事：发现相关仓库、判定是否收录、把收录结果生成可读清单。所有贡献都围绕这三件事发生。
 
 README.md / README_EN.md 由脚本从 `data/` 下的数据文件生成，**不承载规则**。规则以本目录文档为准。
