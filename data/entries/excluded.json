@@ -170,6 +170,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1500114207,
+      "full_name": "ldlin07-creator/TrendRadar-deploy",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
       "id": 357777833,
       "full_name": "LeeKyungwook/get-arxiv-noti",
       "reason": "empty",
@@ -210,6 +216,12 @@
       "full_name": "lty-vsinger/Famg_Zi_Lang_Deom",
       "reason": "name-collision",
       "at": "2026-11-08"
+    },
+    {
+      "id": 210922476,
+      "full_name": "luismanfroni/awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 1010159696,
@@ -600,6 +612,12 @@
       "full_name": "zhengxiaoyao0716/TianYi-YanHe---ShiLiHongZhuang",
       "reason": "archived",
       "at": "2026-11-08"
+    },
+    {
+      "id": 917416797,
+      "full_name": "zhuozhiyongde/Stargazer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
     },
     {
       "id": 342762605,
