@@ -483,3 +483,5 @@
 {"at":"2026-12-18T11:43:22Z","action":"exclude","repo":"lengyuesky/music-rust","id":1501897785,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-18T11:43:22Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T16:17:18Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":17,"watermark":"2026-12-18"}
+{"at":"2026-12-18T17:00:52Z","action":"exclude","repo":"ShuGuangP/Project-LuoTianyi","id":1502220968,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T17:00:52Z","action":"catalog-scan","scanned":212,"queued":1,"excluded":1,"updated":0,"water":"2026-12-18"}
