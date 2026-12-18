@@ -479,3 +479,6 @@
 {"at":"2026-12-18T02:24:01Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":39,"watermark":"2026-12-18"}
 {"at":"2026-12-18T02:59:10Z","action":"catalog-scan","scanned":211,"queued":0,"excluded":0,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T09:41:48Z","action":"radar-scan","scanned":16,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-18"}
+{"at":"2026-12-18T11:43:22Z","action":"exclude","repo":"1594ifojaoi/financial-report","id":1501835166,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T11:43:22Z","action":"exclude","repo":"lengyuesky/music-rust","id":1501897785,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T11:43:22Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
