@@ -37,6 +37,62 @@
       }
     },
     {
+      "id": 1502896889,
+      "full_name": "YINGBH/ying-usb-design",
+      "desc": "U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-19T07:52:01Z",
+      "archived": false,
+      "fork": false,
+      "score": 56,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "issue": null
+    },
+    {
+      "id": 1502883796,
+      "full_name": "lcxstudiotool/tianyi-tts",
+      "desc": "天依语音 - 洛天依语音生成，Windows / Android 双端，本地离线运行",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-19T05:27:24Z",
+      "archived": false,
+      "fork": false,
+      "score": 55,
+      "signals": [
+        "core",
+        "description:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "tts-ai",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "issue": null
+    },
+    {
       "id": 1063719001,
       "full_name": "Hisou-Tenshi/Hisou-Tenshi",
       "desc": "GitHub Profile",
@@ -60,6 +116,33 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "issue": null
+    },
+    {
+      "id": 1502809317,
+      "full_name": "mzhzyx/VoxLoomStudio",
+      "desc": "VoxLoom Studio is an open-source singing voice synthesis workstation. It provides a multi-track editor, a piano roll with pitch curves, a mixer, MIDI and audio import/export, and the .vlp project format. Voicebanks use the open .vlsound container, which can be built from audio you are licensed to use.",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2026-12-19T07:34:14Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "issue": null
     },
