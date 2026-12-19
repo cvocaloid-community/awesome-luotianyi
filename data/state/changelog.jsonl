@@ -508,3 +508,7 @@
 {"at":"2026-12-19T13:16:10Z","action":"radar-scan","scanned":32,"queued":0,"excluded":1,"skipped":31,"watermark":"2026-12-19"}
 {"at":"2026-12-19T13:16:11Z","action":"issue-open","repo":"YINGBH/ying-usb-design","number":49}
 {"at":"2026-12-19T13:16:12Z","action":"issue-open","repo":"lcxstudiotool/tianyi-tts","number":50}
+{"at":"2026-12-19T16:11:30Z","action":"exclude","repo":"SkylarHan/lx-fusion-mega","id":1503385996,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T16:11:30Z","action":"exclude","repo":"Xbaiyz12/TodayWaifu","id":1503407203,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T16:11:30Z","action":"exclude","repo":"xinxiangshiicheng/ts6-musicbot-win","id":1503416894,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T16:11:30Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":3,"updated":0,"water":"2026-12-19"}
