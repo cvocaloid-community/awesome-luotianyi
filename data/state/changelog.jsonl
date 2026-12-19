@@ -512,3 +512,4 @@
 {"at":"2026-12-19T16:11:30Z","action":"exclude","repo":"Xbaiyz12/TodayWaifu","id":1503407203,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-19T16:11:30Z","action":"exclude","repo":"xinxiangshiicheng/ts6-musicbot-win","id":1503416894,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-19T16:11:30Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":3,"updated":0,"water":"2026-12-19"}
+{"at":"2026-12-19T17:42:03Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":39,"watermark":"2026-12-19"}
