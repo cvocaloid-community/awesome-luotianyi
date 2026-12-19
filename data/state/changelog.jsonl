@@ -504,3 +504,7 @@
 {"at":"2026-12-19T06:17:31Z","action":"exclude","repo":"eager-zephyr33/jnta","id":1502913363,"reason":"empty","actor":"automation"}
 {"at":"2026-12-19T06:17:31Z","action":"radar-scan","scanned":21,"queued":0,"excluded":12,"skipped":9,"watermark":"2026-12-19"}
 {"at":"2026-12-19T11:11:06Z","action":"catalog-scan","scanned":207,"queued":3,"excluded":0,"updated":0,"water":"2026-12-19"}
+{"at":"2026-12-19T13:16:10Z","action":"exclude","repo":"huanglulu1108/alterlife","id":1502946163,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T13:16:10Z","action":"radar-scan","scanned":32,"queued":0,"excluded":1,"skipped":31,"watermark":"2026-12-19"}
+{"at":"2026-12-19T13:16:11Z","action":"issue-open","repo":"YINGBH/ying-usb-design","number":49}
+{"at":"2026-12-19T13:16:12Z","action":"issue-open","repo":"lcxstudiotool/tianyi-tts","number":50}
