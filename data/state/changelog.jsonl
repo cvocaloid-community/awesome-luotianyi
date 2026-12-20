@@ -516,3 +516,6 @@
 {"at":"2026-12-19T20:40:17Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":0,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T21:23:53Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":41,"watermark":"2026-12-19"}
 {"at":"2026-12-20T01:02:08Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":41,"watermark":"2026-12-20"}
+{"at":"2026-12-20T02:40:39Z","action":"exclude","repo":"sxxm5175/bytevirt-coupon-tiers","id":1503890677,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T02:40:39Z","action":"exclude","repo":"qzs9731/bytevirt-review","id":1503886063,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T02:40:39Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}
