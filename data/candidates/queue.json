@@ -37,6 +37,35 @@
       }
     },
     {
+      "id": 1504067848,
+      "full_name": "jinyiwei2012/Agent-LuoTianyi-Lite",
+      "desc": "独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-20T11:10:54Z",
+      "archived": false,
+      "fork": false,
+      "score": 105,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong"
+      ],
+      "category_suggestion": "tts-ai",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong"
+      ],
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "issue": null
+    },
+    {
       "id": 1502896889,
       "full_name": "YINGBH/ying-usb-design",
       "desc": "U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0",

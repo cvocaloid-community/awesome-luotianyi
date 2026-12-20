@@ -240,6 +240,31 @@
       ]
     },
     {
+      "id": 1350635162,
+      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
+      "stars": 12,
+      "language": null,
+      "pushed_at": "2026-12-20T09:15:18Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:131"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "game-mod",
+        "theme-skin",
+        "countdown",
+        "hardware"
+      ]
+    },
+    {
       "id": 1447110730,
       "full_name": "lty-hongsejinwei/dsh-luotianyi-skin",
       "aliases": [],
@@ -260,31 +285,6 @@
       "tags": [
         "theme-skin",
         "mcp"
-      ]
-    },
-    {
-      "id": 1350635162,
-      "full_name": "alsunmengy/LuoTianyi-PCB-Art",
-      "aliases": [],
-      "category": "game-mod",
-      "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
-      "stars": 11,
-      "language": null,
-      "pushed_at": "2026-12-19T09:04:33Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:131"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "game-mod",
-        "theme-skin",
-        "countdown",
-        "hardware"
       ]
     },
     {
@@ -847,7 +847,7 @@
       "desc": "鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/",
       "stars": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T01:07:23Z",
+      "pushed_at": "2026-12-20T04:00:04Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-12",
