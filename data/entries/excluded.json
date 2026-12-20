@@ -740,6 +740,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1504574674,
+      "full_name": "ybnybny/denpa-studyroom",
+      "reason": "empty repository",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1486540300,
       "full_name": "yg-ren/AgentLuo",
       "reason": "empty repository",
@@ -750,6 +756,12 @@
       "full_name": "Yoshk4e/sonetto-rs",
       "reason": "archived",
       "at": "2026-11-08"
+    },
+    {
+      "id": 818654669,
+      "full_name": "yuchenoc/awesome-java-list",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
     },
     {
       "id": 77112591,
