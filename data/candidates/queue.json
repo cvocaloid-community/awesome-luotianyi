@@ -134,6 +134,35 @@
       }
     },
     {
+      "id": 1489911504,
+      "full_name": "114514gph/class-score-master",
+      "desc": "班级积分大师 · 课堂积分管理 / Electron + MIT 开源。1.2.0：洛天依、重音テト、初音未来、罗小黑在线音色，管理员感知安装器。",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-12-21T12:29:31Z",
+      "archived": false,
+      "fork": false,
+      "score": 35,
+      "signals": [
+        "core",
+        "description:strong",
+        "topics:weak"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "topics:weak"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "issue": null
+    },
+    {
       "id": 1063719001,
       "full_name": "Hisou-Tenshi/Hisou-Tenshi",
       "desc": "GitHub Profile",

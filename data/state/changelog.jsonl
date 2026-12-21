@@ -535,3 +535,6 @@
 {"at":"2026-12-21T04:21:36Z","action":"exclude","repo":"xingxingRealzyx/pcbcraft-public","id":1505126419,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T04:21:36Z","action":"catalog-scan","scanned":203,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
 {"at":"2026-12-21T08:59:29Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
+{"at":"2026-12-21T13:42:56Z","action":"exclude","repo":"mliu98/awesome-human-distillation","id":1199916658,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T13:43:14Z","action":"exclude","repo":"dingxiaopi/vps-catch","id":1505685865,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T13:43:14Z","action":"catalog-scan","scanned":207,"queued":1,"excluded":2,"updated":0,"water":"2026-12-21"}

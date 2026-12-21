@@ -134,6 +134,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1505685865,
+      "full_name": "dingxiaopi/vps-catch",
+      "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1333391018,
       "full_name": "dshworks/awesome-dsh-themes",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -450,6 +456,12 @@
       "full_name": "Ming3o3/Pinky-Swear-MV-2",
       "reason": "empty repository",
       "at": "2026-12-14"
+    },
+    {
+      "id": 1199916658,
+      "full_name": "mliu98/awesome-human-distillation",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
     },
     {
       "id": 1405690235,
