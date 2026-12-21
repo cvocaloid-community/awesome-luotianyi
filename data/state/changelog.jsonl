@@ -534,3 +534,4 @@
 {"at":"2026-12-21T04:21:36Z","action":"exclude","repo":"Xin-Zho/amiss-pet","id":1505114675,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T04:21:36Z","action":"exclude","repo":"xingxingRealzyx/pcbcraft-public","id":1505126419,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T04:21:36Z","action":"catalog-scan","scanned":203,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
+{"at":"2026-12-21T08:59:29Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
