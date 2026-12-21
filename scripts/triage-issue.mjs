@@ -64,7 +64,7 @@ async function main() {
   // top of the new origin/main must not repeat those side effects.
   const replay = !!args.replay || process.env.TRIAGE_REPLAY === '1';
   const announce = !dryRun && !replay;
-  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || 'luotianyi-community/awesome-luotianyi';
+  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi';
   const token = args.token || process.env.GITHUB_TOKEN;
   if (!token) throw new Error('GITHUB_TOKEN required');
   const client = createClient({ token, repo: repoPath });

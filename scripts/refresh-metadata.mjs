@@ -69,7 +69,7 @@ async function main() {
   const opts = { all: !!args.all };
   const token = args.token || process.env.GITHUB_TOKEN;
   if (!token && !dryRun) throw new Error('GITHUB_TOKEN required');
-  const client = token ? createClient({ token, repo: args.repo || 'luotianyi-community/awesome-luotianyi' }) : null;
+  const client = token ? createClient({ token, repo: args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi' }) : null;
 
   let touched = 0;
   let read = 0;

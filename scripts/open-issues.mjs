@@ -93,7 +93,7 @@ async function main() {
   const registry = loadRegistry(root);
   const rules = loadRules(registry.paths.rules);
   const dryRun = !!args['dry-run'];
-  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || 'luotianyi-community/awesome-luotianyi';
+  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi';
   const limit = Number(args.limit || rules.caps.issues_per_run);
   const perOwner = Number(args.perOwner || rules.caps.issues_per_owner);
 

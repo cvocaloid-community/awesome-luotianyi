@@ -94,7 +94,7 @@ Note that two different “repositories” are easy to confuse here:
 | Repository | Permission required | Description |
 | --- | --- | --- |
 | `owner/repo` (the nominated third-party repository) | **No** | The nominator does not need to be its author or maintainer |
-| `luotianyi-community/awesome-luotianyi` (this index repository) | **Yes** | The commenter must have write/admin on this repository |
+| `cvocaloid-community/awesome-luotianyi` (this index repository) | **Yes** | The commenter must have write/admin on this repository |
 
 So: an entry's author may supply evidence and correct misunderstandings in the issue, but **cannot** `/approve` their own repository. This is deliberate — it prevents self-inclusion.
 

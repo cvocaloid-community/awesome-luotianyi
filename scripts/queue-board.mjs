@@ -53,7 +53,7 @@ export function boardBody(registry) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const root = path.resolve(args.root || process.cwd());
-  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || 'luotianyi-community/awesome-luotianyi';
+  const repoPath = args.repo || process.env.GITHUB_REPOSITORY || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi';
   const dryRun = !!args['dry-run'];
   const token = args.token || process.env.GITHUB_TOKEN;
   if (!token && !dryRun) throw new Error('GITHUB_TOKEN required');

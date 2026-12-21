@@ -68,7 +68,7 @@ async function main() {
   const verbose = !!args.verbose;
   const client = createClient({
     token: args.token || process.env.GITHUB_TOKEN,
-    repo: args.repo || 'luotianyi-community/awesome-luotianyi',
+    repo: args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi',
     verbose
   });
 
@@ -82,7 +82,7 @@ async function main() {
   for (const item of signals.values()) {
     scanned += 1;
     // never propose the index itself
-    if (item.repo.toLowerCase() === String(args.repo || 'luotianyi-community/awesome-luotianyi').toLowerCase()) continue;
+    if (item.repo.toLowerCase() === String(args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').toLowerCase()) continue;
     const known = lookup(registry, { full_name: item.repo });
     if (known) {
       skipped += 1;

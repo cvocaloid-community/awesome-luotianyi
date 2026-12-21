@@ -31,7 +31,7 @@ async function main() {
   const limit = Number(args.limit || 40);
   const token = args.token || process.env.GITHUB_TOKEN;
   if (!token && !dryRun) throw new Error('GITHUB_TOKEN required');
-  const client = token ? createClient({ token, repo: args.repo || 'luotianyi-community/awesome-luotianyi' }) : null;
+  const client = token ? createClient({ token, repo: args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi' }) : null;
 
   const names = registry.listed.entries.map((e) => e.full_name);
   const added = diffAdded(root, names);

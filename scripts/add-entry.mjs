@@ -36,7 +36,7 @@ async function main() {
   const command = args._[0];
   const target = args._[1];
   const token = args.token || process.env.GITHUB_TOKEN;
-  const client = token ? createClient({ token, repo: args.repo || 'luotianyi-community/awesome-luotianyi' }) : null;
+  const client = token ? createClient({ token, repo: args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi' }) : null;
 
   if (!command || ['help', '-h'].includes(command)) {
     console.log(usage());

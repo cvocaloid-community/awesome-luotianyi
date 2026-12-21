@@ -94,7 +94,7 @@ stateDiagram-v2
 | 仓库 | 是否需要权限 | 说明 |
 | --- | --- | --- |
 | `owner/repo`（被提名的第三方仓库） | **否** | 提名者不需要是它的作者或维护者 |
-| `luotianyi-community/awesome-luotianyi`（本索引仓库） | **是** | 评论者必须是本仓库的 write/admin |
+| `cvocaloid-community/awesome-luotianyi`（本索引仓库） | **是** | 评论者必须是本仓库的 write/admin |
 
 因此：条目作者可以在 Issue 里提供证据、纠正误解，但**不能自己** `/approve` 自己的仓库。这是刻意的，防止自我收录。
 
