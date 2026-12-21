@@ -500,6 +500,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 597955944,
+      "full_name": "nixgnot/WOTR-CONTENTS-MODS-CN",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
+    },
+    {
       "id": 165367391,
       "full_name": "NotoOotori/chinese_chess_online",
       "reason": "archived",
