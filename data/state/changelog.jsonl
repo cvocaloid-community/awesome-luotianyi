@@ -531,3 +531,6 @@
 {"at":"2026-12-20T22:27:42Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":17,"watermark":"2026-12-20"}
 {"at":"2026-12-21T02:12:17Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":17,"watermark":"2026-12-21"}
 {"at":"2026-12-21T02:56:34Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":0,"updated":0,"water":"2026-12-21"}
+{"at":"2026-12-21T04:21:36Z","action":"exclude","repo":"Xin-Zho/amiss-pet","id":1505114675,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T04:21:36Z","action":"exclude","repo":"xingxingRealzyx/pcbcraft-public","id":1505126419,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T04:21:36Z","action":"catalog-scan","scanned":203,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
