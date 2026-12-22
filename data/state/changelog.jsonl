@@ -553,3 +553,4 @@
 {"at":"2026-12-22T10:34:07Z","action":"catalog-scan","scanned":210,"queued":0,"excluded":4,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-22T10:34:45Z","action":"approve","repo":"YINGBH/ying-usb-design","category":"game-mod","issue":49,"actor":"IPF-Sinon"}
 {"at":"2026-12-22T10:35:36Z","action":"approve","repo":"jinyiwei2012/Agent-LuoTianyi-Lite","category":"tts-ai","issue":51,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:36:42Z","action":"exclude","repo":"lcxstudiotool/tianyi-tts","reason":"empty repository","issue":50,"actor":"IPF-Sinon"}
