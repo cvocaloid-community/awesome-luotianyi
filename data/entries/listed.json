@@ -1450,6 +1450,23 @@
       ]
     },
     {
+      "id": 1502195092,
+      "full_name": "Damon666666/luotianyi-recycle-bin-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-18T15:36:22Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:48",
+      "evidence": [
+        "issue:48 approved by IPF-Sinon"
+      ]
+    },
+    {
       "id": 1379840955,
       "full_name": "Dragonzhi/luotianyi-song-list",
       "aliases": [],

@@ -2,41 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "id": 1502195092,
-      "full_name": "Damon666666/luotianyi-recycle-bin-pet",
-      "desc": "由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-18T15:36:22Z",
-      "archived": false,
-      "fork": false,
-      "score": 125,
-      "signals": [
-        "core",
-        "description:strong",
-        "name:strong",
-        "readme:strong"
-      ],
-      "category_suggestion": "desktop-pet",
-      "sources": [
-        "catalog"
-      ],
-      "evidence": [
-        "github-search",
-        "core",
-        "description:strong",
-        "name:strong",
-        "readme:strong"
-      ],
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "issue": {
-        "number": 48,
-        "url": "https://github.com/cvocaloid-community/awesome-luotianyi/issues/48",
-        "created_at": "2026-12-18"
-      }
-    },
-    {
       "id": 1504067848,
       "full_name": "jinyiwei2012/Agent-LuoTianyi-Lite",
       "desc": "独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。",
