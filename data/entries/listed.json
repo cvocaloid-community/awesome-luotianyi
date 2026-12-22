@@ -2072,6 +2072,23 @@
       ]
     },
     {
+      "id": 1502896889,
+      "full_name": "YINGBH/ying-usb-design",
+      "aliases": [],
+      "category": "game-mod",
+      "desc": "U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-19T12:50:59Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:49",
+      "evidence": [
+        "issue:49 approved by IPF-Sinon"
+      ]
+    },
+    {
       "id": 1420279806,
       "full_name": "Yiying-P/VOCAL-Browser",
       "aliases": [],

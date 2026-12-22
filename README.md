@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**93 个仓库 · 9 个分类 · 构建于 2026-12-22 · 最新仓库活动 2026-12-22**
+**94 个仓库 · 9 个分类 · 构建于 2026-12-22 · 最新仓库活动 2026-12-22**
 
 | 分类 | 仓库数 |
 | --- | --- |
@@ -29,7 +29,7 @@
 | 社区站点与服务 | 25 |
 | 教程与文档 | 2 |
 
-**主要语言**：other (25) · Python (20) · JavaScript (19) · HTML (10) · Java (5) · TypeScript (4)
+**主要语言**：other (26) · Python (20) · JavaScript (19) · HTML (10) · Java (5) · TypeScript (4)
 <!-- END:STATS -->
 
 ## 关于洛天依
@@ -150,11 +150,12 @@ _程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_
 86. [xiaoluo-712/luotianyi-chat](https://github.com/xiaoluo-712/luotianyi-chat) `HTML · 标签: 语音合成与对话 AI, 音频·乐谱·素材, Web 前端` — 洛天依虚拟歌手聊天室（HTML 前端）
 87. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `标签: 数据·知识库·工具链, 图像素材` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
 88. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · 标签: 游戏·模组·硬件, 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品, 游戏` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-89. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · 标签: 主题·美化·壁纸, 壁纸与主题` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
-90. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
-91. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `标签: 主题·美化·壁纸, 壁纸与主题, 纪念与倒计时` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
-92. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `标签: 数据·知识库·工具链, 音频·乐谱·素材, 声库与调教` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
-93. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · 标签: 社区站点与服务, 主题·美化·壁纸, Web 前端` — 洛天依主题前端练习页
+89. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+90. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · 标签: 主题·美化·壁纸, 壁纸与主题` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
+91. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
+92. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `标签: 主题·美化·壁纸, 壁纸与主题, 纪念与倒计时` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
+93. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `标签: 数据·知识库·工具链, 音频·乐谱·素材, 声库与调教` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
+94. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · 标签: 社区站点与服务, 主题·美化·壁纸, Web 前端` — 洛天依主题前端练习页
 
 ## 相关性较低列表
 
