@@ -5,6 +5,12 @@ import { loadRegistry, lookup, saveRegistry, saveState, logChange, statusOf } fr
 import { parseArgs, nowIso, rewindDay } from './lib/util.mjs';
 import { enqueue, mergeEvidence, autoExclude, repoRecord } from './lib/pipeline.mjs';
 
+function isSiblingIndex(fullName) {
+  const org = String(process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').split('/')[0].toLowerCase();
+  const name = String(fullName || '').toLowerCase();
+  return name.startsWith(org + '/awesome-');
+}
+
 async function collectSignals(client, registry, rules, args, verbose) {
   const found = new Map();
   const watermark = registry.state.watermark.radar || '1970-01-01';
@@ -81,8 +87,9 @@ async function main() {
 
   for (const item of signals.values()) {
     scanned += 1;
-    // never propose the index itself
+    // never propose the index itself, nor any sibling index repository (awesome-*)
     if (item.repo.toLowerCase() === String(args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').toLowerCase()) continue;
+    if (isSiblingIndex(item.repo)) continue;
     const known = lookup(registry, { full_name: item.repo });
     if (known) {
       skipped += 1;

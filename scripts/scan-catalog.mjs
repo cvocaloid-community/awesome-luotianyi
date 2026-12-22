@@ -5,6 +5,12 @@ import { parseArgs, nowIso, rewindDay } from './lib/util.mjs';
 import { enqueue, mergeEvidence, autoExclude } from './lib/pipeline.mjs';
 import path from 'node:path';
 
+function isSiblingIndex(fullName) {
+  const org = String(process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').split('/')[0].toLowerCase();
+  const name = String(fullName || '').toLowerCase();
+  return name.startsWith(org + '/awesome-');
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const root = path.resolve(args.root || process.cwd());
@@ -59,6 +65,9 @@ async function main() {
     processed += 1;
     // never propose the index itself, or a fork of it
     if (String(item.full_name).toLowerCase() === String(args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').toLowerCase()) continue;
+    // nor any sibling index repository of the same organisation (awesome-*): they are
+    // indexes of indexes, never entries of a character volume
+    if (isSiblingIndex(item.full_name)) continue;
     const known = lookup(registry, item);
     if (known) {
       if (known.status === 'listed') {
