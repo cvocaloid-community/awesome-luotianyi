@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-92 entries, ordered by stars.
+95 entries, ordered by stars.
 
 1. [SheepLiu712/Agent-LuoTianyi](https://github.com/SheepLiu712/Agent-LuoTianyi) `★106 · Python · tags: TTS & AI, Audio & Assets, MCP / Agent, AI Agent` — 虚拟歌手洛天依（Luo Tianyi）智能对话Agent。
 2. [cyjin-yl/tianyitap](https://github.com/cyjin-yl/tianyitap) `★32 · JavaScript · tags: Game & Mod, Audio & Assets` — TianyiTap：Mikutap 的多音源改版，支持多歌姬音源
@@ -16,8 +16,8 @@
 8. [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14 · tags: Game & Mod, Theme & Skin, Minecraft` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
 9. [1a57danc3/chrome-luotianyi-theme](https://github.com/1a57danc3/chrome-luotianyi-theme) `★13 · tags: Theme & Skin, Other` — Chrome 擴展商店的舊版本不再更新, 我也想上傳到官方平臺， 可惜註冊費用太貴算了。。。
 10. [w8888-hh/luotianyi-running-app](https://github.com/w8888-hh/luotianyi-running-app) `★13 · Java · tags: Community, TTS & AI, Audio & Assets, Web, Music` — 洛天依陪跑应用 - 节拍器 + 心率监测 + 音乐播放 + 语音引导的跑步健身 Web 应用
-11. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · tags: Theme & Skin, MCP / Agent` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
-12. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★11 · tags: Game & Mod, Theme & Skin, Countdown, Hardware` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+11. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★12 · tags: Game & Mod, Theme & Skin, Countdown, Hardware` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+12. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · tags: Theme & Skin, MCP / Agent` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
 13. [luotianyi-dev/luotianyi-random-lyric](https://github.com/luotianyi-dev/luotianyi-random-lyric) `★11 · Python · tags: Data & Tools, Audio & Assets, Music` — 此项目提供了一个 洛天依 的经典曲目歌词选段的数据库，并以此实现了一个获得随机歌词的程序。
 14. [luotianyi-dev/stickers-luotianyi-http-code](https://github.com/luotianyi-dev/stickers-luotianyi-http-code) `★8 · Python · tags: Data & Tools, Theme & Skin, Sticker` — 洛天依 HTTP 状态码表情包生成
 15. [qifanmaker/LuoTianyi-Agent](https://github.com/qifanmaker/LuoTianyi-Agent) `★8 · Python · tags: TTS & AI, Live2D, GPT-SoVITS, MCP / Agent, AI Agent` — LuoTianyi-Agent with LLM, GPT-SoVITS, Live2D
@@ -67,34 +67,37 @@
 59. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · tags: TTS & AI, Desktop Pet, Live2D, Data & Tools, MCP / Agent` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
 60. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · tags: Community, Theme & Skin, Data & Tools, Web` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
 61. [dajunHuang/Luotianyi_Firework_Fabric_Mod](https://github.com/dajunHuang/Luotianyi_Firework_Fabric_Mod) `Java · tags: Game & Mod, Minecraft, Countdown` — Add some fireworks for Luo's 11th birthday.
-62. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · tags: Data & Tools, Audio & Assets, Music` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
-63. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · tags: Community, Web` — 洛天依介绍页（HTML 静态站）
-64. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
-65. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
-66. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `tags: Desktop Pet, Game & Mod, Minecraft` — AstroBox 洛天依资源包
-67. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · tags: Live2D, TTS & AI, MCP / Agent` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
-68. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题
-69. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
-70. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
-71. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `tags: Theme & Skin, Hardware` — 洛天依概念表盘（Wear OS）
-72. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题（含效果预览图）
-73. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
-74. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
-75. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Community, Audio & Assets, Voicebank` — 洛天依百科：单页资料站
-76. [linhongyu3/Luo-Tianyi-cosplay-prompts](https://github.com/linhongyu3/Luo-Tianyi-cosplay-prompts) `tags: TTS & AI, Live2D, Audio & Assets, AI Agent` — 洛天依角色扮演模型提示词集：面向长上下文模型的人设与对话提示工程
-77. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
-78. [luo-tian-yi/lty](https://github.com/luo-tian-yi/lty) `tags: Live2D, TTS & AI` — 洛天依 Live2D 模型文件（洛天依殿下的包子铺）
-79. [luotianyi712-lab/luotianyi](https://github.com/luotianyi712-lab/luotianyi) `Python · tags: TTS & AI, AI Agent` — Flask + 通义千问构建的洛天依人格对话应用，内置分层人设提示词（语言风格／性格行为），带本地记忆存储
-80. [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python · tags: Audio & Assets, Voicebank, Music` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
-81. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `tags: TTS & AI, Live2D, Theme & Skin, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
-82. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
-83. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
-84. [Vctrkk/JingHuaShuiYue-ShuangSheng](https://github.com/Vctrkk/JingHuaShuiYue-ShuangSheng) `Python · tags: Audio & Assets, Other` — 《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序
-85. [xiaoluo-712/luotianyi-chat](https://github.com/xiaoluo-712/luotianyi-chat) `HTML · tags: TTS & AI, Audio & Assets, Web` — 洛天依虚拟歌手聊天室（HTML 前端）
-86. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `tags: Data & Tools, Images` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
-87. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-88. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · tags: Theme & Skin, Wallpaper` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
-89. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `tags: Game & Mod, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
-90. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `tags: Theme & Skin, Wallpaper, Countdown` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
-91. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
-92. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页
+62. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+63. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · tags: Data & Tools, Audio & Assets, Music` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
+64. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · tags: Community, Web` — 洛天依介绍页（HTML 静态站）
+65. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
+66. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
+67. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `tags: Desktop Pet, Game & Mod, Minecraft` — AstroBox 洛天依资源包
+68. [HuxiaoRoar/Poilive2dNLTY1lingshi](https://github.com/HuxiaoRoar/Poilive2dNLTY1lingshi) `JavaScript · tags: Live2D, TTS & AI, MCP / Agent` — 新·洛天依 Live2D：WordPress 插件，支持新旧模型自由切换与后台自定义样式
+69. [indoly/celestial-grub](https://github.com/indoly/celestial-grub) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题
+70. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
+71. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
+72. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `tags: Theme & Skin, Hardware` — 洛天依概念表盘（Wear OS）
+73. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
+74. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题（含效果预览图）
+75. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
+76. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
+77. [LIGHT-just/luotianyi.github.io](https://github.com/LIGHT-just/luotianyi.github.io) `HTML · tags: Community, Audio & Assets, Voicebank` — 洛天依百科：单页资料站
+78. [linhongyu3/Luo-Tianyi-cosplay-prompts](https://github.com/linhongyu3/Luo-Tianyi-cosplay-prompts) `tags: TTS & AI, Live2D, Audio & Assets, AI Agent` — 洛天依角色扮演模型提示词集：面向长上下文模型的人设与对话提示工程
+79. [lishu620/luotianyi-wiki](https://github.com/lishu620/luotianyi-wiki) `TypeScript · tags: Community, Data & Tools, Audio & Assets` — 虚拟歌手 洛天依 的资料站：介绍角色、管理她的歌，并把同好制作的页面整理成一套可以一键跳转的导航。
+80. [luo-tian-yi/lty](https://github.com/luo-tian-yi/lty) `tags: Live2D, TTS & AI` — 洛天依 Live2D 模型文件（洛天依殿下的包子铺）
+81. [luotianyi712-lab/luotianyi](https://github.com/luotianyi712-lab/luotianyi) `Python · tags: TTS & AI, AI Agent` — Flask + 通义千问构建的洛天依人格对话应用，内置分层人设提示词（语言风格／性格行为），带本地记忆存储
+82. [mistrain1128/rainlove-opensource](https://github.com/mistrain1128/rainlove-opensource) `Python · tags: Audio & Assets, Voicebank, Music` — 洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜
+83. [Nico-cop/luotianyi-qwen3-14b-beta](https://github.com/Nico-cop/luotianyi-qwen3-14b-beta) `tags: TTS & AI, Live2D, Theme & Skin, AI Agent` — 洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端
+84. [Not-the-same/luotianyi](https://github.com/Not-the-same/luotianyi) `HTML · tags: Community, Theme & Skin` — 洛天依 · 天依蓝档案：Next.js 搭建的天依主题站点
+85. [Oallay2/dsh-pet-luotianyi](https://github.com/Oallay2/dsh-pet-luotianyi) `tags: Desktop Pet, MCP / Agent` — 洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用
+86. [Vctrkk/JingHuaShuiYue-ShuangSheng](https://github.com/Vctrkk/JingHuaShuiYue-ShuangSheng) `Python · tags: Audio & Assets, Other` — 《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序
+87. [xiaoluo-712/luotianyi-chat](https://github.com/xiaoluo-712/luotianyi-chat) `HTML · tags: TTS & AI, Audio & Assets, Web` — 洛天依虚拟歌手聊天室（HTML 前端）
+88. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `tags: Data & Tools, Images` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
+89. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
+90. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+91. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · tags: Theme & Skin, Wallpaper` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
+92. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `tags: Game & Mod, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
+93. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `tags: Theme & Skin, Wallpaper, Countdown` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白
+94. [zxt4230980/LuoTianyiVOCALOID](https://github.com/zxt4230980/LuoTianyiVOCALOID) `tags: Data & Tools, Audio & Assets, Voicebank` — 洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等
+95. [ZYZXYYDS/LuoTianYi](https://github.com/ZYZXYYDS/LuoTianYi) `HTML · tags: Community, Theme & Skin, Web` — 洛天依主题前端练习页

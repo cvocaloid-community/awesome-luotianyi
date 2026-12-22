@@ -4,43 +4,62 @@
 
 ← [Back to index](../README_EN.md)
 
-111 technically excluded, 40 rejected. Once settled, automation never re-proposes them.
+151 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
+- 1594ifojaoi/financial-report — empty repository
+- 1606835963aa/SilverCityGambler — empty repository
 - 18734191804china-sys/- — empty
 - 641i130/ddb-extraction — archived
+- 8801chat/qnchu — empty
+- a42534425-stack/mireo-source-bridge — empty repository
 - adc1236/luotianyia.github.io — empty repository
 - AL549984/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- alchaincyf/huashu-skills — aggregator: README indexes many unrelated repositories
 - anbeime/skill — aggregator: README indexes many unrelated repositories
 - atompanze/pieft — empty
 - BalloonUpdate/Tool — archived
 - baobao1270/awsl.css — archived
+- brave-xenon79/wmvir — empty
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
+- ColdgroupFox/Moyu-Train-Tmp — empty repository
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
+- dabaizuihei/dabaizuihei — profile repository
+- darkmap4/nmco — empty
 - daviesleslie4290/dav — empty
 - dick318/awesome-stars — aggregator: README indexes many unrelated repositories
+- dingxiaopi/vps-catch — empty repository
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
+- eager-zephyr33/jnta — empty
+- EngineDev-CaiYuxuan/EngineDev-CaiYuxuan — empty repository
 - fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
 - fufutianyi/tianyiAIAR — empty repository
 - Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
 - hanshirong/vsinger1.0 — 仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符
+- healtright/wajtu — empty
 - himyjan/yt-vsinger-singer-disover-analytics — empty repository
+- Hisou-Tenshi/Hisou-Tenshi — profile repository
 - huangblue/xie — empty
+- huanglulu1108/alterlife — empty
+- hungsgthb/Yugoslavia-new — empty repository
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
 - Kxnrl/Store — archived
+- l12qq/cpp-algo-workbench — empty repository
 - laolaoshiren/claude-code-skills-zh — aggregator: README indexes many unrelated repositories
+- lcxstudiotool/tianyi-tts — empty repository
 - ldlin07-creator/TrendRadar-deploy — empty repository
 - LeeKyungwook/get-arxiv-noti — empty
+- lengyuesky/music-rust — empty repository
 - LIGHT-just/luotianyi — empty repository
 - losebird/dsh-plugin-market — 聚合型仓库：435KB README 里只在插件列表中提到一个洛天依皮肤，不是洛天依项目
 - loulin/favorites — empty
@@ -72,28 +91,41 @@
 - luotianyiprincess/luotianyiprincess — empty repository
 - LuoYumoOvO/luotianyi — empty repository
 - Ming3o3/Pinky-Swear-MV-2 — empty repository
+- mliu98/awesome-human-distillation — aggregator: README indexes many unrelated repositories
 - nanashi-unofficial/nanashi-fansite — explicitly unrelated (negative signal)
+- nebula9708/lstfn — empty
 - NeiKos49/Z80LtyFx — empty repository
+- Net-Lin/studyquest — empty repository
+- nicud99azct9/lhgep — empty
 - nin0080/uaehk — empty
+- nixgnot/WOTR-CONTENTS-MODS-CN — aggregator: README indexes many unrelated repositories
 - NotoOotori/chinese_chess_online — archived
+- orbit498/jkpdb — empty
 - pedroctp/qmhl — empty
 - Peno-zzp/MicroDuck-Dance-200 — empty repository
+- PushTracer/oopz-vox — empty repository
 - quantskills/quantskills — aggregator: README indexes many unrelated repositories
+- qzs9731/bytevirt-review — empty repository
+- rapid-echo55/qkgnz — empty
 - ryuuganime/very-old-and-random-anime-db — archived
 - SelinLee/ai-moe-atlas — aggregator: README indexes many unrelated repositories
 - seunghyunhan/daily-arxiv-noti — empty
+- ShuGuangP/Project-LuoTianyi — empty repository
+- SkylarHan/lx-fusion-mega — empty repository
 - Sleepwalking/Rocaloid-old — archived
 - soycodetrail/deepseek-harness-plugins — aggregator: README indexes many unrelated repositories
 - Sparkzure/PCL-Slash — empty repository
 - ssdomei232/v-alarm — archived
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- sxxm5175/bytevirt-coupon-tiers — empty repository
 - thuquant/awesome-quant — aggregator: README indexes many unrelated repositories
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository
 - u2017/pohai — empty
 - u2017/zx — empty
 - Ukenn2112/BTPanel — archived
 - ukhidoo/zoyue — empty
+- vectorcrisp9/llmi — empty
 - villegasmary57/medjbw — empty
 - Vincy1230/BTPanel-beautification — archived
 - Vsinger-yi/securing-your-code — name-collision
@@ -101,13 +133,21 @@
 - wangjirong670/ortho-rehab-harness — archived
 - warmecho/ci — empty
 - Wenston-dev/awesome-dsh-plugin — aggregator: README indexes many unrelated repositories
+- willow5248/eblim — empty
 - wilsoncheryl06/wil — empty
 - WingLim/Write — archived
 - wo-jio/- — empty repository
+- Xbaiyz12/TodayWaifu — empty repository
 - xianshang33/llm-paper-daily — aggregator: README indexes many unrelated repositories
+- Xin-Zho/amiss-pet — empty repository
+- xingxingRealzyx/pcbcraft-public — empty repository
 - xingyiling/luotianyi — empty repository
+- xinxiangshiicheng/ts6-musicbot-win — empty repository
+- xzhangm/qvlm — empty
+- ybnybny/denpa-studyroom — empty repository
 - yg-ren/AgentLuo — empty repository
 - Yoshk4e/sonetto-rs — archived
+- yuchenoc/awesome-java-list — aggregator: README indexes many unrelated repositories
 - YUE-Inc/StrengthsFinder2.0 — empty
 - YuFengyinOvO/LuoTIanyi-wallpapperData — empty repository
 - Yukeaaa/arxiv-daily — empty
@@ -122,6 +162,7 @@
 
 ## Rejected
 
+- 114514gph/class-score-master — 通用课堂积分管理应用，洛天依仅为可选在线音色之一
 - 1437649480/miku-hermes-chat — 初音未来主题对话系统，洛天依未出现
 - 16Miku/chat2-spring-ai — 初音未来主题 AI 项目，与洛天依无关
 - 2513502304/bilibili-collection — 全站 B 站收藏集索引工具，洛天依只是自动生成表格里的一行，与项目主题无关
@@ -138,6 +179,7 @@
 - jinyiwei2012/VocaloidTTS — 通用 VOCALOID 调教工具，洛天依是测试用例
 - Jonah-Wu23/anima-companion — 通用二次元陪伴系统，洛天依不是项目主体
 - Keisuke-Hiraki/yuni-youtube-analytics — YuNi 是日本虚拟歌手，不是洛天依
+- kingOfSoySauce/dsh-skin-market — 通用 DSH 皮肤市场，仅收录了个别洛天依皮肤，项目主题与中V无关
 - KOKOWORK/VPulse — 音游，README 仅一句提及且已于 2026-12-10 宣布终止开发
 - Luotianyi-0712/cto — 通用 OpenAI 兼容代理服务，仅 owner 用户名命中洛天依
 - Luotianyi-0712/Luotianyi-0712.github.io — 名字指向天依，实际是 Fuwari 博客模板，README 无一处提及
@@ -149,9 +191,11 @@
 - luotianyimiku/luotianyimiku.github.io — 站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）
 - Miyuki1215/Miyuki1215.githhub.io — 台湾 VTuber 浠Mizuki 的个人主页，Vsinger 此处为虚拟歌手泛称（重发：上次并发推送冲突未落库）
 - Mustard-hub/Mustard-hub — GitHub 个人主页自动生成仓库，无洛天依相关内容
+- mzhzyx/VoxLoomStudio — 通用歌声合成工作站，洛天依仅作示例音色
 - PLFJY/PLFJY — GitHub 个人主页自动生成仓库，无任何项目内容
 - SoraKasvgano/YaheiPHP7ProbeByLuminous — 仅在描述中附带 luotianyi.vc 链接，项目本体无关
 - SummerTianYi/anime-agent-mvp — 通用 3D 桌宠 Agent 框架，洛天依仅是内置示例人格，非项目定位
+- uigleki/collection — 个人收藏清单，非中V项目
 - wangxinleo/practise-vue-shop-front — Vue 练习商店项目，已归档，与洛天依无关
 - wangxinleo/practise-vue-shop-server — Vue 练习商店后端，已归档，与洛天依无关
 - wwwsh111/dsh-music — 通用 DSH 音乐插件，洛天依是语调教流程示例

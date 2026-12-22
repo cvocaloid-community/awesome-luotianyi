@@ -5,8 +5,8 @@
 1. [LazyCreeper/LuoTianyi](https://github.com/LazyCreeper/LuoTianyi) `★32 · CSS · 标签: 主题·美化·壁纸, 其他` — 该主题基于宝塔Linux面板 8.0.4 制作。
 2. [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, Minecraft` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
 3. [1a57danc3/chrome-luotianyi-theme](https://github.com/1a57danc3/chrome-luotianyi-theme) `★13 · 标签: 主题·美化·壁纸, 其他` — Chrome 擴展商店的舊版本不再更新, 我也想上傳到官方平臺， 可惜註冊費用太貴算了。。。
-4. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
-5. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★11 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+4. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★12 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+5. [lty-hongsejinwei/dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) `★12 · JavaScript · 标签: 主题·美化·壁纸, MCP / Agent 插件` — 洛天依主题皮肤 for DeepSeek Harness (DSH) — /洛天依和雅音宫羽 #66CCFF
 6. [luotianyi-dev/stickers-luotianyi-http-code](https://github.com/luotianyi-dev/stickers-luotianyi-http-code) `★8 · Python · 标签: 数据·知识库·工具链, 主题·美化·壁纸, 表情包` — 洛天依 HTTP 状态码表情包生成
 7. [llly712/tianyi-desktop-pet](https://github.com/llly712/tianyi-desktop-pet) `★4 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 社区站点与服务` — 洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入
 8. [MUKEKANN/Luo-Agent](https://github.com/MUKEKANN/Luo-Agent) `★4 · TypeScript · 标签: 语音合成与对话 AI, 主题·美化·壁纸, MCP / Agent 插件, AI Agent` — 洛天依风格的本地桌面 AI Agent 实验项目

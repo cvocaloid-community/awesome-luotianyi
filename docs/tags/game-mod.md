@@ -5,7 +5,7 @@
 1. [cyjin-yl/tianyitap](https://github.com/cyjin-yl/tianyitap) `★32 · JavaScript · 标签: 游戏·模组·硬件, 音频·乐谱·素材` — TianyiTap：Mikutap 的多音源改版，支持多歌姬音源
 2. [include-xb/LuoPulse_Adornment](https://github.com/include-xb/LuoPulse_Adornment) `★14 · GDScript · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 音乐作品, 游戏` — 中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品
 3. [Pearl-Luo/Tianyicraft](https://github.com/Pearl-Luo/Tianyicraft) `★14 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, Minecraft` — Tianyicraft 是美化 Minecraft 的洛天依主题资源包，覆盖死亡提示到界面文案
-4. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★11 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
+4. [alsunmengy/LuoTianyi-PCB-Art](https://github.com/alsunmengy/LuoTianyi-PCB-Art) `★12 · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 纪念与倒计时, 硬件与实体` — 洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡
 5. [Cartethyia-0612/Tianyicraft-Soundpack](https://github.com/Cartethyia-0612/Tianyicraft-Soundpack) `★3 · 标签: 游戏·模组·硬件, 音频·乐谱·素材, 表情包, 音乐作品` — 存储Tianyicraft音乐附加包的仓库
 6. [llly712/pocket-tianyi](https://github.com/llly712/pocket-tianyi) `★3 · Python · 标签: 游戏·模组·硬件, 硬件与实体` — Pocket-sized Luo Tianyi vocal synthesizer based on ESP32-S3
 7. [2024080911015/luotianyi_model](https://github.com/2024080911015/luotianyi_model) `★1 · HTML · 标签: 桌面宠物, Live2D, 主题·美化·壁纸, 游戏·模组·硬件` — 一个可爱的洛天依桌面宠物应用，可以在Windows桌面上显示一个交互式的Q版洛天依。

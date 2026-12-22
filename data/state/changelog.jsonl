@@ -556,3 +556,7 @@
 {"at":"2026-12-22T10:36:42Z","action":"exclude","repo":"lcxstudiotool/tianyi-tts","reason":"empty repository","issue":50,"actor":"IPF-Sinon"}
 {"at":"2026-12-22T10:39:49Z","action":"reject","repo":"114514gph/class-score-master","reason":"通用课堂积分管理应用，洛天依仅为可选在线音色之一","issue":41,"actor":"IPF-Sinon"}
 {"at":"2026-12-22T10:41:30Z","action":"reject","repo":"kingOfSoySauce/dsh-skin-market","reason":"通用 DSH 皮肤市场，仅收录了个别洛天依皮肤，项目主题与中V无关","issue":42,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:42:43Z","action":"exclude","repo":"Hisou-Tenshi/Hisou-Tenshi","reason":"profile repository","issue":null,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:42:43Z","action":"exclude","repo":"dabaizuihei/dabaizuihei","reason":"profile repository","issue":null,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:42:43Z","action":"reject","repo":"mzhzyx/VoxLoomStudio","reason":"通用歌声合成工作站，洛天依仅作示例音色","issue":null,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:42:43Z","action":"reject","repo":"uigleki/collection","reason":"个人收藏清单，非中V项目","issue":null,"actor":"IPF-Sinon"}

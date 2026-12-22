@@ -222,6 +222,14 @@
       "issue": null
     },
     {
+      "id": 1502809317,
+      "full_name": "mzhzyx/VoxLoomStudio",
+      "reason": "通用歌声合成工作站，洛天依仅作示例音色",
+      "by": "IPF-Sinon",
+      "at": "2026-12-22",
+      "issue": null
+    },
+    {
       "id": 785703945,
       "full_name": "PLFJY/PLFJY",
       "reason": "GitHub 个人主页自动生成仓库，无任何项目内容",
@@ -243,6 +251,14 @@
       "reason": "通用 3D 桌宠 Agent 框架，洛天依仅是内置示例人格，非项目定位",
       "by": "IPF-Sinon",
       "at": "2026-11-12",
+      "issue": null
+    },
+    {
+      "id": 1116581544,
+      "full_name": "uigleki/collection",
+      "reason": "个人收藏清单，非中V项目",
+      "by": "IPF-Sinon",
+      "at": "2026-12-22",
       "issue": null
     },
     {
