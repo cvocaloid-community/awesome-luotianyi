@@ -1703,6 +1703,23 @@
       ]
     },
     {
+      "id": 1504067848,
+      "full_name": "jinyiwei2012/Agent-LuoTianyi-Lite",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-20T11:10:54Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:51",
+      "evidence": [
+        "issue:51 approved by IPF-Sinon"
+      ]
+    },
+    {
       "id": 1136747471,
       "full_name": "Karunari-luoling/LuoTianYi_GrubTheme",
       "aliases": [],
