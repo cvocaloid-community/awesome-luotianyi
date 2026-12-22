@@ -546,3 +546,8 @@
 {"at":"2026-12-22T04:41:22Z","action":"catalog-scan","scanned":211,"queued":0,"excluded":1,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-22T08:59:21Z","action":"radar-scan","scanned":5,"queued":0,"excluded":0,"skipped":5,"watermark":"2026-12-22"}
 {"at":"2026-12-22T10:29:15Z","action":"approve","repo":"Damon666666/luotianyi-recycle-bin-pet","category":"desktop-pet","issue":48,"actor":"IPF-Sinon"}
+{"at":"2026-12-22T10:33:51Z","action":"exclude","repo":"alchaincyf/huashu-skills","id":1140946310,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-22T10:34:07Z","action":"exclude","repo":"EngineDev-CaiYuxuan/EngineDev-CaiYuxuan","id":1506958149,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-22T10:34:07Z","action":"exclude","repo":"ColdgroupFox/Moyu-Train-Tmp","id":1506920601,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-22T10:34:07Z","action":"exclude","repo":"PushTracer/oopz-vox","id":1506910585,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-22T10:34:07Z","action":"catalog-scan","scanned":210,"queued":0,"excluded":4,"updated":0,"water":"2026-12-22"}
