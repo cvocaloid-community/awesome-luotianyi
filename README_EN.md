@@ -207,7 +207,7 @@ _Automatically the top 5 by stars, excluding featured entries and those with 0 s
 
 ## Excluded
 
-→ 189 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 190 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## By tag
 
