@@ -248,6 +248,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 1506549725,
+      "full_name": "l12qq/cpp-algo-workbench",
+      "reason": "empty repository",
+      "at": "2026-12-22"
+    },
+    {
       "id": 1210288370,
       "full_name": "laolaoshiren/claude-code-skills-zh",
       "reason": "aggregator: README indexes many unrelated repositories",
