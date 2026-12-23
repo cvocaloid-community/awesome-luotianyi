@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 158 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 160 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -111,6 +111,7 @@
 - quantskills/quantskills — aggregator: README indexes many unrelated repositories
 - qzs9731/bytevirt-review — empty repository
 - rapid-echo55/qkgnz — empty
+- rhysdawn/lit-koi-flutter — archived
 - ryuuganime/very-old-and-random-anime-db — archived
 - SelinLee/ai-moe-atlas — aggregator: README indexes many unrelated repositories
 - seunghyunhan/daily-arxiv-noti — empty
@@ -138,6 +139,7 @@
 - wangjiezhe/awesome-stars — aggregator: README indexes many unrelated repositories
 - wangjirong670/ortho-rehab-harness — archived
 - warmecho/ci — empty
+- wcnmmdb10/dsh-tanjiu — empty repository
 - Wenston-dev/awesome-dsh-plugin — aggregator: README indexes many unrelated repositories
 - willow5248/eblim — empty
 - wilsoncheryl06/wil — empty
