@@ -78,6 +78,7 @@ async function main() {
     verbose
   });
 
+  const knownElsewhere = await loadKnownElsewhere();
   const signals = await collectSignals(client, registry, rules, args, verbose);
   let scanned = 0;
   let queued = 0;
@@ -90,6 +91,8 @@ async function main() {
     // never propose the index itself, nor any sibling index repository (awesome-*)
     if (item.repo.toLowerCase() === String(args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').toLowerCase()) continue;
     if (isSiblingIndex(item.repo)) continue;
+    if (isSiblingIndex(item.repo)) continue;
+    if (knownElsewhere.has(String(item.repo).toLowerCase())) { skipped += 1; continue; }
     const known = lookup(registry, { full_name: item.repo });
     if (known) {
       skipped += 1;
