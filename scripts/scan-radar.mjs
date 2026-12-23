@@ -65,6 +65,16 @@ async function collectSignals(client, registry, rules, args, verbose) {
   return found;
 }
 
+// Names any volume has already listed, rejected or excluded. Stops a repository that
+// belongs to a sibling volume (or was rejected there) from being queued again here.
+async function loadKnownElsewhere() {
+  try {
+    const res = await fetch('https://raw.githubusercontent.com/cvocaloid-community/awesome-cvocaloid/main/data/known.json');
+    if (!res.ok) return new Set();
+    const json = await res.json();
+    return new Set([...(json.listed || []), ...(json.rejected || []), ...(json.excluded || [])].map((x) => String(x).toLowerCase()));
+  } catch { return new Set(); }
+}
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const root = path.resolve(args.root || process.cwd());
