@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 157 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 158 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -122,6 +122,7 @@
 - ssdomei232/v-alarm — archived
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- sxinyun999/kuyu-ios-b43 — empty repository
 - sxinyun999/kuyu-ios-build — empty repository
 - sxxm5175/bytevirt-coupon-tiers — empty repository
 - thuquant/awesome-quant — aggregator: README indexes many unrelated repositories

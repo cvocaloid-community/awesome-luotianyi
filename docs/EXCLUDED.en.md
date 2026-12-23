@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-157 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+158 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -122,6 +122,7 @@
 - ssdomei232/v-alarm — archived
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- sxinyun999/kuyu-ios-b43 — empty repository
 - sxinyun999/kuyu-ios-build — empty repository
 - sxxm5175/bytevirt-coupon-tiers — empty repository
 - thuquant/awesome-quant — aggregator: README indexes many unrelated repositories
