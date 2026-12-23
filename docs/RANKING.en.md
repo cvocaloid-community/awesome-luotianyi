@@ -67,7 +67,7 @@
 59. [YiGuMoYan/lty_agent](https://github.com/YiGuMoYan/lty_agent) `★1 · Python · tags: TTS & AI, Desktop Pet, Live2D, Data & Tools, MCP / Agent` — 洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动
 60. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · tags: Community, Theme & Skin, Data & Tools, Web` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
 61. [dajunHuang/Luotianyi_Firework_Fabric_Mod](https://github.com/dajunHuang/Luotianyi_Firework_Fabric_Mod) `Java · tags: Game & Mod, Minecraft, Countdown` — Add some fireworks for Luo's 11th birthday.
-62. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+62. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python · tags: Desktop Pet, Theme & Skin, Community` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
 63. [Dragonzhi/luotianyi-song-list](https://github.com/Dragonzhi/luotianyi-song-list) `Python · tags: Data & Tools, Audio & Assets, Music` — 一份个人维护的 洛天依（Vsinger 旗下中文虚拟歌手） 历年投稿精选歌单与自动化维护工具集。
 64. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · tags: Community, Web` — 洛天依介绍页（HTML 静态站）
 65. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
@@ -78,7 +78,7 @@
 70. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · tags: Desktop Pet, Audio & Assets, Community, MCP / Agent` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
 71. [IPF-Sinon/LuoCast](https://github.com/IPF-Sinon/LuoCast) `TypeScript · tags: Theme & Skin, Data & Tools` — 洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网
 72. [J-SLY/LuoTianyi](https://github.com/J-SLY/LuoTianyi) `tags: Theme & Skin, Hardware` — 洛天依概念表盘（Wear OS）
-73. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
+73. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python · tags: TTS & AI, Theme & Skin, Community, MCP / Agent, AI Agent` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
 74. [Karunari-luoling/LuoTianYi_GrubTheme](https://github.com/Karunari-luoling/LuoTianYi_GrubTheme) `tags: Theme & Skin, Wallpaper` — 洛天依 GRUB 启动菜单主题（含效果预览图）
 75. [kindedddddddddddit/aliyun-luotianyi](https://github.com/kindedddddddddddit/aliyun-luotianyi) `Python · tags: TTS & AI, Desktop Pet, Community` — 以洛天依为人格的单对单陪伴聊天机器人：稳定人设、随时间变化的心情与长期记忆
 76. [Kotokowa/luotianyiPost](https://github.com/Kotokowa/luotianyiPost) `JavaScript · tags: Community, Theme & Skin, Images` — 来自瓦纳海姆 · LUOTY：天依蓝 #66ccff 主题个人站，含天依立绘素材
@@ -95,7 +95,7 @@
 87. [xiaoluo-712/luotianyi-chat](https://github.com/xiaoluo-712/luotianyi-chat) `HTML · tags: TTS & AI, Audio & Assets, Web` — 洛天依虚拟歌手聊天室（HTML 前端）
 88. [XinChengP/Luo_Tianyi_Image](https://github.com/XinChengP/Luo_Tianyi_Image) `tags: Data & Tools, Images` — 这是一个用于存放洛天依相关图片的图床仓库，方便统一管理和引用素材。
 89. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-90. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+90. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `tags: Game & Mod, Other` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
 91. [Yiying-P/VOCAL-Browser](https://github.com/Yiying-P/VOCAL-Browser) `HTML · tags: Theme & Skin, Wallpaper` — 洛天依主题的轻量级 Electron 浏览器：天依蓝 #66ccff 主题 UI，多标签／书签／下载管理，新标签页为洛天依壁纸，提供 Windows MSI 安装包
 92. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `tags: Game & Mod, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
 93. [Zenflash233/luotianyi-10th-grub-theme](https://github.com/Zenflash233/luotianyi-10th-grub-theme) `tags: Theme & Skin, Wallpaper, Countdown` — 洛天依 10 周年纪念 GRUB 主题: 光与影的对白

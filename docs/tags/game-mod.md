@@ -1,4 +1,4 @@
-# 游戏·模组·硬件 (14)
+# 游戏·模组·硬件 (15)
 
 ← [返回标签索引](../TAGS.md)
 
@@ -15,4 +15,5 @@
 11. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · 标签: 游戏·模组·硬件, 主题·美化·壁纸, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
 12. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `标签: 桌面宠物, 游戏·模组·硬件, Minecraft` — AstroBox 洛天依资源包
 13. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · 标签: 游戏·模组·硬件, 数据·知识库·工具链, 音频·乐谱·素材, 音乐作品, 游戏` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-14. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
+14. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `标签: 游戏·模组·硬件, 其他` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+15. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `标签: 游戏·模组·硬件, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质

@@ -1,4 +1,4 @@
-# Game & Mod (14)
+# Game & Mod (15)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -15,4 +15,5 @@
 11. [haufionect/tianyi-playground](https://github.com/haufionect/tianyi-playground) `JavaScript · tags: Game & Mod, Theme & Skin, Audio & Assets, Web, Music` — 洛天依主题的小游戏乐园：接马卡龙 / 节奏敲击 / 天依琴。纯前端，零依赖，音乐全部 Web Audio 现场合成。
 12. [Hobjl-lian/astrobox-resource-979851832216](https://github.com/Hobjl-lian/astrobox-resource-979851832216) `tags: Desktop Pet, Game & Mod, Minecraft` — AstroBox 洛天依资源包
 13. [xxy150310git/LTY-GAME](https://github.com/xxy150310git/LTY-GAME) `JavaScript · tags: Game & Mod, Data & Tools, Audio & Assets, Music, Game` — 锦依卫特训：洛天依同人小游戏，闻声识曲/歌词接句/应援打call 等五间训练室
-14. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `tags: Game & Mod, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质
+14. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `tags: Game & Mod, Other` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0
+15. [yumuq/Luo-Tianyi](https://github.com/yumuq/Luo-Tianyi) `tags: Game & Mod, Minecraft` — 洛天依 Minecraft 材质包，当前包含天空材质

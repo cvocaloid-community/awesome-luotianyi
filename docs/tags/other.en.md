@@ -1,4 +1,4 @@
-# Other (8)
+# Other (9)
 
 ← [Back to tag index](../TAGS.en.md)
 
@@ -10,3 +10,4 @@
 6. [Abc133123/LTYAI-ASI](https://github.com/Abc133123/LTYAI-ASI) `★1 · Python · tags: Docs, Other` — 洛天依 超级人工智能 白皮书---高中生期待能创建ASI吗 可以的这是梦想或者幻象 能打造AIGC项目吗 没时间 能管理项目吗 这个真没能力
 7. [hiluoxiaohe/luo-tianyi-sddm-login](https://github.com/hiluoxiaohe/luo-tianyi-sddm-login) `QML · tags: Theme & Skin, Other` — Luo Tianyi theme for SDDM (Qt6)
 8. [Vctrkk/JingHuaShuiYue-ShuangSheng](https://github.com/Vctrkk/JingHuaShuiYue-ShuangSheng) `Python · tags: Audio & Assets, Other` — 《镜花水月》唱谱：双笙 / 洛天依 等演唱，含 MIDI、MuseScore 源文件与差分程序
+9. [YINGBH/ying-usb-design](https://github.com/YINGBH/ying-usb-design) `tags: Game & Mod, Other` — U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0

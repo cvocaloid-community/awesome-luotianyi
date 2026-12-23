@@ -1,16 +1,16 @@
 # 历史条目复审报告
 
-生成于 2026-12-17。本报告只提出建议，不改动数据。
+生成于 2026-12-23。本报告只提出建议，不改动数据。
 
 ## 概览
 
 | 项 | 数量 |
 | --- | --- |
-| listed_total | 92 |
+| listed_total | 95 |
 | listed_needing_action | 0 |
 | low_total | 44 |
 | low_worth_listing | 0 |
-| rejected_total | 40 |
+| rejected_total | 44 |
 | rejected_to_review | 0 |
 
 ## 已收录：需要调整

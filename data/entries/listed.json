@@ -1464,6 +1464,11 @@
       "source": "issue:48",
       "evidence": [
         "issue:48 approved by IPF-Sinon"
+      ],
+      "tags": [
+        "desktop-pet",
+        "theme-skin",
+        "community-site"
       ]
     },
     {
@@ -1717,6 +1722,13 @@
       "source": "issue:51",
       "evidence": [
         "issue:51 approved by IPF-Sinon"
+      ],
+      "tags": [
+        "tts-ai",
+        "theme-skin",
+        "community-site",
+        "mcp",
+        "agent"
       ]
     },
     {
@@ -2103,6 +2115,10 @@
       "source": "issue:49",
       "evidence": [
         "issue:49 approved by IPF-Sinon"
+      ],
+      "tags": [
+        "game-mod",
+        "other"
       ]
     },
     {
