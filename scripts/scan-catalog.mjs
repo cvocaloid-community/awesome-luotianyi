@@ -28,6 +28,7 @@ async function main() {
   const watermark = registry.state.watermark[watermarkKey] || '1970-01-01';
   const since = args.since || watermark;
   const pages = Number(args.pages || 1);
+  const knownElsewhere = await loadKnownElsewhere();
   const seenMap = new Map();
   const queries = (args.query ? [args.query] : rules.search_queries).slice();
 
@@ -65,9 +66,11 @@ async function main() {
     processed += 1;
     // never propose the index itself, or a fork of it
     if (String(item.full_name).toLowerCase() === String(args.repo || process.env.GITHUB_REPOSITORY || 'cvocaloid-community/awesome-luotianyi').toLowerCase()) continue;
+    if (isSiblingIndex(item.full_name)) continue;
     // nor any sibling index repository of the same organisation (awesome-*): they are
     // indexes of indexes, never entries of a character volume
     if (isSiblingIndex(item.full_name)) continue;
+    if (knownElsewhere.has(String(item.full_name).toLowerCase())) continue;
     const known = lookup(registry, item);
     if (known) {
       if (known.status === 'listed') {
