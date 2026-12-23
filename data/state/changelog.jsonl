@@ -571,3 +571,6 @@
 {"at":"2026-12-23T04:18:55Z","action":"catalog-scan","scanned":210,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T04:20:31Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":8,"watermark":"2026-12-23"}
 {"at":"2026-12-23T04:39:37Z","action":"catalog-scan","scanned":202,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T04:41:42Z","action":"exclude","repo":"xzhangm/apknc","id":1508097617,"reason":"empty","actor":"automation"}
+{"at":"2026-12-23T04:41:43Z","action":"exclude","repo":"brookssteven370/kal","id":1508119550,"reason":"empty","actor":"automation"}
+{"at":"2026-12-23T04:41:43Z","action":"radar-scan","scanned":17,"queued":0,"excluded":2,"skipped":12,"watermark":"2026-12-23"}

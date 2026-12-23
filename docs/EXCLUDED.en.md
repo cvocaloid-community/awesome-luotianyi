@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-155 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+157 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -24,6 +24,7 @@
 - BalloonUpdate/Tool — archived
 - baobao1270/awsl.css — archived
 - brave-xenon79/wmvir — empty
+- brookssteven370/kal — empty
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
 - ColdgroupFox/Moyu-Train-Tmp — empty repository
@@ -147,6 +148,7 @@
 - xingxingRealzyx/pcbcraft-public — empty repository
 - xingyiling/luotianyi — empty repository
 - xinxiangshiicheng/ts6-musicbot-win — empty repository
+- xzhangm/apknc — empty
 - xzhangm/qvlm — empty
 - ybnybny/denpa-studyroom — empty repository
 - yg-ren/AgentLuo — empty repository

@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 155 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 157 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -24,6 +24,7 @@
 - BalloonUpdate/Tool — archived
 - baobao1270/awsl.css — archived
 - brave-xenon79/wmvir — empty
+- brookssteven370/kal — empty
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
 - ColdgroupFox/Moyu-Train-Tmp — empty repository
@@ -147,6 +148,7 @@
 - xingxingRealzyx/pcbcraft-public — empty repository
 - xingyiling/luotianyi — empty repository
 - xinxiangshiicheng/ts6-musicbot-win — empty repository
+- xzhangm/apknc — empty
 - xzhangm/qvlm — empty
 - ybnybny/denpa-studyroom — empty repository
 - yg-ren/AgentLuo — empty repository
