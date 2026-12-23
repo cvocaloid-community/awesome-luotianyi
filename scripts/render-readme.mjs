@@ -35,7 +35,9 @@ function main() {
     const file = readmePath(root, lang);
     if (!fs.existsSync(file)) { results.push({ file: path.basename(file), status: 'missing-template' }); continue; }
     const template = fs.readFileSync(file, 'utf8');
+    const day = String(registry.state.lastRun || '').slice(0, 10) || undefined;
     const rendered = renderReadme(template, registry, lang, {
+      day,
       tagsConfig, featuredNames, lowEntries: low.entries || [], excludedCount,
       subrepos: subrepos.subrepos || [], siteUrl, isMain: !!args.main
     });

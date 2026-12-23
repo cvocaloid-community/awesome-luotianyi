@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 151 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 155 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -18,7 +18,9 @@
 - AL549984/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
 - alchaincyf/huashu-skills — aggregator: README indexes many unrelated repositories
 - anbeime/skill — aggregator: README indexes many unrelated repositories
+- Ariestar/college-physics-review-notes — empty repository
 - atompanze/pieft — empty
+- ayaka14732/awesome-rime — aggregator: README indexes many unrelated repositories
 - BalloonUpdate/Tool — archived
 - baobao1270/awsl.css — archived
 - brave-xenon79/wmvir — empty
@@ -34,6 +36,7 @@
 - daviesleslie4290/dav — empty
 - dick318/awesome-stars — aggregator: README indexes many unrelated repositories
 - dingxiaopi/vps-catch — empty repository
+- DKs6/DaFeiYu — empty repository
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
 - eager-zephyr33/jnta — empty
@@ -118,6 +121,7 @@
 - ssdomei232/v-alarm — archived
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- sxinyun999/kuyu-ios-build — empty repository
 - sxxm5175/bytevirt-coupon-tiers — empty repository
 - thuquant/awesome-quant — aggregator: README indexes many unrelated repositories
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository

@@ -138,7 +138,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A -- data
+          git add -A -- data docs
           if [ -f README.md ]; then git add -- README.md; fi
           if [ -f README_EN.md ]; then git add -- README_EN.md; fi
           if git diff --cached --quiet; then
@@ -157,9 +157,15 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git -c rebase.autoStash=true pull --rebase --no-edit origin main || {
               git checkout --theirs -- data 2>/dev/null || true
-              git add -A -- data
+              git add -A -- data docs
               GIT_EDITOR=true git rebase --continue || git rebase --abort || true
             }
+            node scripts/render-readme.mjs
+            node scripts/validate.mjs
+            git add -A -- data docs
+            if [ -f README.md ]; then git add -- README.md; fi
+            if [ -f README_EN.md ]; then git add -- README_EN.md; fi
+            git diff --cached --quiet || git commit -q -m "chore(catalog): re-render after rebase [skip ci]" || true
             sleep $((attempt * 5))
           done
           echo 'push failed after retries'

@@ -120,8 +120,15 @@ jobs:
       # 不再需要这里兜底。保留这条会在失败时多打一遍重复的 error。
       # 摘要里仍会记录两个 exit_code，便于排查。
 
-      # radar 只碰 data/state 与候选队列；README 由 catalog-sync 统一渲染，
-      # 这里刻意不跑 render / validate，避免两个工作流同时改 README 撞车。
+      # radar can auto-exclude repositories, so it renders the generated documents
+      # (README, TAGS, RANKING, EXCLUDED) and commits them with the data. Both workflows
+      # share the repo-write concurrency group, so they never run concurrently.
+      - name: Render README
+        run: node scripts/render-readme.mjs
+
+      - name: Validate
+        run: node scripts/validate.mjs
+
       - name: Commit state changes
         if: github.event.inputs.dry_run != 'true'
         env:
@@ -137,7 +144,9 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A -- data
+          git add -A -- data docs
+          if [ -f README.md ]; then git add -- README.md; fi
+          if [ -f README_EN.md ]; then git add -- README_EN.md; fi
           if git diff --cached --quiet; then
             echo "暂存区为空，跳过提交"
             exit 0
@@ -157,6 +166,12 @@ jobs:
               git add -A -- data
               GIT_EDITOR=true git rebase --continue || git rebase --abort || true
             }
+            node scripts/render-readme.mjs
+            node scripts/validate.mjs
+            git add -A -- data docs
+            if [ -f README.md ]; then git add -- README.md; fi
+            if [ -f README_EN.md ]; then git add -- README_EN.md; fi
+            git diff --cached --quiet || git commit -q -m "chore(radar): re-render after rebase [skip ci]" || true
             sleep $((attempt * 5))
           done
           echo 'push failed after retries'
