@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-161 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+162 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -53,6 +53,7 @@
 - huangblue/xie — empty
 - huanglulu1108/alterlife — empty
 - hungsgthb/Yugoslavia-new — empty repository
+- i12cu2/i12cu2_Hub — aggregator: README indexes many unrelated repositories
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository

@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 161 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 162 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -53,6 +53,7 @@
 - huangblue/xie — empty
 - huanglulu1108/alterlife — empty
 - hungsgthb/Yugoslavia-new — empty repository
+- i12cu2/i12cu2_Hub — aggregator: README indexes many unrelated repositories
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
