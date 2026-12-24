@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-160 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+161 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -32,6 +32,7 @@
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
+- cxyfreedom/website-hot-hub — aggregator: README indexes many unrelated repositories
 - dabaizuihei/dabaizuihei — profile repository
 - darkmap4/nmco — empty
 - daviesleslie4290/dav — empty

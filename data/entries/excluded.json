@@ -146,6 +146,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 709856847,
+      "full_name": "cxyfreedom/website-hot-hub",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": null,
       "full_name": "dabaizuihei/dabaizuihei",
       "reason": "profile repository",

@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 160 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 161 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -32,6 +32,7 @@
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
+- cxyfreedom/website-hot-hub — aggregator: README indexes many unrelated repositories
 - dabaizuihei/dabaizuihei — profile repository
 - darkmap4/nmco — empty
 - daviesleslie4290/dav — empty
