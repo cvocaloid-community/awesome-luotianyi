@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 162 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 163 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -156,6 +156,7 @@
 - xzhangm/apknc — empty
 - xzhangm/qvlm — empty
 - ybnybny/denpa-studyroom — empty repository
+- ybq381/avalon-online — empty repository
 - yg-ren/AgentLuo — empty repository
 - Yoshk4e/sonetto-rs — archived
 - yuchenoc/awesome-java-list — aggregator: README indexes many unrelated repositories

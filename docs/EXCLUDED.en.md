@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-162 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+163 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -156,6 +156,7 @@
 - xzhangm/apknc — empty
 - xzhangm/qvlm — empty
 - ybnybny/denpa-studyroom — empty repository
+- ybq381/avalon-online — empty repository
 - yg-ren/AgentLuo — empty repository
 - Yoshk4e/sonetto-rs — archived
 - yuchenoc/awesome-java-list — aggregator: README indexes many unrelated repositories

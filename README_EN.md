@@ -15,7 +15,7 @@
 </div>
 
 <!-- BEGIN:STATS -->
-**95 repositories · 9 categories · built 2026-12-24 · newest repository activity 2026-12-22**
+**95 repositories · 9 categories · built 2026-12-25 · newest repository activity 2026-12-22**
 
 | Category | Repos |
 | --- | --- |
@@ -207,7 +207,7 @@ _Automatically the top 5 by stars, excluding featured entries and those with 0 s
 
 ## Excluded
 
-→ 206 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 207 repositories excluded — see [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## By tag
 

@@ -592,3 +592,5 @@
 {"at":"2026-12-24T22:18:06Z","action":"exclude","repo":"i12cu2/i12cu2_Hub","id":641691973,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-24T22:18:09Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":1,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-24T23:29:46Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":24,"watermark":"2026-12-24"}
+{"at":"2026-12-25T03:42:42Z","action":"exclude","repo":"ybq381/avalon-online","id":1510867171,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T03:42:42Z","action":"catalog-scan","scanned":210,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
