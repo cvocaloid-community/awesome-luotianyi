@@ -188,6 +188,12 @@
       "at": "2026-12-22"
     },
     {
+      "id": 528350188,
+      "full_name": "dongyubin/Free-AppleId-Serve",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-25"
+    },
+    {
       "id": 1333391018,
       "full_name": "dshworks/awesome-dsh-themes",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -972,6 +978,12 @@
       "full_name": "zhuozhiyongde/Stargazer",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1511314811,
+      "full_name": "znvk1388-cpu/nexus-space",
+      "reason": "empty repository",
+      "at": "2026-12-25"
     },
     {
       "id": 342762605,

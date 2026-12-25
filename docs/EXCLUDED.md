@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 163 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 165 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -39,6 +39,7 @@
 - dick318/awesome-stars — aggregator: README indexes many unrelated repositories
 - dingxiaopi/vps-catch — empty repository
 - DKs6/DaFeiYu — empty repository
+- dongyubin/Free-AppleId-Serve — aggregator: README indexes many unrelated repositories
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
 - eager-zephyr33/jnta — empty
@@ -170,6 +171,7 @@
 - zhengxiaoyao0716/TianYi-YanHe---butter-fuli — archived
 - zhengxiaoyao0716/TianYi-YanHe---ShiLiHongZhuang — archived
 - zhuozhiyongde/Stargazer — aggregator: README indexes many unrelated repositories
+- znvk1388-cpu/nexus-space — empty repository
 - zoq/arxiv-updates — empty
 
 ## 人工否决

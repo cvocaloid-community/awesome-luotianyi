@@ -595,3 +595,6 @@
 {"at":"2026-12-25T03:42:42Z","action":"exclude","repo":"ybq381/avalon-online","id":1510867171,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T03:42:42Z","action":"catalog-scan","scanned":210,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T06:09:43Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-25"}
+{"at":"2026-12-25T12:46:05Z","action":"exclude","repo":"dongyubin/Free-AppleId-Serve","id":528350188,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-25T12:46:18Z","action":"exclude","repo":"znvk1388-cpu/nexus-space","id":1511314811,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T12:46:18Z","action":"catalog-scan","scanned":206,"queued":0,"excluded":2,"updated":0,"water":"2026-12-25"}
