@@ -1,4 +1,61 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 1510217591,
+      "full_name": "kun14s/Conts-VSinger",
+      "desc": "",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-25T13:51:22Z",
+      "archived": false,
+      "fork": false,
+      "score": 101,
+      "signals": [
+        "core",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "issue": null
+    },
+    {
+      "id": 1494551332,
+      "full_name": "601444279/opensa-web",
+      "desc": "石器时代 8.0 网页版 · Mac 和 Windows x64 测试版，默认原版界面与原图，高清素材独立发布。首页提供下载和新手教程。",
+      "stars": 55,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-25T15:48:53Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "issue": null
+    }
+  ]
 }
