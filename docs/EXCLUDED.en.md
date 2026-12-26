@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-168 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+169 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -13,6 +13,7 @@
 - 18734191804china-sys/- — empty
 - 641i130/ddb-extraction — archived
 - 8801chat/qnchu — empty
+- a06180339/AtlasCoach — empty repository
 - a42534425-stack/mireo-source-bridge — empty repository
 - adc1236/luotianyia.github.io — empty repository
 - AL549984/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
