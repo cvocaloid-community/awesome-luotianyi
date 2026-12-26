@@ -10,11 +10,9 @@
       "pushed_at": "2026-12-25T13:51:22Z",
       "archived": false,
       "fork": false,
-      "score": 101,
+      "score": 45,
       "signals": [
-        "core",
-        "name:strong",
-        "readme:strong"
+        "name:strong"
       ],
       "category_suggestion": "data-tools",
       "sources": [
@@ -27,7 +25,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "issue": {
         "number": 52,
         "url": "https://github.com/cvocaloid-community/awesome-luotianyi/issues/52",
@@ -38,7 +36,7 @@
       "id": 1494551332,
       "full_name": "601444279/opensa-web",
       "desc": "石器时代 8.0 网页版 · Mac 和 Windows x64 测试版，默认原版界面与原图，高清素材独立发布。首页提供下载和新手教程。",
-      "stars": 55,
+      "stars": 56,
       "language": "TypeScript",
       "pushed_at": "2026-12-25T15:48:53Z",
       "archived": false,
@@ -58,7 +56,34 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "issue": null
+    },
+    {
+      "id": 1338429048,
+      "full_name": "MF-Dust/Nori.Desktop",
+      "desc": "从信息之海，来到你的桌面。",
+      "stars": 74,
+      "language": "C#",
+      "pushed_at": "2026-12-26T01:18:48Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
       "issue": null
     }
   ]

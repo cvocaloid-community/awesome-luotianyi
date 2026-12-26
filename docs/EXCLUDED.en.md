@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-165 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+166 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -60,6 +60,7 @@
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
+- kopfhanger/ASL.jl — empty repository
 - Kxnrl/Store — archived
 - l12qq/cpp-algo-workbench — empty repository
 - laolaoshiren/claude-code-skills-zh — aggregator: README indexes many unrelated repositories

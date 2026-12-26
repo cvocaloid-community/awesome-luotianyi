@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 165 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 166 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -60,6 +60,7 @@
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
+- kopfhanger/ASL.jl — empty repository
 - Kxnrl/Store — archived
 - l12qq/cpp-algo-workbench — empty repository
 - laolaoshiren/claude-code-skills-zh — aggregator: README indexes many unrelated repositories

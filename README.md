@@ -207,7 +207,7 @@ _程序自动取排行前 5 位，已排除精选与 Star 数为 0 的项目。_
 
 ## 已排除列表
 
-→ 已排除 209 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
+→ 已排除 210 个仓库，名单见 [docs/EXCLUDED.md](docs/EXCLUDED.md)
 
 ## 标签排行
 
