@@ -606,3 +606,6 @@
 {"at":"2026-12-26T03:40:14Z","action":"exclude","repo":"kopfhanger/ASL.jl","id":1512045558,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T03:40:14Z","action":"catalog-scan","scanned":207,"queued":1,"excluded":1,"updated":0,"water":"2026-12-26"}
 {"at":"2026-12-26T05:59:04Z","action":"radar-scan","scanned":32,"queued":0,"excluded":0,"skipped":30,"watermark":"2026-12-26"}
+{"at":"2026-12-26T12:02:22Z","action":"exclude","repo":"CrackerCat/feed","id":1060525320,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-26T12:02:34Z","action":"exclude","repo":"luotianyi-bit/liquid-glass-android","id":1512437254,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-26T12:02:34Z","action":"catalog-scan","scanned":206,"queued":0,"excluded":2,"updated":0,"water":"2026-12-26"}

@@ -128,6 +128,12 @@
       "at": "2026-12-13"
     },
     {
+      "id": 1060525320,
+      "full_name": "CrackerCat/feed",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-26"
+    },
+    {
       "id": 1499973160,
       "full_name": "cvocaloid-community/awesome-cvocaloid",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -504,6 +510,12 @@
       "full_name": "LuoTianyi-arm64/bf-asm",
       "reason": "name-collision",
       "at": "2026-11-08"
+    },
+    {
+      "id": 1512437254,
+      "full_name": "luotianyi-bit/liquid-glass-android",
+      "reason": "empty repository",
+      "at": "2026-12-26"
     },
     {
       "id": 1488103979,

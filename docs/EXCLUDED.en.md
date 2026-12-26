@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-166 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+168 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -29,6 +29,7 @@
 - chunlaili/timetraveller — empty
 - ColdgroupFox/Moyu-Train-Tmp — empty repository
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- CrackerCat/feed — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
@@ -92,6 +93,7 @@
 - Luotianyi-0712/OpenOIDC — name-collision
 - Luotianyi-0712/speed — name-collision
 - LuoTianyi-arm64/bf-asm — name-collision
+- luotianyi-bit/liquid-glass-android — empty repository
 - luotianyi-dev/drivebrowser — name collision only: no luotianyi signal in description/topics/readme
 - luotianyi1314520/luotianyi1314520 — empty repository
 - luotianyimeng/luotianyimeng — empty repository

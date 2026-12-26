@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 166 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 168 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -29,6 +29,7 @@
 - chunlaili/timetraveller — empty
 - ColdgroupFox/Moyu-Train-Tmp — empty repository
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
+- CrackerCat/feed — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
@@ -92,6 +93,7 @@
 - Luotianyi-0712/OpenOIDC — name-collision
 - Luotianyi-0712/speed — name-collision
 - LuoTianyi-arm64/bf-asm — name-collision
+- luotianyi-bit/liquid-glass-android — empty repository
 - luotianyi-dev/drivebrowser — name collision only: no luotianyi signal in description/topics/readme
 - luotianyi1314520/luotianyi1314520 — empty repository
 - luotianyimeng/luotianyimeng — empty repository
