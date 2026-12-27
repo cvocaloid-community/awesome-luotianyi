@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 172 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 173 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -140,6 +140,7 @@
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository
 - u2017/pohai — empty
 - u2017/zx — empty
+- uhub/awesome-javascript — aggregator: README indexes many unrelated repositories
 - Ukenn2112/BTPanel — archived
 - ukhidoo/zoyue — empty
 - vectorcrisp9/llmi — empty

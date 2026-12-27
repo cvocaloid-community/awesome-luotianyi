@@ -794,6 +794,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 40619595,
+      "full_name": "uhub/awesome-javascript",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-27"
+    },
+    {
       "id": 392276003,
       "full_name": "Ukenn2112/BTPanel",
       "reason": "archived",

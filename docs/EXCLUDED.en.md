@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-172 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+173 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -140,6 +140,7 @@
 - Tianyi-Communtiy-Team/CVIMap-docs — empty repository
 - u2017/pohai — empty
 - u2017/zx — empty
+- uhub/awesome-javascript — aggregator: README indexes many unrelated repositories
 - Ukenn2112/BTPanel — archived
 - ukhidoo/zoyue — empty
 - vectorcrisp9/llmi — empty
