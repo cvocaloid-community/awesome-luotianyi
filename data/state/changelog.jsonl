@@ -617,3 +617,7 @@
 {"at":"2026-12-27T01:34:20Z","action":"radar-scan","scanned":38,"queued":0,"excluded":0,"skipped":36,"watermark":"2026-12-27"}
 {"at":"2026-12-27T03:11:41Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":0,"updated":0,"water":"2026-12-27"}
 {"at":"2026-12-27T08:54:17Z","action":"radar-scan","scanned":30,"queued":0,"excluded":0,"skipped":30,"watermark":"2026-12-27"}
+{"at":"2026-12-27T12:16:43Z","action":"exclude","repo":"lunnynight/fangwairen-ziwei-skill","id":1513660910,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:16:49Z","action":"exclude","repo":"Sierra-16/dacong-ai-price-radar","id":1513684423,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:16:49Z","action":"exclude","repo":"Jshadder/AI-CREATE","id":1512849552,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:16:49Z","action":"catalog-scan","scanned":210,"queued":1,"excluded":3,"updated":0,"water":"2026-12-27"}

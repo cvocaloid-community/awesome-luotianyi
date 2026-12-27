@@ -7,7 +7,7 @@
       "desc": "",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-27T01:15:37Z",
+      "pushed_at": "2026-12-27T04:19:52Z",
       "archived": false,
       "fork": false,
       "score": 101,
@@ -33,6 +33,35 @@
         "url": "https://github.com/cvocaloid-community/awesome-luotianyi/issues/52",
         "created_at": "2026-12-26"
       }
+    },
+    {
+      "id": 1483782931,
+      "full_name": "Gonghysin/clawd-3d",
+      "desc": "Voxel Clawd (Claude Code mascot) in 13 character skins: VOCALOID, MyGO!!!!!, Ave Mujica — three.js viewer + multi-colour 3MF",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-27T06:20:07Z",
+      "archived": false,
+      "fork": false,
+      "score": 39,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "issue": null
     },
     {
       "id": 1494551332,

@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-169 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+172 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -59,6 +59,7 @@
 - i12cu2/i12cu2_Hub — aggregator: README indexes many unrelated repositories
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
+- Jshadder/AI-CREATE — empty repository
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
@@ -77,6 +78,7 @@
 - lty-vsinger/escape — name-collision
 - lty-vsinger/Famg_Zi_Lang_Deom — name-collision
 - luismanfroni/awesome-stars — aggregator: README indexes many unrelated repositories
+- lunnynight/fangwairen-ziwei-skill — empty repository
 - luo-tian-yi-del/re-0 — empty repository
 - luo-tian-yi-del/re-6 — empty repository
 - luo-tian-yi/Happy-Mother-s-Day — name-collision
@@ -123,6 +125,7 @@
 - SelinLee/ai-moe-atlas — aggregator: README indexes many unrelated repositories
 - seunghyunhan/daily-arxiv-noti — empty
 - ShuGuangP/Project-LuoTianyi — empty repository
+- Sierra-16/dacong-ai-price-radar — empty repository
 - SkylarHan/lx-fusion-mega — empty repository
 - Sleepwalking/Rocaloid-old — archived
 - soycodetrail/deepseek-harness-plugins — aggregator: README indexes many unrelated repositories
