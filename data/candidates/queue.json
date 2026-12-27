@@ -7,12 +7,14 @@
       "desc": "",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-25T13:51:22Z",
+      "pushed_at": "2026-12-27T01:15:37Z",
       "archived": false,
       "fork": false,
-      "score": 45,
+      "score": 101,
       "signals": [
-        "name:strong"
+        "core",
+        "name:strong",
+        "readme:strong"
       ],
       "category_suggestion": "data-tools",
       "sources": [
@@ -25,7 +27,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "issue": {
         "number": 52,
         "url": "https://github.com/cvocaloid-community/awesome-luotianyi/issues/52",
@@ -83,7 +85,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "issue": null
     }
   ]
