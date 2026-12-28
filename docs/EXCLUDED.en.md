@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-173 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+174 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -48,6 +48,7 @@
 - EngineDev-CaiYuxuan/EngineDev-CaiYuxuan — empty repository
 - fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
 - fufutianyi/tianyiAIAR — empty repository
+- fxydkj-beep/calculus — empty
 - Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
 - hanshirong/vsinger1.0 — 仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符
 - healtright/wajtu — empty

@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 173 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 174 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -48,6 +48,7 @@
 - EngineDev-CaiYuxuan/EngineDev-CaiYuxuan — empty repository
 - fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
 - fufutianyi/tianyiAIAR — empty repository
+- fxydkj-beep/calculus — empty
 - Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
 - hanshirong/vsinger1.0 — 仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符
 - healtright/wajtu — empty
