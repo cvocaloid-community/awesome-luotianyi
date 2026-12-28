@@ -254,6 +254,12 @@
       "at": "2026-11-13"
     },
     {
+      "id": 409048369,
+      "full_name": "haiyong-dev/moyu",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
+    },
+    {
       "id": 234353248,
       "full_name": "hanshirong/vsinger1.0",
       "reason": "仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符",
@@ -318,6 +324,12 @@
       "full_name": "Jshadder/AI-CREATE",
       "reason": "empty repository",
       "at": "2026-12-27"
+    },
+    {
+      "id": 243201359,
+      "full_name": "killop/anything_about_game",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
     },
     {
       "id": 609395743,

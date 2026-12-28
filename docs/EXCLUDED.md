@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 174 个，人工否决 44 个。**一旦落定，自动化不再提出。**
+技术性排除 176 个，人工否决 44 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -50,6 +50,7 @@
 - fufutianyi/tianyiAIAR — empty repository
 - fxydkj-beep/calculus — empty
 - Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
+- haiyong-dev/moyu — aggregator: README indexes many unrelated repositories
 - hanshirong/vsinger1.0 — 仅为 V家通用音乐站脚手架，源码未见洛天依相关字样，与收录主题不符
 - healtright/wajtu — empty
 - himyjan/yt-vsinger-singer-disover-analytics — empty repository
@@ -61,6 +62,7 @@
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
 - Jshadder/AI-CREATE — empty repository
+- killop/anything_about_game — aggregator: README indexes many unrelated repositories
 - kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5 — empty repository
 - knutchimen/scldf — empty
 - koenvermee/vryav — empty
