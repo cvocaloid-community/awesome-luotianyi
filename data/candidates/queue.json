@@ -2,12 +2,43 @@
   "version": 1,
   "entries": [
     {
+      "id": 1515304590,
+      "full_name": "linyuye/luotianyi-live2d",
+      "desc": "洛天依非官方同人 Live2D 模型 · 双发型、表情包、离线预览与构建代码 · 角色素材仅限非商业使用",
+      "stars": 0,
+      "language": "C++",
+      "pushed_at": "2026-12-29T01:17:05Z",
+      "archived": false,
+      "fork": false,
+      "score": 125,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "live2d",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "issue": null
+    },
+    {
       "id": 1510217591,
       "full_name": "kun14s/Conts-VSinger",
       "desc": "",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-28T14:54:42Z",
+      "pushed_at": "2026-12-28T15:16:15Z",
       "archived": false,
       "fork": false,
       "score": 101,
@@ -27,7 +58,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "issue": {
         "number": 52,
         "url": "https://github.com/cvocaloid-community/awesome-luotianyi/issues/52",
