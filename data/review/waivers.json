@@ -198,6 +198,18 @@
       "action": "review-against-new-scope",
       "note": "reviewed 2026-12-23: rejection stands under the 中V scope",
       "at": "2026-12-23"
+    },
+    {
+      "full_name": "Gonghysin/clawd-3d",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-29: rejection stands under the 中V scope",
+      "at": "2026-12-29"
+    },
+    {
+      "full_name": "MF-Dust/Nori.Desktop",
+      "action": "review-against-new-scope",
+      "note": "reviewed 2026-12-29: rejection stands under the 中V scope",
+      "at": "2026-12-29"
     }
   ]
 }
