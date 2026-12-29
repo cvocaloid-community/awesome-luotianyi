@@ -653,3 +653,6 @@
 {"at":"2026-12-29T14:08:21Z","action":"exclude","repo":"Jjjzzh/shijie-calculus","id":1516612261,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-29T14:08:21Z","action":"exclude","repo":"JasonCoool-G/wuhan-global-atlas-v2","id":1512842945,"reason":"archived","actor":"automation"}
 {"at":"2026-12-29T14:08:21Z","action":"catalog-scan","scanned":210,"queued":3,"excluded":3,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T18:53:12Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-29"}
+{"at":"2026-12-29T18:53:13Z","action":"issue-open","repo":"Gong-Yie/FFC-LuoTianyi","number":53}
+{"at":"2026-12-29T18:53:14Z","action":"issue-open","repo":"unicorn2022/UnicornEngineScene","number":54}
