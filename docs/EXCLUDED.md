@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 180 个，人工否决 47 个。**一旦落定，自动化不再提出。**
+技术性排除 182 个，人工否决 47 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -32,6 +32,7 @@
 - ConvergeStorekeeper/bscvfw — empty repository
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
 - CrackerCat/feed — aggregator: README indexes many unrelated repositories
+- CUPDocZeta/- — empty repository
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid-general — empty repository
 - cvocaloid-community/awesome-luotianyi — aggregator: README indexes many unrelated repositories
@@ -171,6 +172,7 @@
 - xinxiangshiicheng/ts6-musicbot-win — empty repository
 - xzhangm/apknc — empty
 - xzhangm/qvlm — empty
+- yansuan0713/two-capitals-evening-drum — empty repository
 - ybnybny/denpa-studyroom — empty repository
 - ybq381/avalon-online — empty repository
 - yg-ren/AgentLuo — empty repository
