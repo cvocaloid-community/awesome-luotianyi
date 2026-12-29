@@ -634,3 +634,7 @@
 {"at":"2026-12-28T14:59:44Z","action":"catalog-scan","scanned":205,"queued":0,"excluded":2,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T19:12:16Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:20:33Z","action":"catalog-scan","scanned":206,"queued":1,"excluded":0,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T01:47:16Z","action":"add","repo":"linyuye/luotianyi-live2d","category":"live2d","actor":"manual"}
+{"at":"2026-12-29T01:47:17Z","action":"reject","repo":"601444279/opensa-web","reason":"石器时代 8.0 网页版游戏，与中V无关","actor":"manual"}
+{"at":"2026-12-29T01:47:18Z","action":"reject","repo":"Gonghysin/clawd-3d","reason":"Claude Code 吉祥物的 14 款角色造型之一，洛天依仅为其中一款，非中V主题","actor":"manual"}
+{"at":"2026-12-29T01:47:19Z","action":"reject","repo":"MF-Dust/Nori.Desktop","reason":"原创角色 Nori 的 Live2D 桌面伴侣，仅化用洛天依歌曲歌名意象，非洛天依主题","actor":"manual"}

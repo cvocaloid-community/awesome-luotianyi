@@ -1847,6 +1847,29 @@
       ]
     },
     {
+      "id": 1515304590,
+      "full_name": "linyuye/luotianyi-live2d",
+      "aliases": [],
+      "category": "live2d",
+      "desc": "洛天依非官方同人 Live2D 模型 · 双发型、表情包、离线预览与构建代码 · 角色素材仅限非商业使用",
+      "stars": 0,
+      "language": "C++",
+      "pushed_at": "2026-12-29T01:17:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-29",
+      "source": "manual",
+      "evidence": [
+        "README: 洛天依非官方同人 Live2D 模型（双发型、表情包、离线预览）"
+      ],
+      "tags": [
+        "live2d",
+        "tts-ai",
+        "theme-skin",
+        "sticker"
+      ]
+    },
+    {
       "id": 1263775584,
       "full_name": "lishu620/luotianyi-wiki",
       "aliases": [],

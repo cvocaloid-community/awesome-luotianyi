@@ -7,9 +7,9 @@
 | 标签 | 数量 |
 | --- | --- |
 | [桌面宠物](tags/desktop-pet.md) | 17 |
-| [Live2D](tags/live2d.md) | 19 |
-| [语音合成与对话 AI](tags/tts-ai.md) | 23 |
-| [主题·美化·壁纸](tags/theme-skin.md) | 32 |
+| [Live2D](tags/live2d.md) | 20 |
+| [语音合成与对话 AI](tags/tts-ai.md) | 24 |
+| [主题·美化·壁纸](tags/theme-skin.md) | 33 |
 | [数据·知识库·工具链](tags/data-tools.md) | 15 |
 | [游戏·模组·硬件](tags/game-mod.md) | 15 |
 | [音频·乐谱·素材](tags/audio-assets.md) | 30 |
@@ -20,7 +20,7 @@
 | [声库与调教](tags/voicebank.md) | 4 |
 | [MCP / Agent 插件](tags/mcp.md) | 17 |
 | [壁纸与主题](tags/wallpaper.md) | 5 |
-| [表情包](tags/sticker.md) | 2 |
+| [表情包](tags/sticker.md) | 3 |
 | [Web 前端](tags/web.md) | 12 |
 | [AI Agent](tags/agent.md) | 9 |
 | [音乐作品](tags/music.md) | 17 |

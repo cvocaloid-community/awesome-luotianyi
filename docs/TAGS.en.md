@@ -7,9 +7,9 @@ Each tag has its own ranked document.
 | Tag | Count |
 | --- | --- |
 | [Desktop Pet](tags/desktop-pet.en.md) | 17 |
-| [Live2D](tags/live2d.en.md) | 19 |
-| [TTS & AI](tags/tts-ai.en.md) | 23 |
-| [Theme & Skin](tags/theme-skin.en.md) | 32 |
+| [Live2D](tags/live2d.en.md) | 20 |
+| [TTS & AI](tags/tts-ai.en.md) | 24 |
+| [Theme & Skin](tags/theme-skin.en.md) | 33 |
 | [Data & Tools](tags/data-tools.en.md) | 15 |
 | [Game & Mod](tags/game-mod.en.md) | 15 |
 | [Audio & Assets](tags/audio-assets.en.md) | 30 |
@@ -20,7 +20,7 @@ Each tag has its own ranked document.
 | [Voicebank](tags/voicebank.en.md) | 4 |
 | [MCP / Agent](tags/mcp.en.md) | 17 |
 | [Wallpaper](tags/wallpaper.en.md) | 5 |
-| [Sticker](tags/sticker.en.md) | 2 |
+| [Sticker](tags/sticker.en.md) | 3 |
 | [Web](tags/web.en.md) | 12 |
 | [AI Agent](tags/agent.en.md) | 9 |
 | [Music](tags/music.en.md) | 17 |

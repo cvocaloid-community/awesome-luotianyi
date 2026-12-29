@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-176 technically excluded, 44 rejected. Once settled, automation never re-proposes them.
+176 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -191,11 +191,13 @@
 - 1437649480/miku-hermes-chat — 初音未来主题对话系统，洛天依未出现
 - 16Miku/chat2-spring-ai — 初音未来主题 AI 项目，与洛天依无关
 - 2513502304/bilibili-collection — 全站 B 站收藏集索引工具，洛天依只是自动生成表格里的一行，与项目主题无关
+- 601444279/opensa-web — 石器时代 8.0 网页版游戏，与中V无关
 - Aoi-Karlin/astrbot_plugin_vcpedia — 中V 百科插件，覆盖全部中文虚拟歌手
 - api-evangelist/luotianyi — 第三方 API 目录自动生成页面，非洛天依项目
 - FangHean/miku-luotianyi-classifier-web — 无描述的分类器演示仓库，无主题内容
 - fun2025-git/luotianyi — 无描述、无 README 的占位仓库
 - FunctionSir/yolo-coser-recognition — 角色识别演示，洛天依仅为被识别类别之一
+- Gonghysin/clawd-3d — Claude Code 吉祥物的 14 款角色造型之一，洛天依仅为其中一款，非中V主题
 - gppy312-wq/vsinger-chronicle — 日文虚拟歌手资讯站，主体与洛天依无关
 - Guko-Project/Gokohime — QQ 机器人，默认音源为洛天依但支持 8 种声库，主题是通用群聊机器人
 - himyjan/yt-vsinger-singer-disover — 通用 VTuber 追踪平台，vsinger 仅作为检索关键词出现一次，非洛天依项目
@@ -214,6 +216,7 @@
 - luotianyi34/luotianyi34.github.io — 个人博客仓库，无洛天依主题内容
 - luotianyi712-lab/luotianyi_bot — 通用机器人框架，与洛天依无关，仅 owner 名命中
 - luotianyimiku/luotianyimiku.github.io — 站点为空壳 index.html，backup 内容为中学数据库，与洛天依无关（重发：上次并发推送冲突未落库）
+- MF-Dust/Nori.Desktop — 原创角色 Nori 的 Live2D 桌面伴侣，仅化用洛天依歌曲歌名意象，非洛天依主题
 - Miyuki1215/Miyuki1215.githhub.io — 台湾 VTuber 浠Mizuki 的个人主页，Vsinger 此处为虚拟歌手泛称（重发：上次并发推送冲突未落库）
 - Mustard-hub/Mustard-hub — GitHub 个人主页自动生成仓库，无洛天依相关内容
 - mzhzyx/VoxLoomStudio — 通用歌声合成工作站，洛天依仅作示例音色
