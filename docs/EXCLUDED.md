@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 182 个，人工否决 47 个。**一旦落定，自动化不再提出。**
+技术性排除 185 个，人工否决 47 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -50,6 +50,7 @@
 - eager-zephyr33/jnta — empty
 - EngineDev-CaiYuxuan/EngineDev-CaiYuxuan — empty repository
 - fendouai/awesome-deepseek-harness — aggregator: README indexes many unrelated repositories
+- Fu-Yu-Culture-Education-Foundation/Baroque-game — empty repository
 - fufutianyi/tianyiAIAR — empty repository
 - fxydkj-beep/calculus — empty
 - Ganmu191/AIgc — aggregator: README indexes many unrelated repositories
@@ -63,6 +64,8 @@
 - hungsgthb/Yugoslavia-new — empty repository
 - i12cu2/i12cu2_Hub — aggregator: README indexes many unrelated repositories
 - i3thuan5/tai5-uan5_gian5-gi2_tsu1-liau7-khoo3 — archived
+- JasonCoool-G/wuhan-global-atlas-v2 — archived
+- Jjjzzh/shijie-calculus — empty repository
 - jojo58fr/FRVMusic — 面向法国 VSinger 社区，与洛天依无关
 - Jshadder/AI-CREATE — empty repository
 - killop/anything_about_game — aggregator: README indexes many unrelated repositories

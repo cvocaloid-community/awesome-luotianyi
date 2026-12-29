@@ -649,3 +649,7 @@
 {"at":"2026-12-29T02:22:44Z","action":"catalog-scan","scanned":136,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T02:27:40Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
 {"at":"2026-12-29T11:07:23Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":21,"watermark":"2026-12-29"}
+{"at":"2026-12-29T14:08:21Z","action":"exclude","repo":"Fu-Yu-Culture-Education-Foundation/Baroque-game","id":1516631350,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:08:21Z","action":"exclude","repo":"Jjjzzh/shijie-calculus","id":1516612261,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:08:21Z","action":"exclude","repo":"JasonCoool-G/wuhan-global-atlas-v2","id":1512842945,"reason":"archived","actor":"automation"}
+{"at":"2026-12-29T14:08:21Z","action":"catalog-scan","scanned":210,"queued":3,"excluded":3,"updated":0,"water":"2026-12-29"}

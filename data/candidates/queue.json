@@ -1,4 +1,90 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 1516558321,
+      "full_name": "Gong-Yie/FFC-LuoTianyi",
+      "desc": "适配Filide Fluctus Cursor的像素天依主题光标",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-29T12:18:15Z",
+      "archived": false,
+      "fork": false,
+      "score": 131,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "issue": null
+    },
+    {
+      "id": 1513939565,
+      "full_name": "unicorn2022/UnicornEngineScene",
+      "desc": "用于 UnicornEngine 性能与质量测试的场景",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-29T13:56:43Z",
+      "archived": false,
+      "fork": false,
+      "score": 56,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "issue": null
+    },
+    {
+      "id": 1515967324,
+      "full_name": "xujiaderider/xujiaderider",
+      "desc": "♪ 天依的游戏匣 · 曲目单 — 34 款单文件小游戏，打开即玩。",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-12-29T09:20:03Z",
+      "archived": false,
+      "fork": false,
+      "score": 30,
+      "signals": [
+        "core",
+        "description:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "issue": null
+    }
+  ]
 }
