@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-176 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
+180 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -29,6 +29,7 @@
 - chuidi-12/1 — aggregator: README indexes many unrelated repositories
 - chunlaili/timetraveller — empty
 - ColdgroupFox/Moyu-Train-Tmp — empty repository
+- ConvergeStorekeeper/bscvfw — empty repository
 - coolbat/awesome-gpt-6-3-astra — aggregator: README indexes many unrelated repositories
 - CrackerCat/feed — aggregator: README indexes many unrelated repositories
 - cvocaloid-community/awesome-cvocaloid — aggregator: README indexes many unrelated repositories
@@ -42,6 +43,7 @@
 - dingxiaopi/vps-catch — empty repository
 - DKs6/DaFeiYu — empty repository
 - dongyubin/Free-AppleId-Serve — aggregator: README indexes many unrelated repositories
+- dracocheng15/dracocheng-trendradar — empty repository
 - dshworks/awesome-dsh-themes — aggregator: README indexes many unrelated repositories
 - dstubbler/qmxu — empty
 - eager-zephyr33/jnta — empty
@@ -74,6 +76,7 @@
 - ldlin07-creator/TrendRadar-deploy — empty repository
 - LeeKyungwook/get-arxiv-noti — empty
 - lengyuesky/music-rust — empty repository
+- lianglk863/solidworks-copilot — empty repository
 - LIGHT-just/luotianyi — empty repository
 - losebird/dsh-plugin-market — 聚合型仓库：435KB README 里只在插件列表中提到一个洛天依皮肤，不是洛天依项目
 - loulin/favorites — empty
@@ -134,6 +137,7 @@
 - soycodetrail/deepseek-harness-plugins — aggregator: README indexes many unrelated repositories
 - Sparkzure/PCL-Slash — empty repository
 - ssdomei232/v-alarm — archived
+- suifengrenb/yuanmingyuan-3d-reconstruction — empty repository
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
 - sxinyun999/kuyu-ios-b43 — empty repository
