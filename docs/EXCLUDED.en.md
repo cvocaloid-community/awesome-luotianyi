@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-185 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
+186 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -39,6 +39,7 @@
 - cxyfreedom/website-hot-hub — aggregator: README indexes many unrelated repositories
 - dabaizuihei/dabaizuihei — profile repository
 - darkmap4/nmco — empty
+- datawhalechina/statistical-learning-method-solutions-manual — archived
 - daviesleslie4290/dav — empty
 - dick318/awesome-stars — aggregator: README indexes many unrelated repositories
 - dingxiaopi/vps-catch — empty repository

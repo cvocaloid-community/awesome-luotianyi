@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 185 个，人工否决 47 个。**一旦落定，自动化不再提出。**
+技术性排除 186 个，人工否决 47 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -39,6 +39,7 @@
 - cxyfreedom/website-hot-hub — aggregator: README indexes many unrelated repositories
 - dabaizuihei/dabaizuihei — profile repository
 - darkmap4/nmco — empty
+- datawhalechina/statistical-learning-method-solutions-manual — archived
 - daviesleslie4290/dav — empty
 - dick318/awesome-stars — aggregator: README indexes many unrelated repositories
 - dingxiaopi/vps-catch — empty repository
