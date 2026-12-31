@@ -666,3 +666,5 @@
 {"at":"2026-12-30T22:10:22Z","action":"radar-scan","scanned":33,"queued":0,"excluded":0,"skipped":33,"watermark":"2026-12-30"}
 {"at":"2026-12-30T23:03:10Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":0,"updated":0,"water":"2026-12-30"}
 {"at":"2026-12-31T02:46:55Z","action":"radar-scan","scanned":33,"queued":0,"excluded":0,"skipped":33,"watermark":"2026-12-31"}
+{"at":"2026-12-31T04:07:20Z","action":"exclude","repo":"yutengzhang03/waste-tokens","id":1518934615,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-31T04:07:20Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":1,"updated":0,"water":"2026-12-31"}

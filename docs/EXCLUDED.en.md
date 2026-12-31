@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-186 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
+187 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -186,6 +186,7 @@
 - YuFengyinOvO/LuoTIanyi-wallpapperData — empty repository
 - Yukeaaa/arxiv-daily — empty
 - yunusarda-sudo/mcp-benchmark — aggregator: README indexes many unrelated repositories
+- yutengzhang03/waste-tokens — empty repository
 - YuxiangWang0525/luotianyi-PCL2-Theme-Pack — repository deleted by its owner; no successor found
 - yzjdxl/vsinger — empty repository
 - zhangsong246/JOB — empty
