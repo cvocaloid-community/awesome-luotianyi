@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 187 个，人工否决 47 个。**一旦落定，自动化不再提出。**
+技术性排除 188 个，人工否决 47 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -155,6 +155,7 @@
 - uhub/awesome-javascript — aggregator: README indexes many unrelated repositories
 - Ukenn2112/BTPanel — archived
 - ukhidoo/zoyue — empty
+- upvx/Openwrt_Dashboard — empty repository
 - vectorcrisp9/llmi — empty
 - villegasmary57/medjbw — empty
 - Vincy1230/BTPanel-beautification — archived

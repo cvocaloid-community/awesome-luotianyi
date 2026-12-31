@@ -4,7 +4,7 @@
 
 ← [Back to index](../README_EN.md)
 
-187 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
+188 technically excluded, 47 rejected. Once settled, automation never re-proposes them.
 
 ## Excluded
 
@@ -155,6 +155,7 @@
 - uhub/awesome-javascript — aggregator: README indexes many unrelated repositories
 - Ukenn2112/BTPanel — archived
 - ukhidoo/zoyue — empty
+- upvx/Openwrt_Dashboard — empty repository
 - vectorcrisp9/llmi — empty
 - villegasmary57/medjbw — empty
 - Vincy1230/BTPanel-beautification — archived
