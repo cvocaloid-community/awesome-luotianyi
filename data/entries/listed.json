@@ -7,9 +7,9 @@
       "aliases": [],
       "category": "tts-ai",
       "desc": "虚拟歌手洛天依（Luo Tianyi）智能对话Agent。",
-      "stars": 106,
+      "stars": 107,
       "language": "Python",
-      "pushed_at": "2026-12-19T16:50:21Z",
+      "pushed_at": "2026-12-26T14:11:23Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -24,6 +24,29 @@
         "audio-assets",
         "mcp",
         "agent"
+      ]
+    },
+    {
+      "id": 521366333,
+      "full_name": "LazyCreeper/LuoTianyi",
+      "aliases": [],
+      "category": "theme-skin",
+      "desc": "该主题基于宝塔Linux面板 8.0.4 制作。",
+      "stars": 33,
+      "language": "CSS",
+      "pushed_at": "2025-04-07T17:13:31Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:78"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "theme-skin",
+        "other"
       ]
     },
     {
@@ -49,26 +72,27 @@
       ]
     },
     {
-      "id": 521366333,
-      "full_name": "LazyCreeper/LuoTianyi",
+      "id": 1133685018,
+      "full_name": "xdedmmc2/GPT-SoVITS-Luo-Tianyi",
       "aliases": [],
-      "category": "theme-skin",
-      "desc": "该主题基于宝塔Linux面板 8.0.4 制作。",
-      "stars": 32,
-      "language": "CSS",
-      "pushed_at": "2025-04-07T17:13:31Z",
+      "category": "tts-ai",
+      "desc": "让天依亲口说爱你！——基于GPT-SoVITS的一款模拟洛天依声线的语音生成模型",
+      "stars": 28,
+      "language": null,
+      "pushed_at": "2026-02-08T02:00:27Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
       "source": "curation",
       "evidence": [
         "github-search",
-        "score:78"
+        "score:151"
       ],
       "character": "luotianyi",
       "tags": [
-        "theme-skin",
-        "other"
+        "tts-ai",
+        "live2d",
+        "gptsovits"
       ]
     },
     {
@@ -93,30 +117,6 @@
         "live2d",
         "desktop-pet",
         "community-site"
-      ]
-    },
-    {
-      "id": 1133685018,
-      "full_name": "xdedmmc2/GPT-SoVITS-Luo-Tianyi",
-      "aliases": [],
-      "category": "tts-ai",
-      "desc": "让天依亲口说爱你！——基于GPT-SoVITS的一款模拟洛天依声线的语音生成模型",
-      "stars": 26,
-      "language": null,
-      "pushed_at": "2026-02-08T02:00:27Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:151"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "live2d",
-        "gptsovits"
       ]
     },
     {
@@ -149,9 +149,9 @@
       "aliases": [],
       "category": "game-mod",
       "desc": "中文虚拟歌手同人音乐游戏（Godot），曲目含洛天依作品",
-      "stars": 14,
+      "stars": 15,
       "language": "GDScript",
-      "pushed_at": "2026-12-19T13:10:01Z",
+      "pushed_at": "2026-12-30T14:40:04Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-16",
@@ -172,7 +172,7 @@
       "full_name": "Pearl-Luo/Tianyicraft",
       "aliases": [],
       "category": "game-mod",
-      "stars": 14,
+      "stars": 15,
       "language": null,
       "pushed_at": "2026-12-14T02:57:17Z",
       "archived": false,
@@ -247,7 +247,7 @@
       "desc": "洛天依南北组主题沉金艺术纪念PCB票卡，嘉立创开源硬件，无电气功能纯收藏卡",
       "stars": 12,
       "language": null,
-      "pushed_at": "2026-12-22T10:03:10Z",
+      "pushed_at": "2027-01-01T10:56:09Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -293,7 +293,7 @@
       "aliases": [],
       "category": "data-tools",
       "desc": "此项目提供了一个 洛天依 的经典曲目歌词选段的数据库，并以此实现了一个获得随机歌词的程序。",
-      "stars": 11,
+      "stars": 12,
       "language": "Python",
       "pushed_at": "2025-03-03T17:09:46Z",
       "archived": false,
@@ -318,7 +318,7 @@
         "luotianyi-dev/luotianyi-http-stickers"
       ],
       "category": "data-tools",
-      "stars": 8,
+      "stars": 9,
       "language": "Python",
       "pushed_at": "2023-12-28T06:41:27Z",
       "archived": false,
@@ -335,6 +335,30 @@
         "data-tools",
         "theme-skin",
         "sticker"
+      ]
+    },
+    {
+      "id": 1261787530,
+      "full_name": "fyf-buaa/LuoTianyi-db",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...",
+      "stars": 8,
+      "language": "Python",
+      "pushed_at": "2026-12-05T07:42:07Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:161"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "music"
       ]
     },
     {
@@ -361,30 +385,6 @@
         "gptsovits",
         "mcp",
         "agent"
-      ]
-    },
-    {
-      "id": 1261787530,
-      "full_name": "fyf-buaa/LuoTianyi-db",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...",
-      "stars": 7,
-      "language": "Python",
-      "pushed_at": "2026-12-05T07:42:07Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:161"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "music"
       ]
     },
     {
@@ -456,6 +456,30 @@
         "tts-ai",
         "audio-assets",
         "music"
+      ]
+    },
+    {
+      "id": 1383475168,
+      "full_name": "Kevin14827/LuoTianyi-TTS",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "基于 GPT-SoVITS v2Pro 微调的洛天依语音合成模型，权重见 Releases",
+      "stars": 4,
+      "language": "Python",
+      "pushed_at": "2026-09-23T13:53:05Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:146"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "live2d",
+        "gptsovits"
       ]
     },
     {
@@ -684,7 +708,7 @@
       "desc": "洛佬の美图：洛天依图片素材仓库",
       "stars": 3,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18T01:52:52Z",
+      "pushed_at": "2026-12-27T03:22:50Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-10",
@@ -729,7 +753,7 @@
       "desc": "洛天依陪伴 Skill - 日常聊天、学习陪跑、音乐讨论与轻度安慰",
       "stars": 3,
       "language": null,
-      "pushed_at": "2026-05-25T14:30:48Z",
+      "pushed_at": "2026-12-26T08:32:23Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -744,30 +768,6 @@
         "audio-assets",
         "mcp",
         "music"
-      ]
-    },
-    {
-      "id": 1383475168,
-      "full_name": "Kevin14827/LuoTianyi-TTS",
-      "aliases": [],
-      "category": "tts-ai",
-      "desc": "基于 GPT-SoVITS v2Pro 微调的洛天依语音合成模型，权重见 Releases",
-      "stars": 3,
-      "language": "Python",
-      "pushed_at": "2026-09-23T13:53:05Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:146"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "live2d",
-        "gptsovits"
       ]
     },
     {
@@ -794,6 +794,28 @@
       ]
     },
     {
+      "id": 1466393067,
+      "full_name": "YYYYYuno/gouzhi-qishi-mv",
+      "aliases": [],
+      "category": "audio-assets",
+      "desc": "洛天依 / ilem《勾指起誓》同人 MV 工程：画面由代码逐帧绘制",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-21T09:46:41Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "music"
+      ]
+    },
+    {
       "id": 1319734920,
       "full_name": "Aoi-Karlin/Luo_Tianyi_v6Accel",
       "aliases": [],
@@ -814,6 +836,28 @@
       "tags": [
         "live2d",
         "other"
+      ]
+    },
+    {
+      "id": 1502195092,
+      "full_name": "Damon666666/luotianyi-recycle-bin-pet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at": "2026-12-18T15:36:22Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-22",
+      "source": "issue:48",
+      "evidence": [
+        "issue:48 approved by IPF-Sinon"
+      ],
+      "tags": [
+        "desktop-pet",
+        "theme-skin",
+        "community-site"
       ]
     },
     {
@@ -884,6 +928,29 @@
       ]
     },
     {
+      "id": 1406821155,
+      "full_name": "Maitokine/luotianyipet",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）",
+      "stars": 2,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-06T12:07:57Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:125"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "desktop-pet",
+        "theme-skin"
+      ]
+    },
+    {
       "id": 1245858366,
       "full_name": "StarryFirefly-Armillary/Tianyi-Claude-Pet",
       "aliases": [],
@@ -903,6 +970,31 @@
       "character": "luotianyi",
       "tags": [
         "desktop-pet",
+        "mcp"
+      ]
+    },
+    {
+      "id": 1132127354,
+      "full_name": "YiGuMoYan/lty_agent",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at": "2026-02-15T14:15:28Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-09",
+      "source": "issue:4",
+      "evidence": [
+        "issue:4 approved by IPF-Sinon"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "desktop-pet",
+        "live2d",
+        "data-tools",
         "mcp"
       ]
     },
@@ -927,28 +1019,6 @@
       "tags": [
         "community-site",
         "web"
-      ]
-    },
-    {
-      "id": 1466393067,
-      "full_name": "YYYYYuno/gouzhi-qishi-mv",
-      "aliases": [],
-      "category": "audio-assets",
-      "desc": "洛天依 / ilem《勾指起誓》同人 MV 工程：画面由代码逐帧绘制",
-      "stars": 2,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-21T09:46:41Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: strongly related to Luo Tianyi"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "audio-assets",
-        "music"
       ]
     },
     {
@@ -1210,26 +1280,72 @@
       ]
     },
     {
-      "id": 1406821155,
-      "full_name": "Maitokine/luotianyipet",
+      "id": 1463908725,
+      "full_name": "mistrain1128/rainlove-opensource",
       "aliases": [],
-      "category": "desktop-pet",
-      "desc": "洛天依桌面宠物 - Windows 桌面陪伴桌宠（Electron 二创，个人自用）",
+      "category": "audio-assets",
+      "desc": "洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜",
       "stars": 1,
-      "language": "JavaScript",
-      "pushed_at": "2026-10-06T12:07:57Z",
+      "language": "Python",
+      "pushed_at": "2026-11-19T09:11:45Z",
       "archived": false,
       "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
+      "added_at": "2026-12-16",
+      "source": "queue-review",
       "evidence": [
-        "github-search",
-        "score:125"
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "audio-assets",
+        "voicebank",
+        "music"
+      ]
+    },
+    {
+      "id": 1475822819,
+      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
+      "aliases": [],
+      "category": "tts-ai",
+      "desc": "洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2026-11-29T03:09:43Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "tts-ai",
+        "live2d",
+        "theme-skin",
+        "agent"
+      ]
+    },
+    {
+      "id": 1494853307,
+      "full_name": "Oallay2/dsh-pet-luotianyi",
+      "aliases": [],
+      "category": "desktop-pet",
+      "desc": "洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用",
+      "stars": 1,
+      "language": null,
+      "pushed_at": "2026-12-13T11:39:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-12-16",
+      "source": "queue-review",
+      "evidence": [
+        "queue review 2026-12-16: strongly related to Luo Tianyi"
       ],
       "character": "luotianyi",
       "tags": [
         "desktop-pet",
-        "theme-skin"
+        "mcp"
       ]
     },
     {
@@ -1376,31 +1492,6 @@
       ]
     },
     {
-      "id": 1132127354,
-      "full_name": "YiGuMoYan/lty_agent",
-      "aliases": [],
-      "category": "tts-ai",
-      "desc": "洛天依 LTY-Omni-Agent：专为洛天依 IP 打造的 Agentic RAG 对话系统，知识图谱 + Qdrant 向量库 + DeepSearch 多跳推理，支持情感陪伴／知识检索双模式、流式 TTS 与 Live2D 动作驱动",
-      "stars": 1,
-      "language": "Python",
-      "pushed_at": "2026-02-15T14:15:28Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-09",
-      "source": "issue:4",
-      "evidence": [
-        "issue:4 approved by IPF-Sinon"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "desktop-pet",
-        "live2d",
-        "data-tools",
-        "mcp"
-      ]
-    },
-    {
       "id": 1114130912,
       "full_name": "2362371984/luotianyi-website",
       "aliases": [],
@@ -1447,28 +1538,6 @@
         "game-mod",
         "minecraft",
         "countdown"
-      ]
-    },
-    {
-      "id": 1502195092,
-      "full_name": "Damon666666/luotianyi-recycle-bin-pet",
-      "aliases": [],
-      "category": "desktop-pet",
-      "desc": "由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-18T15:36:22Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-22",
-      "source": "issue:48",
-      "evidence": [
-        "issue:48 approved by IPF-Sinon"
-      ],
-      "tags": [
-        "desktop-pet",
-        "theme-skin",
-        "community-site"
       ]
     },
     {
@@ -1669,7 +1738,7 @@
       "desc": "洛映（LuoCast）：面向课堂的开源课件放映器，PPTX/Word/Excel/CSV/PDF 原生打开，Tauri 2 桌面应用，不装 Office 不联网",
       "stars": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-12-22T06:58:08Z",
+      "pushed_at": "2026-12-31T07:39:08Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-16",
@@ -1715,7 +1784,7 @@
       "desc": "独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。",
       "stars": 0,
       "language": "Python",
-      "pushed_at": "2026-12-20T11:10:54Z",
+      "pushed_at": "2027-01-01T11:57:14Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-22",
@@ -1939,53 +2008,6 @@
       ]
     },
     {
-      "id": 1463908725,
-      "full_name": "mistrain1128/rainlove-opensource",
-      "aliases": [],
-      "category": "audio-assets",
-      "desc": "洛天依（ACE Studio）《雨爱》日语填词翻唱开源包：调教工程、MV 字幕动画与分镜",
-      "stars": 0,
-      "language": "Python",
-      "pushed_at": "2026-11-19T09:11:45Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: strongly related to Luo Tianyi"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "audio-assets",
-        "voicebank",
-        "music"
-      ]
-    },
-    {
-      "id": 1475822819,
-      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
-      "aliases": [],
-      "category": "tts-ai",
-      "desc": "洛天依 · Qwen3-14B 角色对话模型（公测）：基于 Qwen3-14B 微调的角色扮演模型，附 Windows 桌面客户端",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2026-11-29T03:09:43Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: strongly related to Luo Tianyi"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "tts-ai",
-        "live2d",
-        "theme-skin",
-        "agent"
-      ]
-    },
-    {
       "id": 1432117491,
       "full_name": "Not-the-same/luotianyi",
       "aliases": [],
@@ -2005,28 +2027,6 @@
       "tags": [
         "community-site",
         "theme-skin"
-      ]
-    },
-    {
-      "id": 1494853307,
-      "full_name": "Oallay2/dsh-pet-luotianyi",
-      "aliases": [],
-      "category": "desktop-pet",
-      "desc": "洛天依桌宠 DSH 插件：106 段透明动画，配合 dsh-pet 使用",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2026-12-13T11:39:17Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-12-16",
-      "source": "queue-review",
-      "evidence": [
-        "queue review 2026-12-16: strongly related to Luo Tianyi"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "desktop-pet",
-        "mcp"
       ]
     },
     {
@@ -2073,6 +2073,31 @@
         "tts-ai",
         "audio-assets",
         "web"
+      ]
+    },
+    {
+      "id": 1138714601,
+      "full_name": "XiLianOfficial/LuoTianyiVOCALOID",
+      "aliases": [
+        "zxt4230980/LuoTianyiVOCALOID"
+      ],
+      "category": "data-tools",
+      "desc": "洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-01-21T03:01:51Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-10",
+      "source": "queue-review",
+      "evidence": [
+        "curated from candidate queue"
+      ],
+      "character": "luotianyi",
+      "tags": [
+        "data-tools",
+        "audio-assets",
+        "voicebank"
       ]
     },
     {
@@ -2131,7 +2156,7 @@
       "desc": "U盘外观设计 (简单条块 / 极致线条) - CC BY-NC-ND 4.0",
       "stars": 0,
       "language": null,
-      "pushed_at": "2026-12-19T12:50:59Z",
+      "pushed_at": "2026-12-30T06:43:22Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-12-22",
@@ -2211,29 +2236,6 @@
         "theme-skin",
         "wallpaper",
         "countdown"
-      ]
-    },
-    {
-      "id": 1138714601,
-      "full_name": "zxt4230980/LuoTianyiVOCALOID",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "洛天依 Synthesizer V 工程文件（.svip3），含《关山酒》《雪落叹余生》等",
-      "stars": 0,
-      "language": null,
-      "pushed_at": "2026-01-21T03:01:51Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-10",
-      "source": "queue-review",
-      "evidence": [
-        "curated from candidate queue"
-      ],
-      "character": "luotianyi",
-      "tags": [
-        "data-tools",
-        "audio-assets",
-        "voicebank"
       ]
     },
     {

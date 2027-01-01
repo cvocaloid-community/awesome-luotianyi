@@ -7,19 +7,19 @@
 3. [w8888-hh/luotianyi-running-app](https://github.com/w8888-hh/luotianyi-running-app) `★13 · Java · 标签: 社区站点与服务, 语音合成与对话 AI, 音频·乐谱·素材, Web 前端, 音乐作品` — 洛天依陪跑应用 - 节拍器 + 心率监测 + 音乐播放 + 语音引导的跑步健身 Web 应用
 4. [llly712/tianyi-desktop-pet](https://github.com/llly712/tianyi-desktop-pet) `★4 · Python · 标签: 桌面宠物, Live2D, 语音合成与对话 AI, 主题·美化·壁纸, 社区站点与服务` — 洛天依桌面AI助手 - PMX/Live2D渲染 + TTS + 本地Agent + AstrBot接入
 5. [tianyi-fanclub/tianyi-birthday-countdown](https://github.com/tianyi-fanclub/tianyi-birthday-countdown) `★4 · CSS · 标签: 社区站点与服务, 纪念与倒计时` — 这是洛天依饭制 生日会倒计时🎂 网站。
-6. [Drigrow/120712](https://github.com/Drigrow/120712) `★2 · HTML · 标签: 社区站点与服务, Web 前端` — A website for Luo Tianyi
-7. [fanquanpp/mingyige](https://github.com/fanquanpp/mingyige) `★2 · TypeScript · 标签: 社区站点与服务, 其他` — 鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/
-8. [yunmianY/luotianyi_blog](https://github.com/yunmianY/luotianyi_blog) `★2 · Vue · 标签: 社区站点与服务, Web 前端` — 关于洛天依的fastapi，vue3,mysql的博客
-9. [Agnarr1800/yanhe-luotianyi-1314](https://github.com/Agnarr1800/yanhe-luotianyi-1314) `★1 · JavaScript · 标签: 社区站点与服务, 数据·知识库·工具链, 音频·乐谱·素材, Web 前端, 音乐作品` — 言和 13 周年 × 洛天依 14 周年生日纪念网页（1314·一生一世）：角色档案、时光轴、经典合唱曲目、生日倒计时、祝福墙与数据管理后台，纯静态零依赖
-10. [cyu85289-gif/tianyi-dream-studio](https://github.com/cyu85289-gif/tianyi-dream-studio) `★1 · HTML · 标签: 社区站点与服务, 主题·美化·壁纸, Web 前端` — 天依绘梦所：洛天依主题在线绘画工作台，纯前端 Canvas 画板 + 图生图代理
-11. [D-6CF-X/vmap](https://github.com/D-6CF-X/vmap) `★1 · Kotlin · 标签: 社区站点与服务, 音频·乐谱·素材` — V-Map 虚拟歌姬演出城市打卡地图（洛天依·依你随行 / 初音未来·因音而遇），Kotlin + Compose 自绘中国地图
-12. [duoduoeeee/hbv](https://github.com/duoduoeeee/hbv) `★1 · JavaScript · 标签: 社区站点与服务, Web 前端, 纪念与倒计时` — 洛天依与言和生日自动祝福脚本：在指定日期自动向网页插入生日元素，引一行 JS 即可使用
-13. [jinyiwei2012/Luo-Sandbox](https://github.com/jinyiwei2012/Luo-Sandbox) `★1 · Java · 标签: 游戏·模组·硬件, 语音合成与对话 AI, 社区站点与服务, Minecraft, MCP / Agent 插件` — 让洛天依在 Minecraft 中生活：Agent-LuoTianyi 深度绑定的 Forge 1.20.1 服务端居民与世界集成蓝本（MIT，尚未实现）
-14. [SamXiaoyiyuan/luotianyi-chatbot](https://github.com/SamXiaoyiyuan/luotianyi-chatbot) `★1 · Python · 标签: 语音合成与对话 AI, Live2D, 社区站点与服务, Web 前端, AI Agent` — 以 洛天依 身份陪你聊天的对话机器人： 原生 HTML / CSS / JavaScript 前端（用 axios 对接后端）+ FastAPI 后端（用 uv 管理依赖）+ DeepSeek 大模型 。
-15. [SomeVincentZyuMaths/luo-tianyi-chuang-pv](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv) `★1 · Python · 标签: 音频·乐谱·素材, 社区站点与服务, 音乐作品` — 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV：渲染源码与版本备份
-16. [XEsx630/xiaoluobao-pet](https://github.com/XEsx630/xiaoluobao-pet) `★1 · JavaScript · 标签: 桌面宠物, 主题·美化·壁纸, 社区站点与服务` — 小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材
-17. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · 标签: 社区站点与服务, 主题·美化·壁纸, 数据·知识库·工具链, Web 前端` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
-18. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `Python · 标签: 桌面宠物, 主题·美化·壁纸, 社区站点与服务` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+6. [Damon666666/luotianyi-recycle-bin-pet](https://github.com/Damon666666/luotianyi-recycle-bin-pet) `★2 · Python · 标签: 桌面宠物, 主题·美化·壁纸, 社区站点与服务` — 由_自由的山猫_制作，洛天依主题的 Windows 桌面回收站宠物：支持拖拽文件入回收站、清空动画，可调节叠放布局、整体缩放、背景板、窗口置顶/置底与全局快捷键切换。基于 PyQt5，非官方同人项目。
+7. [Drigrow/120712](https://github.com/Drigrow/120712) `★2 · HTML · 标签: 社区站点与服务, Web 前端` — A website for Luo Tianyi
+8. [fanquanpp/mingyige](https://github.com/fanquanpp/mingyige) `★2 · TypeScript · 标签: 社区站点与服务, 其他` — 鸣依阁 —— 洛天依个人站·在线访问：https://mingyige.pages.dev/
+9. [yunmianY/luotianyi_blog](https://github.com/yunmianY/luotianyi_blog) `★2 · Vue · 标签: 社区站点与服务, Web 前端` — 关于洛天依的fastapi，vue3,mysql的博客
+10. [Agnarr1800/yanhe-luotianyi-1314](https://github.com/Agnarr1800/yanhe-luotianyi-1314) `★1 · JavaScript · 标签: 社区站点与服务, 数据·知识库·工具链, 音频·乐谱·素材, Web 前端, 音乐作品` — 言和 13 周年 × 洛天依 14 周年生日纪念网页（1314·一生一世）：角色档案、时光轴、经典合唱曲目、生日倒计时、祝福墙与数据管理后台，纯静态零依赖
+11. [cyu85289-gif/tianyi-dream-studio](https://github.com/cyu85289-gif/tianyi-dream-studio) `★1 · HTML · 标签: 社区站点与服务, 主题·美化·壁纸, Web 前端` — 天依绘梦所：洛天依主题在线绘画工作台，纯前端 Canvas 画板 + 图生图代理
+12. [D-6CF-X/vmap](https://github.com/D-6CF-X/vmap) `★1 · Kotlin · 标签: 社区站点与服务, 音频·乐谱·素材` — V-Map 虚拟歌姬演出城市打卡地图（洛天依·依你随行 / 初音未来·因音而遇），Kotlin + Compose 自绘中国地图
+13. [duoduoeeee/hbv](https://github.com/duoduoeeee/hbv) `★1 · JavaScript · 标签: 社区站点与服务, Web 前端, 纪念与倒计时` — 洛天依与言和生日自动祝福脚本：在指定日期自动向网页插入生日元素，引一行 JS 即可使用
+14. [jinyiwei2012/Luo-Sandbox](https://github.com/jinyiwei2012/Luo-Sandbox) `★1 · Java · 标签: 游戏·模组·硬件, 语音合成与对话 AI, 社区站点与服务, Minecraft, MCP / Agent 插件` — 让洛天依在 Minecraft 中生活：Agent-LuoTianyi 深度绑定的 Forge 1.20.1 服务端居民与世界集成蓝本（MIT，尚未实现）
+15. [SamXiaoyiyuan/luotianyi-chatbot](https://github.com/SamXiaoyiyuan/luotianyi-chatbot) `★1 · Python · 标签: 语音合成与对话 AI, Live2D, 社区站点与服务, Web 前端, AI Agent` — 以 洛天依 身份陪你聊天的对话机器人： 原生 HTML / CSS / JavaScript 前端（用 axios 对接后端）+ FastAPI 后端（用 uv 管理依赖）+ DeepSeek 大模型 。
+16. [SomeVincentZyuMaths/luo-tianyi-chuang-pv](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv) `★1 · Python · 标签: 音频·乐谱·素材, 社区站点与服务, 音乐作品` — 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV：渲染源码与版本备份
+17. [XEsx630/xiaoluobao-pet](https://github.com/XEsx630/xiaoluobao-pet) `★1 · JavaScript · 标签: 桌面宠物, 主题·美化·壁纸, 社区站点与服务` — 小洛包桌面宠物：天依蓝配色与「羽」印记 Logo，含粉丝二创角色素材
+18. [2362371984/luotianyi-website](https://github.com/2362371984/luotianyi-website) `HTML · 标签: 社区站点与服务, 主题·美化·壁纸, 数据·知识库·工具链, Web 前端` — 洛天依主题网站页面改动方案与修改版页面（含 index.html 与修改脚本）
 19. [fzr110911G/luotianyi](https://github.com/fzr110911G/luotianyi) `HTML · 标签: 社区站点与服务, Web 前端` — 洛天依介绍页（HTML 静态站）
 20. [IPF-Sinon/dsh-pet-luotianyi](https://github.com/IPF-Sinon/dsh-pet-luotianyi) `JavaScript · 标签: 桌面宠物, 音频·乐谱·素材, 社区站点与服务, MCP / Agent 插件` — 洛天依桌宠（社区延续版）：住在 DSH 里的虚拟歌姬，可拖动互动，台词预设/AI 双模式，支持换图与 AI 自动抠图
 21. [jinyiwei2012/Agent-LuoTianyi-Lite](https://github.com/jinyiwei2012/Agent-LuoTianyi-Lite) `Python · 标签: 语音合成与对话 AI, 主题·美化·壁纸, 社区站点与服务, MCP / Agent 插件, AI Agent` — 独立、单人、本地优先的洛天依桌面伴侣（Agent-LuoTianyi Lite）：PySide6 原生桌面，无账号/无本地服务，TTS API，SQLite 语义记忆，全部世界任务每日首次启动并发执行。
