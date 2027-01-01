@@ -678,3 +678,8 @@
 {"at":"2027-01-01T04:25:45Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":0,"updated":0,"water":"2027-01-01"}
 {"at":"2027-01-01T08:27:04Z","action":"radar-scan","scanned":13,"queued":0,"excluded":0,"skipped":13,"watermark":"2027-01-01"}
 {"at":"2027-01-01T13:06:09Z","action":"refresh-metadata","touched":95,"read":0}
+{"at":"2027-01-01T14:05:13Z","action":"exclude","repo":"Nordul/slg-mmo-numerical-monetization-skill","id":1520593151,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T14:05:15Z","action":"exclude","repo":"xingdou-lab/kunyu","id":1520516610,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T14:05:15Z","action":"exclude","repo":"yujiangnan666/ShuatiBao","id":1520586764,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T14:05:15Z","action":"exclude","repo":"swordcry424/TunShiTianDi2-Wu","id":1520588211,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T14:05:15Z","action":"catalog-scan","scanned":207,"queued":1,"excluded":4,"updated":0,"water":"2027-01-01"}

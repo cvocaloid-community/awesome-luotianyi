@@ -4,7 +4,7 @@
 
 ← [返回索引](../README.md)
 
-技术性排除 188 个，人工否决 47 个。**一旦落定，自动化不再提出。**
+技术性排除 192 个，人工否决 47 个。**一旦落定，自动化不再提出。**
 
 ## 技术性排除
 
@@ -123,6 +123,7 @@
 - nicud99azct9/lhgep — empty
 - nin0080/uaehk — empty
 - nixgnot/WOTR-CONTENTS-MODS-CN — aggregator: README indexes many unrelated repositories
+- Nordul/slg-mmo-numerical-monetization-skill — empty repository
 - NotoOotori/chinese_chess_online — archived
 - orbit498/jkpdb — empty
 - pedroctp/qmhl — empty
@@ -145,6 +146,7 @@
 - suifengrenb/yuanmingyuan-3d-reconstruction — empty repository
 - Sunday005/dreamy-christmas-tree — empty repository
 - SunsetMkt/Bilibili-Video-Reply-Crawler-Production — archived
+- swordcry424/TunShiTianDi2-Wu — empty repository
 - sxinyun999/kuyu-ios-b43 — empty repository
 - sxinyun999/kuyu-ios-build — empty repository
 - sxxm5175/bytevirt-coupon-tiers — empty repository
@@ -172,6 +174,7 @@
 - Xbaiyz12/TodayWaifu — empty repository
 - xianshang33/llm-paper-daily — aggregator: README indexes many unrelated repositories
 - Xin-Zho/amiss-pet — empty repository
+- xingdou-lab/kunyu — empty repository
 - xingxingRealzyx/pcbcraft-public — empty repository
 - xingyiling/luotianyi — empty repository
 - xinxiangshiicheng/ts6-musicbot-win — empty repository
@@ -185,6 +188,7 @@
 - yuchenoc/awesome-java-list — aggregator: README indexes many unrelated repositories
 - YUE-Inc/StrengthsFinder2.0 — empty
 - YuFengyinOvO/LuoTIanyi-wallpapperData — empty repository
+- yujiangnan666/ShuatiBao — empty repository
 - Yukeaaa/arxiv-daily — empty
 - yunusarda-sudo/mcp-benchmark — aggregator: README indexes many unrelated repositories
 - yutengzhang03/waste-tokens — empty repository
